@@ -11,16 +11,17 @@
 
 ## 1.3. Público Objetivo y Contexto
 **Usuarios Internos (Bancolombia)**
-* **Gestor de Producto de APIs / Administrador del Marketplace:** Es el dueño estratégico de la plataforma. Su objetivo es maximizar el valor del ecosistema de APIs. Se encarga de definir qué APIs se publican, gestionar su ciclo de vida (activación, versionado, retiro), analizar las métricas de uso y rendimiento, y establecer los modelos de negocio (monetización).
+* **Gestor de Producto de APIs / Administrador del Marketplace:** Es el dueño de la plataforma. Busca es maximizar el valor del ecosistema de APIs. Se encarga de definir qué APIs se publican, gestionar su ciclo de vida (activación, versionado, retiro), analizar las métricas de uso y rendimiento, y establecer los modelos de negocio (monetización si es para terceros).
 
-* **Desarrollador de APIs (Backend):** Es el constructor técnico. Su meta es crear APIs seguras, eficientes y que cumplan con los estándares definidos (como BIAN). Interactúa con la plataforma para desplegar, probar y documentar las APIs que conectan con los sistemas internos del banco.
+* **Desarrollador de APIs (Backend):** Es el constructor técnico. Su meta es crear APIs seguras, eficientes y que cumplan con los estándares definidos (BIAN). Interactúa con la plataforma para desplegar, probar y documentar las APIs que conectan con los sistemas internos del banco.
 
-* **Arquitecto de TI / Especialista en Seguridad:** Es el guardián de la plataforma. Su principal preocupación es la seguridad y la integridad del banco. Define e implementa las políticas de seguridad (OAuth 2.0, FAPI), audita los registros de acceso, configura las defensas contra amenazas en el API Gateway y garantiza que la arquitectura sea robusta y cumpla con la regulación.
+* **Arquitecto de TI / Especialista en Seguridad:** Su principal preocupación es la seguridad y la integridad del banco. Define e implementa las políticas de seguridad (OAuth 2.0, FAPI), audita los registros de acceso y garantiza que la arquitectura sea robusta y cumpla con la regulación.
 
-* **Analista de Negocio:** Es el traductor de datos a estrategia. Su objetivo es entender el impacto del marketplace en el negocio. Utiliza los dashboards y reportes de la plataforma para identificar qué APIs son las más exitosas, qué socios generan más valor y dónde existen nuevas oportunidades comerciales.
 
-**Usuarios Externos (Consumidores)**
+**Usuarios Externos o Consumidores**
 * **Desarrollador Externo (de Fintechs o Socios):** Es el consumidor principal de la plataforma. Su objetivo es integrar las APIs de Bancolombia en sus propias aplicaciones de la forma más rápida y sencilla posible. Su viaje se centra en el Portal de Desarrolladores, donde necesita descubrir APIs, leer documentación clara, obtener credenciales (API keys), y probar las funcionalidades en un entorno seguro (sandbox).
+
+* **Consumidor Interno:** Es el trabajador de Bancolombia al cual le puede interesar usar una API desarrollada por otra área del Banco. Contará con las mismas herramientas que los desarrolladores internos. Debe estar autenticado con su correo dle banco.
 
 * **Líder de Producto / Gerente de Alianzas (Externo):** Es el decisor de negocio del lado del socio. Su meta es evaluar si las APIs de Bancolombia pueden ayudarle a cumplir sus objetivos de negocio. Explora el catálogo de APIs desde una perspectiva funcional y de costos para decidir si establece una alianza técnica con el banco.
 
