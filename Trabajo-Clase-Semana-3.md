@@ -3,7 +3,9 @@
 
 # Tabla Comparativa Apps Similares
 <img width="2010" height="1522" alt="image" src="https://github.com/user-attachments/assets/2c9cd941-9cbe-4361-8e50-b8b1d5951772" />
-Links Apps Similares:
+
+## Links Apps Similares:
+
 1. https://apidog.com/apihub/
 2. https://rapidapi.com/hub
 3. https://www.bbvaapimarket.com/es/banking-apis/
