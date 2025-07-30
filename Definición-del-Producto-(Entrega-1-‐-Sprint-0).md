@@ -21,7 +21,7 @@
 **Usuarios Externos o Consumidores**
 * **Desarrollador Externo (de Fintechs o Socios):** Es el consumidor principal de la plataforma. Su objetivo es integrar las APIs de Bancolombia en sus propias aplicaciones de la forma más rápida y sencilla posible. Su viaje se centra en el Portal de Desarrolladores, donde necesita descubrir APIs, leer documentación clara, obtener credenciales (API keys), y probar las funcionalidades en un entorno seguro (sandbox).
 
-* **Consumidor Interno:** Es el trabajador de Bancolombia al cual le puede interesar usar una API desarrollada por otra área del Banco. Contará con las mismas herramientas que los desarrolladores internos. Debe estar autenticado con su correo dle banco.
+* **Desarrollador Interno:** Es el trabajador de Bancolombia al cual le puede interesar usar una API desarrollada por otra área del Banco. Contará con las mismas herramientas que los desarrolladores internos. Debe estar autenticado con su correo dle banco.
 
 * **Líder de Producto / Gerente de Alianzas (Externo):** Es el decisor de negocio del lado del socio. Su meta es evaluar si las APIs de Bancolombia pueden ayudarle a cumplir sus objetivos de negocio. Explora el catálogo de APIs desde una perspectiva funcional y de costos para decidir si establece una alianza técnica con el banco.
 
