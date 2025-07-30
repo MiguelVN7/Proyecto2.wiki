@@ -10,3 +10,7 @@
 2. https://rapidapi.com/hub
 3. https://www.bbvaapimarket.com/es/banking-apis/
 
+# Arquitectura / Tecnologías
+<img width="1358" height="1026" alt="image" src="https://github.com/user-attachments/assets/75b6765c-c84b-4bf1-973f-4e9a36d5ede7" />
+
+
