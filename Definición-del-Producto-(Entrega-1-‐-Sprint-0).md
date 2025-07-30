@@ -1,5 +1,9 @@
 # 1. Sección 1 - Generalidades del Proyecto
 ## 1.1. Descripción del Problema y su Solución Software
+**El Reto:** Bancolombia se enfrenta a la necesidad crítica de modernizar su arquitectura tecnológica para competir eficazmente en la emergente economía de la banca abierta. Este desafío implica superar obstáculos significativos en la gestión de riesgos de seguridad, la estandarización (estándares BIAN) y calidad de los datos, y la complejidad inherente a la gobernanza de un ecosistema de APIs en constante evolución. La ausencia de una plataforma centralizada y estandarizada limita la capacidad del banco para integrarse con agilidad con fintechs, socios comerciales y otros actores del ecosistema digital, restringiendo su potencial de innovación y crecimiento.
+
+**La Solución:** La concepción, diseño e implementación de un Marketplace de APIs. La solución propuesta está fundamentada en el estándar global de la industria, la Banking Industry Architecture Network (BIAN), garantizando una arquitectura robusta, interoperable y preparada para el futuro. Este Marketplace no debe ser visto meramente como una plataforma tecnológica, sino como un ecosistema de innovación diseñado para desbloquear nuevas fuentes de ingresos, catalizar la eficiencia operativa y solidificar la posición de liderazgo de Bancolombia en el panorama financiero de América Latina.
+
 ## 1.2. Personas y sus Roles en el Proyecto
 ## 1.3. Público Objetivo y Contexto
 ## 1.4. Descripción del Proceso de Interacción.
