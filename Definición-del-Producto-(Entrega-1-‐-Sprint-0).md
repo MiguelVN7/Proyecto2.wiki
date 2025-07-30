@@ -5,6 +5,10 @@
 **La Solución:** La concepción, diseño e implementación de un Marketplace de APIs. La solución propuesta está fundamentada en el estándar global de la industria, la Banking Industry Architecture Network (BIAN), garantizando una arquitectura robusta, interoperable y preparada para el futuro. Este Marketplace no debe ser visto meramente como una plataforma tecnológica, sino como un ecosistema de innovación diseñado para desbloquear nuevas fuentes de ingresos, catalizar la eficiencia operativa y solidificar la posición de liderazgo de Bancolombia en el panorama financiero de América Latina.
 
 ## 1.2. Personas y sus Roles en el Proyecto
+* **Juan Esteban Zuluaga:** [jezuluagaq@eafit.edu.co](mailto:jezuluagaq@eafit.edu.co) - Tester
+* **Juan Ignacio Lotero:** [jiloterof@eafit.edu.co](mailto:jiloterof@eafit.edu.co) - Frontend Developer
+* **Miguel Villegas Nicholls:** [mjvillegan@eafit.edu.co](mailto:mjvillegan@eafit.edu.co) - Backend Developer
+
 ## 1.3. Público Objetivo y Contexto
 ## 1.4. Descripción del Proceso de Interacción.
 ## 1.5. Glosario de Términos
