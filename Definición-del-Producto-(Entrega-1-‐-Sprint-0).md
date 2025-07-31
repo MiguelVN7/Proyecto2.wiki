@@ -15,7 +15,7 @@
 
 * **Desarrollador de APIs (Backend):** Es el constructor técnico. Su meta es crear APIs seguras, eficientes y que cumplan con los estándares definidos (BIAN). Interactúa con la plataforma para desplegar, probar y documentar las APIs que conectan con los sistemas internos del banco.
 
-* **Arquitecto de TI / Especialista en Seguridad:** Su principal preocupación es la seguridad y la integridad del banco. Define e implementa las políticas de seguridad (OAuth 2.0, FAPI), audita los registros de acceso y garantiza que la arquitectura sea robusta y cumpla con la regulación.
+* **Especialista en Seguridad:** Su principal preocupación es la seguridad y la integridad del banco. Define e implementa las políticas de seguridad (OAuth 2.0, FAPI), audita los registros de acceso y garantiza que la arquitectura sea robusta y cumpla con la regulación.
 
 
 **Usuarios Externos o Consumidores**
@@ -25,7 +25,20 @@
 
 * **Líder de Producto / Gerente de Alianzas (Externo):** Es el decisor de negocio del lado del socio. Su meta es evaluar si las APIs de Bancolombia pueden ayudarle a cumplir sus objetivos de negocio. Explora el catálogo de APIs desde una perspectiva funcional y de costos para decidir si establece una alianza técnica con el banco.
 
+**Software**
+* **Sistemas Core Bancarios:** Son el cerebro transaccional del banco (ej. sistemas en AS/400, Mainframes). El marketplace sirve para mostrar, de forma modernizada, segura y controlada las funcionalidades de estos sistemas (como consultas de saldo, transferencias, etc.).
+
+* **Microservicios Internos:** Son servicios más pequeños y modernos que ejecutan funciones específicas (ej. un servicio de cálculo de riesgo, un motor de notificaciones, etc.). Las APIs del marketplace pueden orquestar llamadas a varios de estos microservicios para componer una funcionalidad de negocio completa.
+
+* **Aplicaciones de Terceros (o internas):** Son las aplicaciones de los consumidores. Es el software (apps móviles, plataformas web) desarrollado por los consumidores del marketplace que realiza las llamadas a las APIs de Bancolombia para ofrecer un producto a sus propios clientes.
+
+**Hardware**
+* **Infraestructura de Nube:** Donde estará la plataforma. El API Gateway, el Portal de Desarrolladores y los servicios de soporte se desplegarán sobre hardware gestionado por proveedores de nube (ej. AWS, Google Cloud, Azure) para garantizar alta disponibilidad, escalabilidad y seguridad. 
+
+* **Dispositivos de Usuario Final:** Son el punto final de la interacción. Se trata de los celulares, tablets y computadores de los clientes que utilizan las aplicaciones de los socios, las cuales a su vez consumen las APIs del banco.
+
 ## 1.4. Descripción del Proceso de Interacción.
+
 ## 1.5. Glosario de Términos
 
 # 2. Sección 2 - Determinación de Necesidades
