@@ -104,13 +104,13 @@ Una "caja de arena" o un ambiente de pruebas seguro y aislado que replica el com
 **Token:**
 Una "credencial digital" temporal y segura que una aplicación recibe después de un proceso de autenticación exitoso. La aplicación presenta este token en cada llamada a la API para demostrar que tiene permiso para acceder al recurso solicitado.
 
-**CI/CD (Integración y Entrega Continua): **
+**CI/CD (Integración y Entrega Continua):**
 Metodología automatizada para integrar, validar y desplegar cambios de software rápidamente.
 
-**API Proxy: **
+**API Proxy:**
 Componente que actúa como intermediario entre el API Gateway y los sistemas backend, encapsulando lógica técnica y simplificando la exposición de servicios.
 
-**JSON Web Token (JWT): **
+**JSON Web Token (JWT):**
 Formato estandarizado de tokens de seguridad utilizado frecuentemente en OAuth 2.0 y FAPI.
 
 # 2. Sección 2 - Determinación de Necesidades
