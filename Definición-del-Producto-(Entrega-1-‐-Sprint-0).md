@@ -2,7 +2,7 @@
 ## 1.1. Descripción del Problema y su Solución Software
 **El Reto:** Bancolombia se enfrenta a la necesidad crítica de modernizar su arquitectura tecnológica para competir eficazmente en la emergente economía de la banca abierta. Este desafío implica superar obstáculos significativos en la gestión de riesgos de seguridad, la estandarización (estándares BIAN) y calidad de los datos, y la complejidad inherente a la gobernanza de un ecosistema de APIs en constante evolución. La ausencia de una plataforma centralizada y estandarizada limita la capacidad del banco para integrarse con agilidad con fintechs, socios comerciales y otros actores del ecosistema digital, restringiendo su potencial de innovación y crecimiento.
 
-**La Solución:** La concepción, diseño e implementación de un Marketplace de APIs. La solución propuesta está fundamentada en el estándar global de la industria, la Banking Industry Architecture Network (BIAN), garantizando una arquitectura robusta, interoperable y preparada para el futuro. Este Marketplace no debe ser visto meramente como una plataforma tecnológica, sino como un ecosistema de innovación diseñado para desbloquear nuevas fuentes de ingresos, catalizar la eficiencia operativa y solidificar la posición de liderazgo de Bancolombia en el panorama financiero de América Latina.
+**La Solución:** La concepción, diseño e implementación de un Marketplace de APIs. La solución propuesta está fundamentada en el estándar global de la industria, la Banking Industry Architecture Network (BIAN), garantizando una arquitectura robusta, interoperable y preparada para el futuro. Este Marketplace no debe ser visto meramente como una plataforma tecnológica, sino como un ecosistema de innovación diseñado para desbloquear nuevas fuentes de ingresos, catalizar la eficiencia operativa y solidificar la posición de liderazgo de Bancolombia en el panorama financiero de América Latina. Este Marketplace de APIs no solo busca estandarizar y agilizar integraciones, sino también habilitar nuevas fuentes de ingresos mediante la monetización de servicios digitales, aumentar la captación de clientes a través de fintechs aliadas, y reducir costos operativos derivados de integraciones personalizadas.
 
 ## 1.2. Personas y sus Roles en el Proyecto
 * **Juan Esteban Zuluaga:** [jezuluagaq@eafit.edu.co](mailto:jezuluagaq@eafit.edu.co) - Tester
@@ -21,7 +21,7 @@
 **Usuarios Externos o Consumidores**
 * **Desarrollador Externo (de Fintechs o Socios):** Es el consumidor principal de la plataforma. Su objetivo es integrar las APIs de Bancolombia en sus propias aplicaciones de la forma más rápida y sencilla posible. Su viaje se centra en el Portal de Desarrolladores, donde necesita descubrir APIs, leer documentación clara, obtener credenciales (API keys), y probar las funcionalidades en un entorno seguro (sandbox).
 
-* **Desarrollador Interno:** Es el trabajador de Bancolombia al cual le puede interesar usar una API desarrollada por otra área del Banco. Contará con las mismas herramientas que los desarrolladores internos. Debe estar autenticado con su correo dle banco.
+* **Desarrollador Interno:** Es el trabajador de Bancolombia al cual le puede interesar usar una API desarrollada por otra área del Banco. Contará con las mismas herramientas que los desarrolladores externos. Debe estar autenticado con su correo dle banco.
 
 * **Líder de Producto / Gerente de Alianzas (Externo):** Es el decisor de negocio del lado del socio. Su meta es evaluar si las APIs de Bancolombia pueden ayudarle a cumplir sus objetivos de negocio. Explora el catálogo de APIs desde una perspectiva funcional y de costos para decidir si establece una alianza técnica con el banco.
 
@@ -41,7 +41,7 @@
 **Usuarios Internos (Bancolombia)**
 * **Administrador del Marketplace:** Interactúa principalmente con el Panel de Administración para supervisar la salud y el valor del ecosistema. Su rol es estratégico: utiliza los dashboards para analizar métricas de uso, gestiona todo el ciclo de vida de las APIs (desde su publicación y versionado hasta su retiro) y configura los productos y planes de monetización, asegurando que el marketplace cumpla los objetivos de negocio.
 
-* **Desarrollador de APIs (Backend):** Es el constructor técnico que interactúa con las herramientas de despliegue de la plataforma. Su proceso consiste en desarrollar la lógica de la API, empaquetarla junto a su especificación OpenAPI, y desplegarla como un proxy en el API Gateway. Desde allí, asocia las políticas de seguridad básicas y realiza pruebas técnicas para asegurar su correcto funcionamiento antes de que sea publicada.
+* **Desarrollador de APIs (Backend):** Es el constructor técnico que interactúa con las herramientas de despliegue de la plataforma. Su proceso consiste en desarrollar la lógica de la API, empaquetarla junto a su especificación OpenAPI, y desplegarla como un proxy en el API Gateway. Desde allí, asocia las políticas de seguridad básicas y realiza pruebas técnicas para asegurar su correcto funcionamiento antes de que sea publicada. También realiza pruebas técnicas automáticas (CI/CD) para asegurar cumplimiento con estándares BIAN, seguridad y calidad antes de publicar la API en producción.
 
 * **Especialista en Seguridad:** Opera como el guardián de la plataforma a través del Panel de Administración. De forma proactiva, configura políticas de seguridad transversales como los estándares FAPI/OAuth 2.0 y defensas contra amenazas. De forma reactiva, audita los registros de actividad para detectar y analizar cualquier comportamiento anómalo o posible incidente, garantizando la integridad del sistema.
 
@@ -53,7 +53,7 @@ Este usuario, de perfil de negocio, interactúa exclusivamente con la parte púb
 Es el consumidor técnico principal y su interacción se centra por completo en el Portal de Desarrolladores. Su flujo es un ciclo práctico: descubre una API en el catálogo, lee su documentación, se registra para obtener las credenciales (API keys), la prueba en el ambiente sandbox para entender su comportamiento y, finalmente, la integra en el código de su propia aplicación para consumir los servicios del banco.
 
 * **Desarrollador Interno (Consumidor):**
-Este desarrollador de Bancolombia actúa como un consumidor dentro del propio banco. Interactúa con el Portal de Desarrolladores autenticándose con sus credenciales internas (SSO) para descubrir y reutilizar APIs construidas por otras áreas. Su proceso de obtener credenciales, probar e integrar es similar al de un desarrollador externo, pero con el objetivo de acelerar el desarrollo interno y evitar la duplicación de esfuerzos.
+Este desarrollador de Bancolombia actúa como un consumidor dentro del propio banco, usando APIs creadas por otra áreas. Interactúa con el Portal de Desarrolladores autenticándose con sus credenciales internas (SSO) para descubrir y reutilizar APIs construidas por otras áreas. Su proceso de obtener credenciales, probar e integrar es similar al de un desarrollador externo, pero con el objetivo de acelerar el desarrollo interno y evitar la duplicación de esfuerzos.
 
 ## 1.5. Glosario de Términos
 **API (Application Programming Interface - Interfaz de Programación de Aplicaciones):**
@@ -103,6 +103,15 @@ Una "caja de arena" o un ambiente de pruebas seguro y aislado que replica el com
 
 **Token:**
 Una "credencial digital" temporal y segura que una aplicación recibe después de un proceso de autenticación exitoso. La aplicación presenta este token en cada llamada a la API para demostrar que tiene permiso para acceder al recurso solicitado.
+
+**CI/CD (Integración y Entrega Continua): **
+Metodología automatizada para integrar, validar y desplegar cambios de software rápidamente.
+
+**API Proxy: **
+Componente que actúa como intermediario entre el API Gateway y los sistemas backend, encapsulando lógica técnica y simplificando la exposición de servicios.
+
+**JSON Web Token (JWT): **
+Formato estandarizado de tokens de seguridad utilizado frecuentemente en OAuth 2.0 y FAPI.
 
 # 2. Sección 2 - Determinación de Necesidades
 ## 2.1. Requisitos Funcionales
