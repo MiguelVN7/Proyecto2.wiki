@@ -38,8 +38,71 @@
 * **Dispositivos de Usuario Final:** Son el punto final de la interacción. Se trata de los celulares, tablets y computadores de los clientes que utilizan las aplicaciones de los socios, las cuales a su vez consumen las APIs del banco.
 
 ## 1.4. Descripción del Proceso de Interacción.
+**Usuarios Internos (Bancolombia)**
+* **Administrador del Marketplace:** Interactúa principalmente con el Panel de Administración para supervisar la salud y el valor del ecosistema. Su rol es estratégico: utiliza los dashboards para analizar métricas de uso, gestiona todo el ciclo de vida de las APIs (desde su publicación y versionado hasta su retiro) y configura los productos y planes de monetización, asegurando que el marketplace cumpla los objetivos de negocio.
+
+* **Desarrollador de APIs (Backend):** Es el constructor técnico que interactúa con las herramientas de despliegue de la plataforma. Su proceso consiste en desarrollar la lógica de la API, empaquetarla junto a su especificación OpenAPI, y desplegarla como un proxy en el API Gateway. Desde allí, asocia las políticas de seguridad básicas y realiza pruebas técnicas para asegurar su correcto funcionamiento antes de que sea publicada.
+
+* **Especialista en Seguridad:** Opera como el guardián de la plataforma a través del Panel de Administración. De forma proactiva, configura políticas de seguridad transversales como los estándares FAPI/OAuth 2.0 y defensas contra amenazas. De forma reactiva, audita los registros de actividad para detectar y analizar cualquier comportamiento anómalo o posible incidente, garantizando la integridad del sistema.
+
+**Usuarios Externos y Consumidores Internos**
+* **Líder de Producto / Gerente de Alianzas (Externo):**
+Este usuario, de perfil de negocio, interactúa exclusivamente con la parte pública del Portal de Desarrolladores. Su interacción se limita a explorar el catálogo de APIs para entender su valor funcional y estratégico y analizar los modelos de precios. Su objetivo es evaluar la viabilidad de una alianza con Bancolombia antes de involucrar a su equipo técnico.
+
+* **Desarrollador Externo (de Fintechs o Socios):**
+Es el consumidor técnico principal y su interacción se centra por completo en el Portal de Desarrolladores. Su flujo es un ciclo práctico: descubre una API en el catálogo, lee su documentación, se registra para obtener las credenciales (API keys), la prueba en el ambiente sandbox para entender su comportamiento y, finalmente, la integra en el código de su propia aplicación para consumir los servicios del banco.
+
+* **Desarrollador Interno (Consumidor):**
+Este desarrollador de Bancolombia actúa como un consumidor dentro del propio banco. Interactúa con el Portal de Desarrolladores autenticándose con sus credenciales internas (SSO) para descubrir y reutilizar APIs construidas por otras áreas. Su proceso de obtener credenciales, probar e integrar es similar al de un desarrollador externo, pero con el objetivo de acelerar el desarrollo interno y evitar la duplicación de esfuerzos.
 
 ## 1.5. Glosario de Términos
+**API (Application Programming Interface - Interfaz de Programación de Aplicaciones):**
+Es un contrato digital que define cómo dos sistemas de software pueden comunicarse entre sí. En este proyecto, es el "puente" seguro que permite a las aplicaciones de terceros (fintechs) utilizar las funcionalidades y datos de Bancolombia.
+
+**API Gateway (Pasarela de APIs):**
+Componente tecnológico central que actúa como el único punto de entrada para todas las solicitudes a las APIs. Funciona como un "policía de tránsito y seguridad" que gestiona el tráfico, aplica políticas de seguridad, dirige las solicitudes a los sistemas internos correctos y registra la actividad.
+
+**API Marketplace (Mercado de APIs):**
+Plataforma o "centro comercial digital" donde una organización, en este caso Bancolombia, centraliza, gestiona, expone y potencialmente monetiza su catálogo de APIs. Sirve tanto para consumidores externos (socios, fintechs) como internos (otras áreas del banco).
+
+**BIAN (Banking Industry Architecture Network):**
+Un marco de referencia (no es un software) que proporciona un "mapa" o "plano" estandarizado para la arquitectura de la industria bancaria. Descompone al banco en "Dominios de Servicio" (ej. Pagos, Gestión de Clientes), lo que permite diseñar APIs consistentes y estandarizadas.
+
+**Ciclo de Vida de la API (API Lifecycle):**
+El proceso completo de gestión de una API, que incluye las fases de diseño, desarrollo, pruebas, publicación, mantenimiento, versionado y, finalmente, su retiro (obsolescencia).
+
+**Core Bancario:**
+Se refiere a los sistemas informáticos centrales y a menudo heredados (legacy) que procesan las operaciones diarias de un banco, como transacciones, saldos de cuentas y gestión de clientes. Las APIs actúan como una capa moderna para interactuar con estos sistemas.
+
+**Developer Experience (DevEx - Experiencia del Desarrollador):**
+Métrica que califica cuán fácil, agradable y eficiente es para un desarrollador (interno o externo) encontrar, entender, probar e integrar las APIs ofrecidas en el marketplace. Una buena DevEx es crucial para la adopción de la plataforma.
+
+**FAPI (Financial-grade API):**
+Un perfil de seguridad avanzado y más estricto que se construye sobre OAuth 2.0. Está diseñado específicamente para proteger transacciones de alto riesgo, como las que ocurren en el ecosistema de Open Banking, previniendo el robo o mal uso de credenciales.
+
+**Monetización de APIs:**
+La estrategia de negocio para generar ingresos directamente desde las APIs. Los modelos comunes incluyen el pago por uso (por cada llamada a la API), suscripciones mensuales con un límite de llamadas, o planes por niveles con diferentes capacidades.
+
+**OAuth 2.0:**
+El estándar de la industria para la autorización delegada. Permite que una aplicación de terceros obtenga un acceso limitado a los recursos de un usuario (ej. su información de cuenta) en su nombre, sin que el usuario tenga que compartir su contraseña directamente con la aplicación.
+
+**Open Banking (Banca Abierta):**
+Un modelo de negocio y práctica regulatoria que exige a los bancos compartir de forma segura los datos financieros de sus clientes con terceros autorizados a través de APIs, siempre con el consentimiento explícito del cliente. Su objetivo es fomentar la competencia y la innovación.
+
+**OpenAPI Specification:**
+Un estándar técnico, legible por máquinas y personas, para describir y documentar APIs de tipo RESTful. Funciona como el "manual de instrucciones" o "contrato" de una API, detallando sus endpoints, métodos, parámetros y estructuras de datos.
+
+**Portal de Desarrolladores (Developer Portal):**
+El "escaparate" o la "vitrina" pública del Marketplace de APIs. Es el sitio web al que acceden los desarrolladores para descubrir el catálogo de APIs, leer la documentación técnica, registrarse, obtener credenciales de seguridad y probar las APIs en el Sandbox.
+
+**REST (Representational State Transfer):**
+Un estilo de arquitectura de software utilizado para diseñar aplicaciones en red. Las APIs RESTful son el estándar de facto para la comunicación web debido a su simplicidad, escalabilidad y uso de protocolos estándar como HTTP.
+
+**Sandbox (Entorno de Pruebas):**
+Una "caja de arena" o un ambiente de pruebas seguro y aislado que replica el comportamiento de las APIs de producción. Permite a los desarrolladores experimentar e integrar las APIs sin afectar datos reales ni sistemas productivos.
+
+**Token:**
+Una "credencial digital" temporal y segura que una aplicación recibe después de un proceso de autenticación exitoso. La aplicación presenta este token en cada llamada a la API para demostrar que tiene permiso para acceder al recurso solicitado.
 
 # 2. Sección 2 - Determinación de Necesidades
 ## 2.1. Requisitos Funcionales
