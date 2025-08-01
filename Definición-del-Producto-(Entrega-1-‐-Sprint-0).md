@@ -136,6 +136,8 @@ Formato estandarizado de tokens de seguridad utilizado frecuentemente en OAuth 2
 
 ## 2.2. Exploración de Antecedentes
 **1.** APIDog : https://apidog.com/apihub/
+<img width="2642" height="1624" alt="image" src="https://github.com/user-attachments/assets/4250bf41-c9e9-4f51-819a-52198f7267a9" />
+
 
 **-Descripción:** Plataforma que permite descubrir APIs públicas, probarlas directamente y acceder a una comunidad activa.
 Pantalla:
