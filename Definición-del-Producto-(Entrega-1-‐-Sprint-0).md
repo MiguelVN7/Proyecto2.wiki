@@ -135,6 +135,26 @@ Formato estandarizado de tokens de seguridad utilizado frecuentemente en OAuth 2
 **RF09** -> Mostrar uso de Apis -> Mostrar métricas de consumo, errores, tiempo de respuesta, etc.
 
 ## 2.2. Exploración de Antecedentes
+**1.** APIDog : https://apidog.com/apihub/
+
+**-Descripción:** Plataforma que permite descubrir APIs públicas, probarlas directamente y acceder a una comunidad activa.
+Pantalla:
+
+**-Diferencias:** APIDog se enfoca en pruebas directas de APIs en su plataforma, con un entorno tipo "Postman en línea", ideal para exploración rápida. Nuestra plataforma se enfocará más en la interacción entre proveedor y consumidor, agregando elementos sociales y soporte personalizado.
+
+**2.** RapidAPI : https://rapidapi.com/hub
+
+**-Descripción:** Marketplace de APIs más grande del mundo. Permite buscar, suscribirse, y consumir APIs con un sistema de pagos integrado.
+Pantalla:
+
+**-Diferencias:** Aunque es muy completo, RapidAPI está más orientado a empresas o desarrolladores avanzados. Nuestra solución estará más enfocada en desarrolladores locales o principiantes, con una experiencia más guiada y sencilla.
+
+**3.** BBVA API Market : https://www.bbvaapimarket.com/es/banking-apis/
+
+**-Descripción:** Plataforma que expone las APIs del banco BBVA para facilitar la integración de servicios financieros (pagos, cuentas, etc.).
+Pantalla:
+
+**-Diferencias:** Es una plataforma de APIs de un único proveedor (BBVA), enfocada en servicios financieros. Nuestra plataforma será un marketplace abierto donde cualquier desarrollador o empresa podrá ofrecer y consumir APIs de cualquier tipo (educativas, salud, clima, etc.).
 
 # 3. Sección 3 - User Story Mapping y Backlog de la Solución
 ## 3.1. Story Mapping
