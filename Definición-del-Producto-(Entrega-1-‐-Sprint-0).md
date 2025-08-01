@@ -116,23 +116,23 @@ Formato estandarizado de tokens de seguridad utilizado frecuentemente en OAuth 2
 # 2. Sección 2 - Determinación de Necesidades
 ## 2.1. Requisitos Funcionales
 
-RF01 ->	Registro de usuarios desarrolladores ->	Permitir que los usuarios externos se registren en el portal de desarrolladores.
+**RF01** ->	Registro de usuarios desarrolladores ->	Permitir que los usuarios externos se registren en el portal de desarrolladores.
 
-RF02 -> Autenticación segura -> Proveer un mecanismo de auntenticación basado en OAuth 2.0 para acceso a las APis.
+**RF02** -> Autenticación segura -> Proveer un mecanismo de auntenticación basado en OAuth 2.0 para acceso a las APis.
 
-RF03 -> Consulta de catálogo de un Api -> Mostrar a los usuarios un catálogo con todas las Apis disponibles.
+**RF03** -> Consulta de catálogo de un Api -> Mostrar a los usuarios un catálogo con todas las Apis disponibles.
 
-RF04 -> Solicitud de credenciales Api -> Los usuarios podrán solicitar un Api Key desde el portal.
+**RF04** -> Solicitud de credenciales Api -> Los usuarios podrán solicitar un Api Key desde el portal.
 
-RF05 -> Vista detallada de una Api -> Permitir ver detalles técnicos (métodos, parámetros, documentación) de cada Api
+**RF05** -> Vista detallada de una Api -> Permitir ver detalles técnicos (métodos, parámetros, documentación) de cada Api
 
-RF06 -> Ambiente de pruebas (Sandbox) -> Proveer un entorno para que los desarrolladores prueben las Apis antes de usarlas en producción.
+**RF06** -> Ambiente de pruebas (Sandbox) -> Proveer un entorno para que los desarrolladores prueben las Apis antes de usarlas en producción.
 
-RF07 -> Panel administrativo -> Panel exclusivo para gestores del Marketplace para publicar Apis, monitorear uso y administrar los usuarios.
+**RF07** -> Panel administrativo -> Panel exclusivo para gestores del Marketplace para publicar Apis, monitorear uso y administrar los usuarios.
 
-RF08 -> Gestión del ciclo de vida de Apis -> Funcionabilidad para activar, desactivar, versionar o eliminar Apis desde el panel de administración.
+**RF08** -> Gestión del ciclo de vida de Apis -> Funcionabilidad para activar, desactivar, versionar o eliminar Apis desde el panel de administración.
 
-RF09 -> Mostrar uso de Apis -> Mostrar métricas de consumo, errores, tiempo de respuesta, etc.
+**RF09** -> Mostrar uso de Apis -> Mostrar métricas de consumo, errores, tiempo de respuesta, etc.
 
 ## 2.2. Exploración de Antecedentes
 
