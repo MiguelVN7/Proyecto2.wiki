@@ -136,7 +136,7 @@ Formato estandarizado de tokens de seguridad utilizado frecuentemente en OAuth 2
 
 ## 2.2. Exploración de Antecedentes
 **1.** APIDog : https://apidog.com/apihub/
-<img width="2642" height="1624" alt="image" src="https://github.com/user-attachments/assets/4250bf41-c9e9-4f51-819a-52198f7267a9" />
+<img width="500" height="800" alt="image" src="https://github.com/user-attachments/assets/4250bf41-c9e9-4f51-819a-52198f7267a9" />
 
 
 **-Descripción:** Plataforma que permite descubrir APIs públicas, probarlas directamente y acceder a una comunidad activa.
@@ -145,7 +145,7 @@ Pantalla:
 **-Diferencias:** APIDog se enfoca en pruebas directas de APIs en su plataforma, con un entorno tipo "Postman en línea", ideal para exploración rápida. Nuestra plataforma se enfocará más en la interacción entre proveedor y consumidor, agregando elementos sociales y soporte personalizado.
 
 **2.** RapidAPI : https://rapidapi.com/hub
-<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/adbf704b-bb1c-4300-89f5-3a0ebd25c139" />
+<img width="500" height="800" alt="image" src="https://github.com/user-attachments/assets/adbf704b-bb1c-4300-89f5-3a0ebd25c139" />
 
 
 **-Descripción:** Marketplace de APIs más grande del mundo. Permite buscar, suscribirse, y consumir APIs con un sistema de pagos integrado.
