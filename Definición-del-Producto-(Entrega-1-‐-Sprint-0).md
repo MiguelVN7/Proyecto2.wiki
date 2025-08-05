@@ -217,6 +217,25 @@ Pantalla:
 
 ## 3.3. Sprint 1 Planning
 
+**HU1: Registro de usuarios**
+**Descripción:** Como usuario, quiero registrarme en la plataforma para acceder a sus funciones.
+
+**Tareas:**
+1. Diseñar interfaz de registro (frontend).
+2. Implementar formulario con validaciones (campos requeridos, formato de email, contraseñas seguras).
+3. Crear endpoint de registro (backend) con encriptación de contraseña.
+4. Guardar datos en base de datos (MySQL/PostgreSQL).
+5. Pruebas de flujo de registro (manuales y unitarias).
+
+**Criterios de aceptación:**
+ - El usuario puede registrarse con email y contraseña válidos.
+ - El sistema valida formato de email y longitud mínima de contraseña (8 caracteres).
+ - Se muestra mensaje de confirmación tras registro exitoso.
+
+**Estimación de esfuerzo:** 8 horas.
+
+**Responsable:** Juan Ignacio Lotero (Frontend) + Miguel Villegas Nicholls (Backend).
+
 # 4. Sección 4 - Diseño de la Arquitectura
 ## 4.1. Alcance
 ## 4.2. Dimensiones del Sistema y Requisitos No Funcionales
