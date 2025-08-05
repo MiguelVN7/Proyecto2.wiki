@@ -166,8 +166,11 @@ Pantalla:
 
 **Épica 1:** Gesatión de Usuarios
 **1.** Como usuario, quiero registrarme en la plataforma para acceder a sus funciones.
+
 **2.** Como usuario, quiero iniciar sesión para acceder a mi perfil.
+
 **3.** Como usuario, quiero recuperara mi contraseña para no perder mi acceso.
+
 **4.** Como usuario, quiero editarmi perfil para mantener mi información actualizada.
 
 **Épica 2:** Exploración de APIs
