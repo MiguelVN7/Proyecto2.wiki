@@ -201,7 +201,7 @@ Pantalla:
 
 ## 3.3. Sprint 1 Planning
 
-**HU1: Registro de usuarios**
+**HU1: Registro de usuarios** ->
 **Descripción:** Como usuario, quiero registrarme en la plataforma para acceder a sus funciones.
 
 **Tareas:**
@@ -220,10 +220,10 @@ Pantalla:
 
 **Responsable:** Juan Ignacio Lotero (Frontend) + Miguel Villegas Nicholls (Backend).
 
-**HU2: Inicio de sesión**
+**HU2: Inicio de sesión** -> 
 **Descripción:** Como usuario, quiero iniciar sesión para acceder a mi perfil.
 
-Tareas:
+**Tareas:**
 1. Diseñar interfaz de login (frontend).
 2. Implementar formulario con validaciones.
 3. Crear endpoint de autenticación (backend) con verificación de credenciales.
@@ -239,7 +239,56 @@ Tareas:
 
 **Responsable:** Juan Ignacio Lotero (Frontend) + Miguel Villegas Nicholls (Backend).
 
+**HU5: Ver catálogo de APIs ->  
+**Descripción:** Como consumidor, quiero ver un catálogo de APIs para elegir la que necesito.
 
+**Tareas:**
+1. Diseñar interfaz de catálogo (lista o tarjetas).
+2. Conectar con backend para obtener listado de APIs desde base de datos.
+3. Mostrar nombre, categoría y breve descripción.
+4. Asegurar diseño responsive.
+
+**Criterios de aceptación:**
+ - El catálogo muestra todas las APIs registradas.
+ - Cada API en el catálogo incluye nombre, categoría y descripción corta.
+
+**Estimación de esfuerzo:** 6 horas.
+
+**Responsable:** Juan Ignacio Lotero (Frontend) + Miguel Villegas Nicholls (Backend para endpoint).
+
+**HU6: Filtrar APIs por categoría** -> 
+**Descripción:** Como consumidor, quiero filtrar APIs por categoría para encontrar más rápido la que necesito.
+
+**Tareas:**
+1. Diseñar filtro desplegable por categorías en el catálogo.
+2. Implementar lógica en frontend para aplicar filtro.
+3. Crear/ajustar endpoint en backend que permita filtrar APIs por categoría.
+4. Pruebas de filtrado con diferentes categorías.
+
+**Criterios de aceptación:**
+ - El usuario puede seleccionar una categoría y el catálogo solo muestra APIs de esa categoría.
+ - Si no hay APIs en la categoría seleccionada, se muestra mensaje “No se encontraron resultados”.
+
+**Estimación de esfuerzo:** 4 horas.
+
+**Responsable:** Juan Ignacio Lotero (Frontend) + Miguel Villegas Nicholls (Backend).
+
+**HU8: Ver detalles técnicos de una API** -> 
+**Descripción:** Como consumidor, quiero ver los detalles técnicos de una API antes de consumirla.
+
+**Tareas:**
+1. Diseñar página de detalle de API.
+2. Mostrar descripción completa, endpoints, parámetros y ejemplos de respuesta.
+3. Conectar con backend para obtener información completa de la API.
+4. Asegurar diseño responsive y legible.
+
+**Criterios de aceptación:**
+ - El detalle muestra toda la información de la API, incluyendo endpoints y ejemplos.
+ - El usuario accede a la página de detalle desde el catálogo.
+
+**Estimación de esfuerzo:** 5 horas.
+
+**Responsable:** Juan Ignacio Lotero (Frontend) + Miguel Villegas Nicholls (Backend).
 
 
 # 4. Sección 4 - Diseño de la Arquitectura
