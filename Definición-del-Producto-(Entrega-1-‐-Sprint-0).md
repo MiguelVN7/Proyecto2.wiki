@@ -220,6 +220,28 @@ Pantalla:
 
 **Responsable:** Juan Ignacio Lotero (Frontend) + Miguel Villegas Nicholls (Backend).
 
+**HU2: Inicio de sesión**
+**Descripción:** Como usuario, quiero iniciar sesión para acceder a mi perfil.
+
+Tareas:
+1. Diseñar interfaz de login (frontend).
+2. Implementar formulario con validaciones.
+3. Crear endpoint de autenticación (backend) con verificación de credenciales.
+4. Generar token JWT en caso de login exitoso.
+5. Pruebas del flujo de inicio de sesión.
+
+**Criterios de aceptación:**
+ - El usuario puede iniciar sesión con credenciales válidas.
+ - Si las credenciales son inválidas, se muestra mensaje de error.
+ - El sistema mantiene la sesión activa hasta cerrar sesión.
+
+**Estimación de esfuerzo:** 6 horas.
+
+**Responsable:** Juan Ignacio Lotero (Frontend) + Miguel Villegas Nicholls (Backend).
+
+
+
+
 # 4. Sección 4 - Diseño de la Arquitectura
 ## 4.1. Alcance
 ## 4.2. Dimensiones del Sistema y Requisitos No Funcionales
