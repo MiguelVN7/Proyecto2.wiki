@@ -167,53 +167,37 @@ Pantalla:
 **Épica 1:** Gesatión de Usuarios
 
 **1.** Como usuario, quiero registrarme en la plataforma para acceder a sus funciones.
-
 **2.** Como usuario, quiero iniciar sesión para acceder a mi perfil.
-
 **3.** Como usuario, quiero recuperara mi contraseña para no perder mi acceso.
-
 **4.** Como usuario, quiero editarmi perfil para mantener mi información actualizada.
 
 **Épica 2:** Exploración de APIs
 
 **5.** Como consumidor, quiero ver un catálogo de APIs para elegir la que necesito.
-
 **6.** Como consumidor, quiero filtrar APIs por categoría para encontrar más rápido.
-
 **7.** Como consumidor, quiero buscar APIs por palabra clave.
-
 **8.** Como consumidor, quiero ver los detalles técnicos de una API antes de consumirla.
 
 **Épica 3:** Consumo de APIs
 
 **9.** Como consumidor, quiero solicitar credenciales (API Key) para usar una API.
-
 **10.** Como consumidor, quiero probar la API en un sandbox antes de integrarla.
-
 **11.** Como consumidor, quiero suscribirme a un plan de consumo.
-
 **12.** Como consumidor, quiero ver el historial de llamadas a la API que realicé.
 
 **Épica 4:** Publicación de APIs
 
 **13.** Como proveedor, quiero registrar una nueva API.
-
 **14.** Como proveedor, quiero subir la documentación técnica (OpenAPI).
-
 **15.** Como proveedor,quiero definir los planes de uso de mi API.
-
 **16.** Como proveedor, quiero editar o eliminar una API publicada.
 
 **Épica 5:** Administración de Marketplace 
 
 **17.** Como administrador, quiero aprobar APIs antes de su publicación.
-
 **18.** Como administrador, quiero suspender APIs que incumplan políticas.
-
 **19.** Como administrador, quiero ver estadísticas globales de uso.
-
 **20.** Como administrador, quiero gestionar usuarios y roles.
-
 
 ## 3.3. Sprint 1 Planning
 
