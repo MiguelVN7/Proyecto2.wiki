@@ -12,32 +12,30 @@ La aplicación integrará elementos de gamificación para incentivar la particip
 * **Miguel Villegas Nicholls:** [mjvillegan@eafit.edu.co](mailto:mjvillegan@eafit.edu.co) - Backend Developer
 
 ## 1.3. Público Objetivo y Contexto
-**Usuarios Internos (Bancolombia)**
-* **Gestor de Producto de APIs / Administrador del Marketplace:** Es el dueño de la plataforma. Busca es maximizar el valor del ecosistema de APIs. Se encarga de definir qué APIs se publican, gestionar su ciclo de vida (activación, versionado, retiro), analizar las métricas de uso y rendimiento, y establecer los modelos de negocio (monetización si es para terceros).
+La aplicación está diseñada para ser utilizada por dos tipos principales de usuarios:
 
-* **Desarrollador de APIs (Backend):** Es el constructor técnico. Su meta es crear APIs seguras, eficientes y que cumplan con los estándares definidos (BIAN). Interactúa con la plataforma para desplegar, probar y documentar las APIs que conectan con los sistemas internos del banco.
+**1.3.1. Ciudadanos reportantes**
 
-* **Especialista en Seguridad:** Su principal preocupación es la seguridad y la integridad del banco. Define e implementa las políticas de seguridad (OAuth 2.0, FAPI), audita los registros de acceso y garantiza que la arquitectura sea robusta y cumpla con la regulación.
+Son personas que transitan o residen en áreas urbanas o rurales y que, durante sus actividades diarias, detectan residuos mal dispuestos en el espacio público. Pueden ser estudiantes, trabajadores, comerciantes, turistas o cualquier miembro de la comunidad con acceso a un dispositivo móvil Android; sin embargo, se buscará que el público objetivo sean niños o adolescentes estudiantes. Estos interactúan con la aplicación para tomar fotografías, enviar reportes con ubicación georreferenciada y obtener recompensas mediante el sistema de gamificación.
+
+**1.3.2. Empresas o entidades gestoras de residuos**
+
+Son organizaciones públicas o privadas responsables de la recolección, transporte y disposición final de residuos. Reciben los reportes generados por los ciudadanos, visualizan la ubicación y el tipo de residuo clasificado por la IA, y actualizan el estado de la recolección en el sistema. Pueden operar en áreas específicas, como barrios, municipios o regiones completas, dependiendo de su cobertura.
+
+**Sistemas de software y hardware involucrados**
+* **Dispositivo móvil Android:** utilizado por los ciudadanos para capturar fotografías, obtener coordenadas GPS, visualizar su historial de reportes y consultar el ranking de usuarios.
+
+* **Servidor backend y base de datos:** sistema en la nube encargado de almacenar la información de los reportes, procesar la clasificación de residuos mediante IA, gestionar usuarios y asignar incidencias a las empresas.
+
+* **Modelo de inteligencia artificial:** componente de software que analiza las imágenes capturadas y determina la categoría del residuo (aprovechable, orgánico, no aprovechable).
+
+* **Plataforma web o aplicación para empresas:** interfaz para que las entidades gestoras consulten y gestionen los reportes recibidos.
+
+* **Servicios de geolocalización y mapas:** APIs que permiten registrar y mostrar la ubicación exacta de cada reporte.
+
+* **Sistema de notificaciones push:** herramienta para alertar a las empresas sobre nuevos reportes y a los ciudadanos sobre el estado de sus incidencias.
 
 
-**Usuarios Externos o Consumidores**
-* **Desarrollador Externo (de Fintechs o Socios):** Es el consumidor principal de la plataforma. Su objetivo es integrar las APIs de Bancolombia en sus propias aplicaciones de la forma más rápida y sencilla posible. Su viaje se centra en el Portal de Desarrolladores, donde necesita descubrir APIs, leer documentación clara, obtener credenciales (API keys), y probar las funcionalidades en un entorno seguro (sandbox).
-
-* **Desarrollador Interno:** Es el trabajador de Bancolombia al cual le puede interesar usar una API desarrollada por otra área del Banco. Contará con las mismas herramientas que los desarrolladores externos. Debe estar autenticado con su correo dle banco.
-
-* **Líder de Producto / Gerente de Alianzas (Externo):** Es el decisor de negocio del lado del socio. Su meta es evaluar si las APIs de Bancolombia pueden ayudarle a cumplir sus objetivos de negocio. Explora el catálogo de APIs desde una perspectiva funcional y de costos para decidir si establece una alianza técnica con el banco.
-
-**Software**
-* **Sistemas Core Bancarios:** Son el cerebro transaccional del banco (ej. sistemas en AS/400, Mainframes). El marketplace sirve para mostrar, de forma modernizada, segura y controlada las funcionalidades de estos sistemas (como consultas de saldo, transferencias, etc.).
-
-* **Microservicios Internos:** Son servicios más pequeños y modernos que ejecutan funciones específicas (ej. un servicio de cálculo de riesgo, un motor de notificaciones, etc.). Las APIs del marketplace pueden orquestar llamadas a varios de estos microservicios para componer una funcionalidad de negocio completa.
-
-* **Aplicaciones de Terceros (o internas):** Son las aplicaciones de los consumidores. Es el software (apps móviles, plataformas web) desarrollado por los consumidores del marketplace que realiza las llamadas a las APIs de Bancolombia para ofrecer un producto a sus propios clientes.
-
-**Hardware**
-* **Infraestructura de Nube:** Donde estará la plataforma. El API Gateway, el Portal de Desarrolladores y los servicios de soporte se desplegarán sobre hardware gestionado por proveedores de nube (ej. AWS, Google Cloud, Azure) para garantizar alta disponibilidad, escalabilidad y seguridad. 
-
-* **Dispositivos de Usuario Final:** Son el punto final de la interacción. Se trata de los celulares, tablets y computadores de los clientes que utilizan las aplicaciones de los socios, las cuales a su vez consumen las APIs del banco.
 
 ## 1.4. Descripción del Proceso de Interacción.
 **Usuarios Internos (Bancolombia)**
