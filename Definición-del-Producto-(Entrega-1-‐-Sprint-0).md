@@ -204,40 +204,65 @@ Conjunto de herramientas de software y hardware que integran la aplicación móv
 ## 2.1. Requisitos Funcionales
 
 **RF-01. Registro y autenticación de usuarios**
+
 El sistema deberá permitir el registro y autenticación de usuarios (ciudadanos y empresas gestoras) mediante correo electrónico y contraseña, validando la unicidad del correo y aplicando cifrado seguro de contraseñas antes de su almacenamiento.
 
 **RF-02. Captura de fotografía de residuo**
+
 El sistema deberá permitir al usuario ciudadano capturar, desde la aplicación móvil, una fotografía del residuo utilizando la cámara del dispositivo, asegurando una resolución mínima de 800x600 píxeles.
 
 **RF-03. Obtención automática de ubicación**
+
 El sistema deberá obtener automáticamente las coordenadas GPS (latitud y longitud) del lugar donde se toma la fotografía, con una precisión mínima de ±10 metros, y asociarlas al reporte.
 
 **RF-04. Clasificación automática de residuos mediante IA**
+
 El sistema deberá procesar cada fotografía enviada por el ciudadano mediante un modelo de inteligencia artificial, clasificando el residuo en una de las categorías predefinidas (aprovechable, orgánico, no aprovechable) y calculando un porcentaje de confianza.
 
 **RF-05. Asignación automática de prioridad**
+
 El sistema deberá asignar un nivel de prioridad (alta, media, baja) a cada reporte, basándose en criterios como tipo de residuo, tamaño estimado y número de reportes cercanos en un radio de 200 metros.
 
 **RF-06. Envío de reporte al servidor**
+
 El sistema deberá enviar al backend la información del reporte (fotografía, coordenadas GPS, fecha/hora, clasificación, prioridad, usuario emisor) en un solo paquete de datos, garantizando su almacenamiento seguro.
 
 **RF-07. Visualización y seguimiento de reportes por el ciudadano**
+
 El sistema deberá permitir al ciudadano visualizar el historial de reportes realizados, junto con su estado actual (abierto, asignado, en curso, recogido) y la fecha de la última actualización.
 
 **RF-08. Recepción y gestión de reportes por la empresa gestora**
+
 El sistema deberá permitir a las empresas gestoras acceder, desde una interfaz web o móvil, a la lista de reportes disponibles, pudiendo filtrarlos por estado, prioridad, tipo de residuo y ubicación.
 
 **RF-09. Actualización de estado de reporte por la empresa**
+
 El sistema deberá permitir a las empresas gestoras modificar el estado de un reporte y subir una fotografía de evidencia posterior a la recolección, almacenando la fecha y hora de cierre.
 
 **RF-10. Sistema de notificaciones push**
+
 El sistema deberá enviar notificaciones push al ciudadano para informar sobre la creación, actualización y cierre de sus reportes, así como a las empresas para avisarles de nuevos reportes en su zona de cobertura.
 
 **RF-11. Módulo de gamificación**
+
 El sistema deberá asignar puntos y logros a los ciudadanos en función del número de reportes válidos y de su impacto, actualizando en tiempo real un ranking visible para todos los usuarios.
 
 **RF-12. Panel de control administrativo**
+
 El sistema deberá contar con un panel de administración que permita gestionar usuarios, revisar métricas de uso, exportar reportes y realizar ajustes a las categorías y prioridades.
+
+**RF-13. Validación de duplicados de reportes**
+
+El sistema deberá detectar y marcar como duplicados aquellos reportes que coincidan en tipo de residuo y estén ubicados en un radio de 10 metros respecto a un reporte previo registrado en las últimas 24 horas, notificando al usuario que el reporte ya existe.
+
+**RF-14. Integración con servicios de mapas interactivos**
+
+El sistema deberá mostrar, tanto a ciudadanos como a empresas gestoras, la ubicación de los reportes sobre un mapa interactivo que permita acercar/alejar (zoom) y cambiar entre vista de mapa y vista satelital.
+
+**RF-15. Exportación de reportes en formato CSV/Excel**
+
+El sistema deberá permitir a los administradores y empresas gestoras exportar los reportes filtrados (por fecha, zona, tipo de residuo o estado) en formato CSV o Excel para análisis externo.
+
 
 
 
