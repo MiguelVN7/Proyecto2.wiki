@@ -203,23 +203,43 @@ Conjunto de herramientas de software y hardware que integran la aplicación móv
 # 2. Sección 2 - Determinación de Necesidades
 ## 2.1. Requisitos Funcionales
 
-**RF01** ->	Registro de usuarios desarrolladores ->	Permitir que los usuarios externos se registren en el portal de desarrolladores.
+**RF-01. Registro y autenticación de usuarios**
+El sistema deberá permitir el registro y autenticación de usuarios (ciudadanos y empresas gestoras) mediante correo electrónico y contraseña, validando la unicidad del correo y aplicando cifrado seguro de contraseñas antes de su almacenamiento.
 
-**RF02** -> Autenticación segura -> Proveer un mecanismo de auntenticación basado en OAuth 2.0 para acceso a las APis.
+**RF-02. Captura de fotografía de residuo**
+El sistema deberá permitir al usuario ciudadano capturar, desde la aplicación móvil, una fotografía del residuo utilizando la cámara del dispositivo, asegurando una resolución mínima de 800x600 píxeles.
 
-**RF03** -> Consulta de catálogo de un Api -> Mostrar a los usuarios un catálogo con todas las Apis disponibles.
+**RF-03. Obtención automática de ubicación**
+El sistema deberá obtener automáticamente las coordenadas GPS (latitud y longitud) del lugar donde se toma la fotografía, con una precisión mínima de ±10 metros, y asociarlas al reporte.
 
-**RF04** -> Solicitud de credenciales Api -> Los usuarios podrán solicitar un Api Key desde el portal.
+**RF-04. Clasificación automática de residuos mediante IA**
+El sistema deberá procesar cada fotografía enviada por el ciudadano mediante un modelo de inteligencia artificial, clasificando el residuo en una de las categorías predefinidas (aprovechable, orgánico, no aprovechable) y calculando un porcentaje de confianza.
 
-**RF05** -> Vista detallada de una Api -> Permitir ver detalles técnicos (métodos, parámetros, documentación) de cada Api
+**RF-05. Asignación automática de prioridad**
+El sistema deberá asignar un nivel de prioridad (alta, media, baja) a cada reporte, basándose en criterios como tipo de residuo, tamaño estimado y número de reportes cercanos en un radio de 200 metros.
 
-**RF06** -> Ambiente de pruebas (Sandbox) -> Proveer un entorno para que los desarrolladores prueben las Apis antes de usarlas en producción.
+**RF-06. Envío de reporte al servidor**
+El sistema deberá enviar al backend la información del reporte (fotografía, coordenadas GPS, fecha/hora, clasificación, prioridad, usuario emisor) en un solo paquete de datos, garantizando su almacenamiento seguro.
 
-**RF07** -> Panel administrativo -> Panel exclusivo para gestores del Marketplace para publicar Apis, monitorear uso y administrar los usuarios.
+**RF-07. Visualización y seguimiento de reportes por el ciudadano**
+El sistema deberá permitir al ciudadano visualizar el historial de reportes realizados, junto con su estado actual (abierto, asignado, en curso, recogido) y la fecha de la última actualización.
 
-**RF08** -> Gestión del ciclo de vida de Apis -> Funcionabilidad para activar, desactivar, versionar o eliminar Apis desde el panel de administración.
+**RF-08. Recepción y gestión de reportes por la empresa gestora**
+El sistema deberá permitir a las empresas gestoras acceder, desde una interfaz web o móvil, a la lista de reportes disponibles, pudiendo filtrarlos por estado, prioridad, tipo de residuo y ubicación.
 
-**RF09** -> Mostrar uso de Apis -> Mostrar métricas de consumo, errores, tiempo de respuesta, etc.
+**RF-09. Actualización de estado de reporte por la empresa**
+El sistema deberá permitir a las empresas gestoras modificar el estado de un reporte y subir una fotografía de evidencia posterior a la recolección, almacenando la fecha y hora de cierre.
+
+**RF-10. Sistema de notificaciones push**
+El sistema deberá enviar notificaciones push al ciudadano para informar sobre la creación, actualización y cierre de sus reportes, así como a las empresas para avisarles de nuevos reportes en su zona de cobertura.
+
+**RF-11. Módulo de gamificación**
+El sistema deberá asignar puntos y logros a los ciudadanos en función del número de reportes válidos y de su impacto, actualizando en tiempo real un ranking visible para todos los usuarios.
+
+**RF-12. Panel de control administrativo**
+El sistema deberá contar con un panel de administración que permita gestionar usuarios, revisar métricas de uso, exportar reportes y realizar ajustes a las categorías y prioridades.
+
+
 
 ## 2.2. Exploración de Antecedentes
 **1.** APIDog : https://apidog.com/apihub/
