@@ -113,62 +113,7 @@ Ciudadano reporta → Sistema procesa → Empresa recibe y actúa → Sistema no
 Este ciclo se repite, generando un historial que sirve para métricas, estadísticas de limpieza y análisis de zonas críticas.
 
 ## 1.5. Glosario de Términos
-**API (Application Programming Interface - Interfaz de Programación de Aplicaciones):**
-Es un contrato digital que define cómo dos sistemas de software pueden comunicarse entre sí. En este proyecto, es el "puente" seguro que permite a las aplicaciones de terceros (fintechs) utilizar las funcionalidades y datos de Bancolombia.
 
-**API Gateway (Pasarela de APIs):**
-Componente tecnológico central que actúa como el único punto de entrada para todas las solicitudes a las APIs. Funciona como un "policía de tránsito y seguridad" que gestiona el tráfico, aplica políticas de seguridad, dirige las solicitudes a los sistemas internos correctos y registra la actividad.
-
-**API Marketplace (Mercado de APIs):**
-Plataforma o "centro comercial digital" donde una organización, en este caso Bancolombia, centraliza, gestiona, expone y potencialmente monetiza su catálogo de APIs. Sirve tanto para consumidores externos (socios, fintechs) como internos (otras áreas del banco).
-
-**BIAN (Banking Industry Architecture Network):**
-Un marco de referencia (no es un software) que proporciona un "mapa" o "plano" estandarizado para la arquitectura de la industria bancaria. Descompone al banco en "Dominios de Servicio" (ej. Pagos, Gestión de Clientes), lo que permite diseñar APIs consistentes y estandarizadas.
-
-**Ciclo de Vida de la API (API Lifecycle):**
-El proceso completo de gestión de una API, que incluye las fases de diseño, desarrollo, pruebas, publicación, mantenimiento, versionado y, finalmente, su retiro (obsolescencia).
-
-**Core Bancario:**
-Se refiere a los sistemas informáticos centrales y a menudo heredados (legacy) que procesan las operaciones diarias de un banco, como transacciones, saldos de cuentas y gestión de clientes. Las APIs actúan como una capa moderna para interactuar con estos sistemas.
-
-**Developer Experience (DevEx - Experiencia del Desarrollador):**
-Métrica que califica cuán fácil, agradable y eficiente es para un desarrollador (interno o externo) encontrar, entender, probar e integrar las APIs ofrecidas en el marketplace. Una buena DevEx es crucial para la adopción de la plataforma.
-
-**FAPI (Financial-grade API):**
-Un perfil de seguridad avanzado y más estricto que se construye sobre OAuth 2.0. Está diseñado específicamente para proteger transacciones de alto riesgo, como las que ocurren en el ecosistema de Open Banking, previniendo el robo o mal uso de credenciales.
-
-**Monetización de APIs:**
-La estrategia de negocio para generar ingresos directamente desde las APIs. Los modelos comunes incluyen el pago por uso (por cada llamada a la API), suscripciones mensuales con un límite de llamadas, o planes por niveles con diferentes capacidades.
-
-**OAuth 2.0:**
-El estándar de la industria para la autorización delegada. Permite que una aplicación de terceros obtenga un acceso limitado a los recursos de un usuario (ej. su información de cuenta) en su nombre, sin que el usuario tenga que compartir su contraseña directamente con la aplicación.
-
-**Open Banking (Banca Abierta):**
-Un modelo de negocio y práctica regulatoria que exige a los bancos compartir de forma segura los datos financieros de sus clientes con terceros autorizados a través de APIs, siempre con el consentimiento explícito del cliente. Su objetivo es fomentar la competencia y la innovación.
-
-**OpenAPI Specification:**
-Un estándar técnico, legible por máquinas y personas, para describir y documentar APIs de tipo RESTful. Funciona como el "manual de instrucciones" o "contrato" de una API, detallando sus endpoints, métodos, parámetros y estructuras de datos.
-
-**Portal de Desarrolladores (Developer Portal):**
-El "escaparate" o la "vitrina" pública del Marketplace de APIs. Es el sitio web al que acceden los desarrolladores para descubrir el catálogo de APIs, leer la documentación técnica, registrarse, obtener credenciales de seguridad y probar las APIs en el Sandbox.
-
-**REST (Representational State Transfer):**
-Un estilo de arquitectura de software utilizado para diseñar aplicaciones en red. Las APIs RESTful son el estándar de facto para la comunicación web debido a su simplicidad, escalabilidad y uso de protocolos estándar como HTTP.
-
-**Sandbox (Entorno de Pruebas):**
-Una "caja de arena" o un ambiente de pruebas seguro y aislado que replica el comportamiento de las APIs de producción. Permite a los desarrolladores experimentar e integrar las APIs sin afectar datos reales ni sistemas productivos.
-
-**Token:**
-Una "credencial digital" temporal y segura que una aplicación recibe después de un proceso de autenticación exitoso. La aplicación presenta este token en cada llamada a la API para demostrar que tiene permiso para acceder al recurso solicitado.
-
-**CI/CD (Integración y Entrega Continua):**
-Metodología automatizada para integrar, validar y desplegar cambios de software rápidamente.
-
-**API Proxy:**
-Componente que actúa como intermediario entre el API Gateway y los sistemas backend, encapsulando lógica técnica y simplificando la exposición de servicios.
-
-**JSON Web Token (JWT):**
-Formato estandarizado de tokens de seguridad utilizado frecuentemente en OAuth 2.0 y FAPI.
 
 # 2. Sección 2 - Determinación de Necesidades
 ## 2.1. Requisitos Funcionales
