@@ -312,7 +312,7 @@ Falta ponerlas: capturas de pantalla de las reuniones con fecha y hora.
 
 **- Imágenes:**
 
-<img width="1528" height="1772" alt="image" src="https://github.com/user-attachments/assets/78968e29-7e31-4a3c-a2dc-194f890212ab" />
+<img width="1528" height="910" alt="image" src="https://github.com/user-attachments/assets/78968e29-7e31-4a3c-a2dc-194f890212ab" />
 
 
 # 3. Sección 3 - User Story Mapping y Backlog de la Solución
