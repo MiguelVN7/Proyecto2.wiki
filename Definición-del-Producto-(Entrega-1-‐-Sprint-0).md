@@ -263,34 +263,36 @@ El sistema deberá mostrar, tanto a ciudadanos como a empresas gestoras, la ubic
 
 El sistema deberá permitir a los administradores y empresas gestoras exportar los reportes filtrados (por fecha, zona, tipo de residuo o estado) en formato CSV o Excel para análisis externo.
 
+### 2.1.1. Documentación del Proceso
+**2.1.1.1. Técnicas Usadas:**
+* **Entrevistas semiestructuradas:** se realizaron con el representante de Globant (Juan Guillermo Florez) buscando indagar un poco más en qué era lo que deseaban; cuáles eran las funcionalidades que verían ver en la aplicación; para así poder obtener información directamente y comprender cuáles eran las necesidades de cada tipo de usuario.
 
+* **Brainstorming:** entre los miembros del equipo de desarrollo se llevó a cabo una reunión en donde, a partir de la información obtenida de la entrevista semiestructurada, discutimos sobre cuáles podían ser los requisitos y las funcionalidades más importantes a desarrollar.
+
+* **Análisis de sistemas similares:** como se podrá ver en el siguiente numeral (2.2) se realizó una identificación de aplicaciones o sistemas similares, buscando identificar qué funcionalidades de estos podrían ser traídas al nuestro para construirlo de la forma más completa posible.
+
+**2.1.1.2. Evidencias del proceso:**
+Falta ponerlas: capturas de pantalla de las reuniones con fecha y hora.
 
 
 ## 2.2. Exploración de Antecedentes
-**1.** APIDog : https://apidog.com/apihub/
-<img width="650" height="500" alt="image" src="https://github.com/user-attachments/assets/4250bf41-c9e9-4f51-819a-52198f7267a9" />
+**1.** 
 
+**-Descripción:** 
 
-**-Descripción:** Plataforma que permite descubrir APIs públicas, probarlas directamente y acceder a una comunidad activa.
-Pantalla:
+**-Diferencias:** 
 
-**-Diferencias:** APIDog se enfoca en pruebas directas de APIs en su plataforma, con un entorno tipo "Postman en línea", ideal para exploración rápida. Nuestra plataforma se enfocará más en la interacción entre proveedor y consumidor, agregando elementos sociales y soporte personalizado.
+**2.** 
 
-**2.** RapidAPI : https://rapidapi.com/hub
-<img width="650" height="500" alt="image" src="https://github.com/user-attachments/assets/adbf704b-bb1c-4300-89f5-3a0ebd25c139" />
+**-Descripción:** 
 
+**-Diferencias:** 
 
-**-Descripción:** Marketplace de APIs más grande del mundo. Permite buscar, suscribirse, y consumir APIs con un sistema de pagos integrado.
-Pantalla:
+**3.** 
 
-**-Diferencias:** Aunque es muy completo, RapidAPI está más orientado a empresas o desarrolladores avanzados. Nuestra solución estará más enfocada en desarrolladores locales o principiantes, con una experiencia más guiada y sencilla.
+**-Descripción:** 
 
-**3.** BBVA API Market : https://www.bbvaapimarket.com/es/banking-apis/
-
-**-Descripción:** Plataforma que expone las APIs del banco BBVA para facilitar la integración de servicios financieros (pagos, cuentas, etc.).
-Pantalla:
-
-**-Diferencias:** Es una plataforma de APIs de un único proveedor (BBVA), enfocada en servicios financieros. Nuestra plataforma será un marketplace abierto donde cualquier desarrollador o empresa podrá ofrecer y consumir APIs de cualquier tipo (educativas, salud, clima, etc.).
+**-Diferencias:** 
 
 # 3. Sección 3 - User Story Mapping y Backlog de la Solución
 ## 3.1. Story Mapping
