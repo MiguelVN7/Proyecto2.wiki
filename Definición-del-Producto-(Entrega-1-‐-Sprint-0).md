@@ -276,23 +276,29 @@ Falta ponerlas: capturas de pantalla de las reuniones con fecha y hora.
 
 
 ## 2.2. Exploración de Antecedentes
-**1.** 
+**1. Snap Send Solve:** https://www.snapsendsolve.com/  
 
-**-Descripción:** 
+**- Descripción:** App disponible en Australia y Nueva Zelanda que permite reportar problemas comunitarios (como basura, grafiti, árboles caídos) mediante fotos y geolocalización. La información se envía a autoridades municipales para su gestión.
 
-**-Diferencias:** 
+**- Diferencias:** Tiene una cobertura amplia de autoridades (“solvers”) y ha gestionado millones de reportes. Su enfoque es en colaboración ciudadana con autoridades, pero no incorpora clasificación automática ni gamificación.
 
-**2.** 
+**- Imágenes:**
 
-**-Descripción:** 
+**2. Litterati:** https://www.litterati.org/ 
 
-**-Diferencias:** 
+**- Descripción:** App global que permite a los usuarios fotografiar basura, etiquetarla, y contribuir a un mapa y base de datos mundial de residuos; útil para políticas ambientales y diseño de empaques.
 
-**3.** 
+**- Diferencias:** Su fuerza reside en el etiquetado colaborativo y análisis global de datos. Sin embargo, no está diseñada para que autoridades recojan la basura ni incluye gamificación o clasificación automática.
 
-**-Descripción:** 
+**- Imágenes:**
 
-**-Diferencias:** 
+**3. Trashy App: ** https://trashyapp.com/
+
+**- Descripción:** Aplicación sencilla que permite a los usuarios reportar basura sobre un mapa. Se elige el tipo de residuo, se califica el nivel de basura (mínimo, moderado, severo) y se puede subir una foto para localizar el punto exacto.
+
+**- Diferencias:** No utiliza IA ni clasificación automática, y carece de mecánicas de gamificación o conexión con empresas de recolección. Tampoco gestiona prioridad ni seguimiento del reporte por parte de terceros.
+
+**- Imágenes:**
 
 # 3. Sección 3 - User Story Mapping y Backlog de la Solución
 ## 3.1. Story Mapping
