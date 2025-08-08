@@ -283,6 +283,7 @@ Falta ponerlas: capturas de pantalla de las reuniones con fecha y hora.
 **- Diferencias:** Tiene una cobertura amplia de autoridades (“solvers”) y ha gestionado millones de reportes. Su enfoque es en colaboración ciudadana con autoridades, pero no incorpora clasificación automática ni gamificación.
 
 **- Imágenes:**
+
 <img width="527" height="900" alt="image" src="https://github.com/user-attachments/assets/a1c05f74-0e04-4297-9146-19b09cbcbff6" />
 
 
@@ -293,16 +294,18 @@ Falta ponerlas: capturas de pantalla de las reuniones con fecha y hora.
 **- Diferencias:** Su fuerza reside en el etiquetado colaborativo y análisis global de datos. Sin embargo, no está diseñada para que autoridades recojan la basura ni incluye gamificación o clasificación automática.
 
 **- Imágenes:**
+
 <img width="836" height="516" alt="image" src="https://github.com/user-attachments/assets/59df73c1-3020-4802-8c03-b60b3455c57c" />
 
 
-**3. Trashy App: ** https://trashyapp.com/
+**3. Trashy App:** https://trashyapp.com/
 
 **- Descripción:** Aplicación sencilla que permite a los usuarios reportar basura sobre un mapa. Se elige el tipo de residuo, se califica el nivel de basura (mínimo, moderado, severo) y se puede subir una foto para localizar el punto exacto.
 
 **- Diferencias:** No utiliza IA ni clasificación automática, y carece de mecánicas de gamificación o conexión con empresas de recolección. Tampoco gestiona prioridad ni seguimiento del reporte por parte de terceros.
 
 **- Imágenes:**
+
 <img width="1528" height="1772" alt="image" src="https://github.com/user-attachments/assets/78968e29-7e31-4a3c-a2dc-194f890212ab" />
 
 
