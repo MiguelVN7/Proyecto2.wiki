@@ -113,7 +113,92 @@ Ciudadano reporta → Sistema procesa → Empresa recibe y actúa → Sistema no
 Este ciclo se repite, generando un historial que sirve para métricas, estadísticas de limpieza y análisis de zonas críticas.
 
 ## 1.5. Glosario de Términos
+**API (Interfaz de Programación de Aplicaciones):**
+Conjunto de definiciones y protocolos que permite la comunicación e intercambio de datos entre diferentes sistemas o servicios.
 
+**Aplicación móvil gamificada:**
+Aplicación para dispositivos móviles que incorpora elementos de juego (puntos, niveles, insignias) con el fin de motivar y aumentar la participación de los usuarios en actividades específicas.
+
+**Aprovechables:**
+Residuos que pueden ser reciclados o reutilizados, como plásticos, vidrio, metales, papel o cartón.
+
+**Base de datos en la nube:**
+Repositorio digital alojado en servidores remotos que permite almacenar, organizar y recuperar información a través de internet, sin necesidad de infraestructura local.
+
+**Backend:**
+Parte de la aplicación que se ejecuta en el servidor y gestiona el procesamiento de datos, almacenamiento, lógica de negocio y comunicación con la base de datos y servicios externos.
+
+**Clasificación automática:**
+Proceso mediante el cual un sistema de inteligencia artificial analiza una imagen para determinar la categoría del residuo representado.
+
+**Cobertura geográfica:**
+Área delimitada (barrios, municipios o regiones) en la cual una empresa o entidad ofrece su servicio de recolección de residuos.
+
+**Coordenadas GPS:**
+Valores numéricos que indican la latitud y longitud de una ubicación geográfica obtenida mediante el Sistema de Posicionamiento Global (GPS).
+
+**Credenciales de usuario:**
+Conjunto de datos (correo electrónico, contraseña u otros métodos de autenticación) utilizados para verificar la identidad del usuario en el sistema.
+
+**Empresa Gestora de Residuos:**
+Organización pública o privada encargada de la recolección, transporte, tratamiento y disposición final de los residuos.
+
+**Flujo de trabajo:**
+Secuencia de pasos o tareas que sigue un proceso, desde que se inicia hasta que se completa. En este caso, el ciclo desde que un ciudadano reporta un residuo hasta que la empresa lo recoge.
+
+**Frontend:**
+Parte visible e interactiva de una aplicación con la que el usuario final interactúa directamente.
+
+**Gamificación:**
+Estrategia que aplica mecánicas y dinámicas de juego en contextos no lúdicos para motivar la participación y mejorar la experiencia del usuario.
+
+**Georreferenciación:**
+Proceso de asociar información (en este caso, un reporte de residuo) con coordenadas geográficas para ubicarlo en un mapa.
+
+**Historial de reportes:**
+Registro de las incidencias enviadas por un usuario, incluyendo fechas, ubicaciones, estados y recompensas obtenidas.
+
+**Incidencia:**
+Reporte generado por un ciudadano que contiene la fotografía de un residuo, su ubicación georreferenciada, clasificación y prioridad para su recolección.
+
+**Inteligencia Artificial (IA):**
+Tecnología que permite a las computadoras realizar tareas que normalmente requieren inteligencia humana, como el reconocimiento de imágenes.
+
+**Microservicio de IA:**
+Servicio independiente que recibe datos (en este caso, imágenes de residuos), los procesa mediante un modelo entrenado y devuelve un resultado (categoría del residuo y nivel de confianza).
+
+**Modelo entrenado:**
+Algoritmo de inteligencia artificial que ha sido ajustado previamente con datos de ejemplo para reconocer patrones y tomar decisiones, como clasificar imágenes de residuos.
+
+**No aprovechables:**
+Residuos que no pueden ser reciclados ni reutilizados y deben ser dispuestos en rellenos sanitarios, como papel higiénico usado, colillas de cigarrillo, servilletas sucias o empaques contaminados.
+
+**Notificaciones Push:**
+Mensajes enviados por la aplicación a los dispositivos móviles de los usuarios para informar sobre eventos relevantes, incluso si la app no está abierta.
+
+**Optimización de rutas:**
+Proceso de cálculo para determinar el orden y trayecto más eficiente para que una empresa recoja los residuos reportados.
+
+**Orgánicos:**
+Residuos biodegradables de origen vegetal o animal, como restos de comida, cáscaras, hojas y poda.
+
+**Panel de control:**
+Interfaz que concentra datos, métricas y opciones de gestión para administradores o empresas gestoras.
+
+**Prioridad:**
+Nivel de urgencia asignado a un reporte según criterios como el tipo de residuo, su tamaño estimado, la ubicación o la cantidad de reportes cercanos.
+
+**Reporte:**
+Acción de registrar en el sistema la existencia de un residuo, incluyendo su foto, ubicación, categoría y cualquier otra información asociada.
+
+**Servicios de geolocalización y mapas:**
+APIs que permiten obtener, procesar y mostrar en un mapa la ubicación de un reporte.
+
+**Sistema de autenticación:**
+Mecanismo que verifica la identidad de un usuario antes de permitirle el acceso al sistema.
+
+**Sistema de Gestión de Residuos (SIGRU):**
+Conjunto de herramientas de software y hardware que integran la aplicación móvil, el backend, la inteligencia artificial y los servicios externos para gestionar el flujo de reportes y recolecciones.
 
 # 2. Sección 2 - Determinación de Necesidades
 ## 2.1. Requisitos Funcionales
