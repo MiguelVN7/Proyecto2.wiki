@@ -40,6 +40,7 @@ Son organizaciones públicas o privadas responsables de la recolección, transpo
 flowchart LR
   %% Diagrama de Contexto - Gestión de Residuos (Nivel 0)
 
+  %% Estilos
   classDef actor fill:#f6f8fa,stroke:#57606a,color:#24292f;
   classDef system fill:#e6fffb,stroke:#0b7285,color:#0b7285;
   classDef service fill:#fff3bf,stroke:#e67700,color:#7f4f00;
@@ -50,51 +51,66 @@ flowchart LR
   E[(Empresa Gestora - Web/App)]:::actor
 
   %% Sistema principal
-  S[[App de Gestion de Residuos]]:::system
+  S[[App de Gestión de Residuos]]:::system
 
   %% Servicios externos
-  G[(Servicios de Geolocalizacion y Mapas - API)]:::service
-  IA[(Microservicio IA - Clasificacion de Imagenes)]:::service
-  N[(Servicio de Notificaciones Push - FCM u otro)]:::service
-  ST[(Almacenamiento de Imagenes - Cloud Storage/S3)]:::datastore
+  G[(Servicios de Geolocalización y Mapas - API)]:::service
+  IA[(Microservicio IA - Clasificación de Imágenes)]:::service
+  N[(Notificaciones Push - FCM)]:::service
+  ST[(Almacenamiento de Imágenes - Cloud Storage/S3)]:::datastore
 
   %% Flujos principales
   C -- "Foto + Metadatos (GPS, timestamp)" --> S
-  S -- "Resultado de clasificacion + Confirmacion de ticket" --> C
+  S -- "Resultado de clasificación + Confirmación de ticket" --> C
   C <-- "Estado del reporte" --> S
 
   E <-- "Nuevos reportes" --> S
-  E -- "Actualizacion de estado + Evidencia de cierre" --> S
+  E -- "Actualización de estado + Evidencia de cierre" --> S
 
   %% Integraciones del sistema
   S -- "Reverse geocoding, mapas" --> G
   S -- "Clasificar imagen" --> IA
-  S -- "Subir/leer imagenes" --> ST
-  S -- "Envio de notificaciones" --> N
+  S -- "Subir/leer imágenes" --> ST
+  S -- "Envío de notificaciones" --> N
 
   %% Notificaciones
-  N -- "Push: nuevo reporte/actualizacion" --> C
-  N -- "Push: asignaciones/avisos" --> E
+  N -- "Avisos y actualizaciones" --> C
+  N -- "Asignaciones y avisos" --> E
+
 ```
 
 
 ## 1.4. Descripción del Proceso de Interacción.
-**Usuarios Internos (Bancolombia)**
-* **Administrador del Marketplace:** Interactúa principalmente con el Panel de Administración para supervisar la salud y el valor del ecosistema. Su rol es estratégico: utiliza los dashboards para analizar métricas de uso, gestiona todo el ciclo de vida de las APIs (desde su publicación y versionado hasta su retiro) y configura los productos y planes de monetización, asegurando que el marketplace cumpla los objetivos de negocio.
+La aplicación contempla dos tipos principales de usuarios: Ciudadanos y Empresas Gestoras de Residuos. Cada uno interactúa con el sistema de manera distinta, cumpliendo un rol complementario en el flujo de gestión de incidencias.
 
-* **Desarrollador de APIs (Backend):** Es el constructor técnico que interactúa con las herramientas de despliegue de la plataforma. Su proceso consiste en desarrollar la lógica de la API, empaquetarla junto a su especificación OpenAPI, y desplegarla como un proxy en el API Gateway. Desde allí, asocia las políticas de seguridad básicas y realiza pruebas técnicas para asegurar su correcto funcionamiento antes de que sea publicada. También realiza pruebas técnicas automáticas (CI/CD) para asegurar cumplimiento con estándares BIAN, seguridad y calidad antes de publicar la API en producción.
+### 1.4.1. Interacción del Ciudadano
+* **Inicio de sesión/registro:** El usuario accede a la aplicación móvil Android mediante sus credenciales (correo y contraseña) o registro inicial.
 
-* **Especialista en Seguridad:** Opera como el guardián de la plataforma a través del Panel de Administración. De forma proactiva, configura políticas de seguridad transversales como los estándares FAPI/OAuth 2.0 y defensas contra amenazas. De forma reactiva, audita los registros de actividad para detectar y analizar cualquier comportamiento anómalo o posible incidente, garantizando la integridad del sistema.
+* **Reporte de residuos:** El ciudadano, al detectar basura en un espacio público, abre la aplicación y utiliza la cámara integrada para capturar una fotografía del residuo. La aplicación obtiene automáticamente las coordenadas GPS y la fecha/hora de la captura.
 
-**Usuarios Externos y Consumidores Internos**
-* **Líder de Producto / Gerente de Alianzas (Externo):**
-Este usuario, de perfil de negocio, interactúa exclusivamente con la parte pública del Portal de Desarrolladores. Su interacción se limita a explorar el catálogo de APIs para entender su valor funcional y estratégico y analizar los modelos de precios. Su objetivo es evaluar la viabilidad de una alianza con Bancolombia antes de involucrar a su equipo técnico.
+* **Clasificación automática:** La imagen es procesada por el microservicio de IA, que determina si el residuo es aprovechable, orgánico o no aprovechable. El sistema asigna un nivel de prioridad según criterios predefinidos (tipo de residuo, tamaño estimado, ubicación, número de reportes cercanos, etc.).
 
-* **Desarrollador Externo (de Fintechs o Socios):**
-Es el consumidor técnico principal y su interacción se centra por completo en el Portal de Desarrolladores. Su flujo es un ciclo práctico: descubre una API en el catálogo, lee su documentación, se registra para obtener las credenciales (API keys), la prueba en el ambiente sandbox para entender su comportamiento y, finalmente, la integra en el código de su propia aplicación para consumir los servicios del banco.
+* **Confirmación del reporte:** El ciudadano visualiza un resumen con la categoría y prioridad asignada. Si confirma, el reporte se envía al backend y queda registrado en la base de datos.
 
-* **Desarrollador Interno (Consumidor):**
-Este desarrollador de Bancolombia actúa como un consumidor dentro del propio banco, usando APIs creadas por otra áreas. Interactúa con el Portal de Desarrolladores autenticándose con sus credenciales internas (SSO) para descubrir y reutilizar APIs construidas por otras áreas. Su proceso de obtener credenciales, probar e integrar es similar al de un desarrollador externo, pero con el objetivo de acelerar el desarrollo interno y evitar la duplicación de esfuerzos.
+* **Seguimiento y notificaciones:** El ciudadano puede consultar el estado de sus reportes (abierto, asignado, en curso, recogido). Recibe notificaciones push sobre cambios en el estado de la incidencia.
+
+* **Gamificación y recompensas:** Al cerrarse un reporte como válido, el ciudadano obtiene puntos, insignias o logros visibles en su perfil y en el ranking local.
+
+### 1.4.2. Interacción de la Empresa Gestora de Residuos
+* **Acceso al sistema:** El personal autorizado de la empresa ingresa mediante la aplicación web o versión móvil para empresas.
+
+* **Recepción de reportes:** El sistema muestra una lista y/o mapa con las incidencias abiertas, incluyendo foto, ubicación, categoría de residuo y prioridad. La empresa puede filtrar por zona geográfica o tipo de residuo.
+
+* **Asignación y planificación:** El responsable selecciona reportes y los asigna a cuadrillas o vehículos para su recolección. Esta asignación puede ser manual o automática según reglas predefinidas.
+
+* **Actualización de estado:** Una vez realizada la recolección, la empresa sube una fotografía del lugar limpio como evidencia. Cambia el estado del reporte a “recogido” o “cerrado”.
+
+* **Notificación automática:** El ciudadano que realizó el reporte recibe una notificación push con el estado final y, en caso de validarse como correcto, la asignación de puntos correspondiente.
+
+### 1.4.3. Flujo general
+Ciudadano reporta → Sistema procesa → Empresa recibe y actúa → Sistema notifica → Ciudadano confirma cierre.
+
+Este ciclo se repite, generando un historial que sirve para métricas, estadísticas de limpieza y análisis de zonas críticas.
 
 ## 1.5. Glosario de Términos
 **API (Application Programming Interface - Interfaz de Programación de Aplicaciones):**
