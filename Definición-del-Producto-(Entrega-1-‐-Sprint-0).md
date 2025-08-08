@@ -45,30 +45,37 @@ flowchart LR
   classDef service fill:#fff3bf,stroke:#e67700,color:#7f4f00;
   classDef datastore fill:#f0ebff,stroke:#5f3dc4,color:#3b2f8f;
 
-  C[(Ciudadano \n App Android)]:::actor
-  E[(Empresa Gestora \n Web/App)]:::actor
+  %% Actores externos
+  C[(Ciudadano - App Android)]:::actor
+  E[(Empresa Gestora - Web/App)]:::actor
 
-  S[[Sistema de Gestión de Residuos \n (SIGRU)]]:::system
+  %% Sistema principal
+  S[[App de Gestion de Residuos]]:::system
 
-  G[(Servicios de Geolocalización \n y Mapas - API)]:::service
-  IA[(Microservicio IA \n Clasificación de Imágenes)]:::service
-  N[(Servicio de Notificaciones Push \n (FCM u otro))]:::service
-  ST[(Almacenamiento de Imágenes \n (Cloud Storage/S3))]:::datastore
+  %% Servicios externos
+  G[(Servicios de Geolocalizacion y Mapas - API)]:::service
+  IA[(Microservicio IA - Clasificacion de Imagenes)]:::service
+  N[(Servicio de Notificaciones Push - FCM u otro)]:::service
+  ST[(Almacenamiento de Imagenes - Cloud Storage/S3)]:::datastore
 
+  %% Flujos principales
   C -- "Foto + Metadatos (GPS, timestamp)" --> S
-  S -- "Resultado de clasificación \n (aprovechable/orgánico/no aprovechable) \n + Confirmación de ticket" --> C
-  C <-- "Estado del reporte \n (asignado/en curso/recogido)" --> S
+  S -- "Resultado de clasificacion + Confirmacion de ticket" --> C
+  C <-- "Estado del reporte" --> S
 
-  E <-- "Nuevos reportes \n (lista/mapa + prioridad)" --> S
-  E -- "Actualización de estado \n + Evidencia de cierre (foto)" --> S
+  E <-- "Nuevos reportes" --> S
+  E -- "Actualizacion de estado + Evidencia de cierre" --> S
 
+  %% Integraciones del sistema
   S -- "Reverse geocoding, mapas" --> G
   S -- "Clasificar imagen" --> IA
-  S -- "Subir/leer imágenes" --> ST
-  S -- "Envío de notificaciones" --> N
+  S -- "Subir/leer imagenes" --> ST
+  S -- "Envio de notificaciones" --> N
 
-  N -- "Push: nuevo reporte/actualización" --> C
+  %% Notificaciones
+  N -- "Push: nuevo reporte/actualizacion" --> C
   N -- "Push: asignaciones/avisos" --> E
+```
 
 
 ## 1.4. Descripción del Proceso de Interacción.
