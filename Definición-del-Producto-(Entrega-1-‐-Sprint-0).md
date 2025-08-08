@@ -276,7 +276,9 @@ Falta ponerlas: capturas de pantalla de las reuniones con fecha y hora.
 
 
 ## 2.2. Exploración de Antecedentes
-**1. Snap Send Solve:** https://www.snapsendsolve.com/  
+### 2.2.1. Snap Send Solve:
+ 
+**- Link:** https://www.snapsendsolve.com/  
 
 **- Descripción:** App disponible en Australia y Nueva Zelanda que permite reportar problemas comunitarios (como basura, grafiti, árboles caídos) mediante fotos y geolocalización. La información se envía a autoridades municipales para su gestión.
 
@@ -287,7 +289,9 @@ Falta ponerlas: capturas de pantalla de las reuniones con fecha y hora.
 <img width="527" height="900" alt="image" src="https://github.com/user-attachments/assets/a1c05f74-0e04-4297-9146-19b09cbcbff6" />
 
 
-**2. Litterati:** https://www.litterati.org/ 
+### 2.2.2. Litterati: 
+
+**- Link:** https://www.litterati.org/ 
 
 **- Descripción:** App global que permite a los usuarios fotografiar basura, etiquetarla, y contribuir a un mapa y base de datos mundial de residuos; útil para políticas ambientales y diseño de empaques.
 
@@ -298,7 +302,9 @@ Falta ponerlas: capturas de pantalla de las reuniones con fecha y hora.
 <img width="836" height="516" alt="image" src="https://github.com/user-attachments/assets/59df73c1-3020-4802-8c03-b60b3455c57c" />
 
 
-**3. Trashy App:** https://trashyapp.com/
+### 3. Trashy App:
+
+**- Link:** https://trashyapp.com/
 
 **- Descripción:** Aplicación sencilla que permite a los usuarios reportar basura sobre un mapa. Se elige el tipo de residuo, se califica el nivel de basura (mínimo, moderado, severo) y se puede subir una foto para localizar el punto exacto.
 
