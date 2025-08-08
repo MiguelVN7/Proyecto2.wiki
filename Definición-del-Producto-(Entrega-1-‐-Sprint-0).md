@@ -22,7 +22,7 @@ Son personas que transitan o residen en áreas urbanas o rurales y que, durante 
 
 Son organizaciones públicas o privadas responsables de la recolección, transporte y disposición final de residuos. Reciben los reportes generados por los ciudadanos, visualizan la ubicación y el tipo de residuo clasificado por la IA, y actualizan el estado de la recolección en el sistema. Pueden operar en áreas específicas, como barrios, municipios o regiones completas, dependiendo de su cobertura.
 
-**Sistemas de software y hardware involucrados**
+**1.3.3. Sistemas de software y hardware involucrados**
 * **Dispositivo móvil Android:** utilizado por los ciudadanos para capturar fotografías, obtener coordenadas GPS, visualizar su historial de reportes y consultar el ranking de usuarios.
 
 * **Servidor backend y base de datos:** sistema en la nube encargado de almacenar la información de los reportes, procesar la clasificación de residuos mediante IA, gestionar usuarios y asignar incidencias a las empresas.
@@ -35,6 +35,40 @@ Son organizaciones públicas o privadas responsables de la recolección, transpo
 
 * **Sistema de notificaciones push:** herramienta para alertar a las empresas sobre nuevos reportes y a los ciudadanos sobre el estado de sus incidencias.
 
+**1.3.4. Diagrama de Contexto**
+```mermaid
+flowchart LR
+  %% Diagrama de Contexto - Gestión de Residuos (Nivel 0)
+
+  classDef actor fill:#f6f8fa,stroke:#57606a,color:#24292f;
+  classDef system fill:#e6fffb,stroke:#0b7285,color:#0b7285;
+  classDef service fill:#fff3bf,stroke:#e67700,color:#7f4f00;
+  classDef datastore fill:#f0ebff,stroke:#5f3dc4,color:#3b2f8f;
+
+  C[(Ciudadano \n App Android)]:::actor
+  E[(Empresa Gestora \n Web/App)]:::actor
+
+  S[[Sistema de Gestión de Residuos \n (SIGRU)]]:::system
+
+  G[(Servicios de Geolocalización \n y Mapas - API)]:::service
+  IA[(Microservicio IA \n Clasificación de Imágenes)]:::service
+  N[(Servicio de Notificaciones Push \n (FCM u otro))]:::service
+  ST[(Almacenamiento de Imágenes \n (Cloud Storage/S3))]:::datastore
+
+  C -- "Foto + Metadatos (GPS, timestamp)" --> S
+  S -- "Resultado de clasificación \n (aprovechable/orgánico/no aprovechable) \n + Confirmación de ticket" --> C
+  C <-- "Estado del reporte \n (asignado/en curso/recogido)" --> S
+
+  E <-- "Nuevos reportes \n (lista/mapa + prioridad)" --> S
+  E -- "Actualización de estado \n + Evidencia de cierre (foto)" --> S
+
+  S -- "Reverse geocoding, mapas" --> G
+  S -- "Clasificar imagen" --> IA
+  S -- "Subir/leer imágenes" --> ST
+  S -- "Envío de notificaciones" --> N
+
+  N -- "Push: nuevo reporte/actualización" --> C
+  N -- "Push: asignaciones/avisos" --> E
 
 
 ## 1.4. Descripción del Proceso de Interacción.
