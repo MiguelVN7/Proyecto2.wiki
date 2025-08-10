@@ -615,7 +615,138 @@ Se puede definir así (hay algunos números en desorden pero en el Backlog está
 2. Exportación en PDF o Excel.
 
 
+## 3.3. Sprint 1 Planning
+### HU-01 – Registro de ciudadano
+**Tareas:**
 
+* Diseñar formulario de registro en app móvil.
+
+* Implementar validaciones de campos (correo único, contraseña segura).
+
+* Integrar API de backend para crear usuario.
+
+* Implementar confirmación de registro por mensaje en pantalla.
+
+**Criterios de aceptación:**
+
+* El registro debe validar unicidad de correo en tiempo real.
+
+* Contraseña mínima: 8 caracteres, una mayúscula, una minúscula, un número.
+
+* Mensaje de confirmación al registrar.
+
+
+**Esfuerzo estimado:** 5 puntos.
+
+**Responsable:** Juan Esteban.
+
+### HU-02 – Inicio de sesión de usuario
+**Tareas:**
+
+* Diseñar pantalla de login.
+
+* Conectar con API de autenticación.
+
+* Implementar manejo de errores y mensajes claros.
+
+* Guardar sesión de usuario de forma segura.
+
+**Criterios de aceptación:**
+
+* Validación de credenciales en menos de 3 segundos.
+
+* Mensaje de error si las credenciales son inválidas.
+
+* Sesión persistente tras cierre de la app.
+
+
+**Esfuerzo estimado:** 5 puntos.
+
+**Responsable**: Miguel.
+
+### HU-04 – Captura de fotografía
+**Tareas:**
+
+* Integrar cámara nativa en la app.
+
+* Configurar resolución mínima de 800x600 px.
+
+* Permitir revisión de la imagen antes de enviar.
+
+**Criterios de aceptación:**
+
+* La foto debe tomarse dentro de la app (no desde galería).
+
+* La imagen debe cumplir resolución mínima.
+
+* Previsualización antes de confirmar envío.
+
+**Esfuerzo estimado:** 8 puntos.
+
+**Responsable:** Juan Ignacio.
+
+### HU-05 – Obtención automática de ubicación
+**Tareas:**
+
+* Integrar servicio de GPS en la app.
+
+* Solicitar permisos de ubicación.
+
+* Obtener coordenadas con precisión mínima ±10 m.
+
+* Mostrar ubicación en pantalla de confirmación.
+
+**Criterios de aceptación:**
+
+* La ubicación debe obtenerse en menos de 5 segundos en condiciones normales.
+
+* Mostrar coordenadas en el resumen antes de enviar.
+
+* Si falla el GPS, ofrecer ingreso manual.
+
+**Esfuerzo estimado:** 5 puntos.
+
+**Responsable:** Juan Ignacio.
+
+### HU-08 – Envío del reporte
+**Tareas:**
+
+* Integrar módulo de envío de datos al backend.
+
+* Incluir foto, coordenadas, fecha y hora en un solo paquete.
+
+* Mostrar mensaje de confirmación de envío exitoso.
+
+**Criterios de aceptación:**
+
+* Todos los datos deben transmitirse en una sola solicitud HTTP.
+
+* Confirmación visible para el usuario tras envío exitoso.
+
+* Manejar mensajes de error si falla el envío.
+
+**Esfuerzo estimado:** 8 puntos.
+
+**Responsable:** Miguel.
+
+### HU-09 – Visualizar reportes asignados (empresa)
+**Tareas:**
+
+*Diseñar pantalla de lista/mapa para reportes.
+
+* Integrar API para obtener reportes filtrados por zona.
+
+* Mostrar foto, ubicación y estado de cada reporte.
+
+**Criterios de aceptación:**
+
+* Lista/mapa debe mostrar reportes en menos de 3 segundos.
+
+* Debe poder visualizar datos básicos de cada reporte.
+
+**Esfuerzo estimado:** 8 puntos.
+
+**Responsable:** Juan Esteban.
 
 
 # 4. Sección 4 - Diseño de la Arquitectura
