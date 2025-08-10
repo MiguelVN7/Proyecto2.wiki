@@ -317,6 +317,12 @@ Falta ponerlas: capturas de pantalla de las reuniones con fecha y hora.
 
 # 3. Sección 3 - User Story Mapping y Backlog de la Solución
 ## 3.1. Story Mapping
+**Link del User Story Map:** https://miro.com/welcomeonboard/RVNpdlgyQlNTTTZkbjFKU0FNUzZJcVpYSi9zdURqclhQeWNHbTUvY2EvemhsR0h2OFFBS0Z3STFuSzJRUnhBYlVCM3UvQngzcFBGR0ttNUJQQ2dzOEJsSHA1MStXK29DZkQ0NE5pNVh5V2EvcHh0bmJVNU1uQndEc1JHZ1lUM29Bd044SHFHaVlWYWk0d3NxeHNmeG9BPT0hdjE=?share_link_id=90278436376
+
+**Imagen:**
+![User Story Map (Basic)](https://github.com/user-attachments/assets/d8920174-9cf7-4cef-9b09-82dc1ff90462)
+
+
 ## 3.2. Backlog 
 
 **Épica 1:** Gesatión de Usuarios
