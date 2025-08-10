@@ -302,7 +302,7 @@ Falta ponerlas: capturas de pantalla de las reuniones con fecha y hora.
 <img width="836" height="516" alt="image" src="https://github.com/user-attachments/assets/59df73c1-3020-4802-8c03-b60b3455c57c" />
 
 
-### 3. Trashy App:
+### 2.2.3. Trashy App:
 
 **- Link:** https://trashyapp.com/
 
@@ -312,7 +312,7 @@ Falta ponerlas: capturas de pantalla de las reuniones con fecha y hora.
 
 **- Imágenes:**
 
-<img width="1528" height="910" alt="image" src="https://github.com/user-attachments/assets/78968e29-7e31-4a3c-a2dc-194f890212ab" />
+<img width="1228" height="810" alt="image" src="https://github.com/user-attachments/assets/78968e29-7e31-4a3c-a2dc-194f890212ab" />
 
 
 # 3. Sección 3 - User Story Mapping y Backlog de la Solución
@@ -732,7 +732,7 @@ Se puede definir así (hay algunos números en desorden pero en el Backlog está
 ### HU-09 – Visualizar reportes asignados (empresa)
 **Tareas:**
 
-*Diseñar pantalla de lista/mapa para reportes.
+* Diseñar pantalla de lista/mapa para reportes.
 
 * Integrar API para obtener reportes filtrados por zona.
 
