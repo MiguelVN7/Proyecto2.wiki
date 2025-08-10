@@ -326,7 +326,7 @@ Falta ponerlas: capturas de pantalla de las reuniones con fecha y hora.
 ## 3.2. Backlog 
 Se encuentra en el siguiente link: https://github.com/users/MiguelVN7/projects/5 
 
-Se puede definir así:
+Se puede definir así (hay algunos números en desorden pero en el Backlog están bien):
 
 ### Épica 1: Autenticación y Gestión de Usuarios
 **HU-01 – Registro de ciudadano**
@@ -420,6 +420,39 @@ Se puede definir así:
 2. El backend debe recibir todos los datos en un solo paquete.
 
 
+**HU-21 – Validación previa del reporte**
+
+**Descripción**: Como ciudadano quiero que el sistema me avise si ya existe un reporte cercano al que intento enviar, para evitar duplicados.
+
+**Criterios de aceptación:**
+
+1. Validar ubicación y tipo de residuo contra reportes registrados en un radio de 10 m en las últimas 24 h.
+
+2. Mostrar aviso con opción de cancelar o continuar.
+
+
+**HU-22 – Edición de reporte pendiente**
+
+**Descripción**: Como ciudadano quiero poder editar la foto o ubicación de un reporte antes de que sea confirmado por el sistema, para corregir errores.
+
+**Criterios de aceptación:**
+
+1. Solo disponible en reportes en estado “pendiente de confirmación”.
+
+2.Cambios guardados deben reemplazar la versión anterior.
+
+
+**HU-23 – Visualización de reportes en mapa**
+
+**Descripción**: Como ciudadano quiero ver los reportes que yo y otros usuarios han enviado en un mapa, para identificar zonas con mayor acumulación de residuos.
+
+**Criterios de aceptación:**
+
+1. Mapa interactivo con opción de zoom y filtros por tipo de residuo.
+
+2. Marcadores diferenciados según estado del reporte.
+
+
 ### Épica 3: Gestión de Reportes por Empresas
 
 **HU-09 – Visualizar reportes asignados**
@@ -453,6 +486,28 @@ Se puede definir así:
 1. Foto obligatoria para cerrar el reporte.
 
 2. Imagen almacenada junto con fecha y hora.
+
+
+**HU-24 – Asignación masiva de reportes**
+
+**Descripción**: Como empresa quiero seleccionar varios reportes a la vez y asignarlos a una cuadrilla, para optimizar la planificación.
+
+**Criterios de aceptación:**
+
+1. Selección múltiple en lista o mapa.
+
+2. Registro de la cuadrilla asignada a cada reporte.
+
+
+**HU-25 – Historial de reportes gestionados**
+
+**Descripción**: Como empresa quiero acceder a un historial de reportes que he gestionado, para evaluar desempeño y tiempos de respuesta.
+
+**Criterios de aceptación:**
+
+1. Lista filtrable por fecha, estado y cuadrilla.
+
+2. Datos exportables en CSV/Excel.
 
 
 ### Épica 4: Comunicación y Notificaciones
