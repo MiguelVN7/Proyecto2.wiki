@@ -324,132 +324,243 @@ Falta ponerlas: capturas de pantalla de las reuniones con fecha y hora.
 
 
 ## 3.2. Backlog 
+Se encuentra en el siguiente link: https://github.com/users/MiguelVN7/projects/5 
 
-**Épica 1:** Gesatión de Usuarios
+Se puede definir así:
 
-**1.** Como usuario, quiero registrarme en la plataforma para acceder a sus funciones.
-**2.** Como usuario, quiero iniciar sesión para acceder a mi perfil.
-**3.** Como usuario, quiero recuperara mi contraseña para no perder mi acceso.
-**4.** Como usuario, quiero editarmi perfil para mantener mi información actualizada.
+### Épica 1: Autenticación y Gestión de Usuarios
+**HU-01 – Registro de ciudadano**
 
-**Épica 2:** Exploración de APIs
-
-**5.** Como consumidor, quiero ver un catálogo de APIs para elegir la que necesito.
-**6.** Como consumidor, quiero filtrar APIs por categoría para encontrar más rápido.
-**7.** Como consumidor, quiero buscar APIs por palabra clave.
-**8.** Como consumidor, quiero ver los detalles técnicos de una API antes de consumirla.
-
-**Épica 3:** Consumo de APIs
-
-**9.** Como consumidor, quiero solicitar credenciales (API Key) para usar una API.
-**10.** Como consumidor, quiero probar la API en un sandbox antes de integrarla.
-**11.** Como consumidor, quiero suscribirme a un plan de consumo.
-**12.** Como consumidor, quiero ver el historial de llamadas a la API que realicé.
-
-**Épica 4:** Publicación de APIs
-
-**13.** Como proveedor, quiero registrar una nueva API.
-**14.** Como proveedor, quiero subir la documentación técnica (OpenAPI).
-**15.** Como proveedor,quiero definir los planes de uso de mi API.
-**16.** Como proveedor, quiero editar o eliminar una API publicada.
-
-**Épica 5:** Administración de Marketplace 
-
-**17.** Como administrador, quiero aprobar APIs antes de su publicación.
-**18.** Como administrador, quiero suspender APIs que incumplan políticas.
-**19.** Como administrador, quiero ver estadísticas globales de uso.
-**20.** Como administrador, quiero gestionar usuarios y roles.
-
-## 3.3. Sprint 1 Planning
-
-**HU1: Registro de usuarios** ->
-**Descripción:** Como usuario, quiero registrarme en la plataforma para acceder a sus funciones.
-
-**Tareas:**
-1. Diseñar interfaz de registro (frontend).
-2. Implementar formulario con validaciones (campos requeridos, formato de email, contraseñas seguras).
-3. Crear endpoint de registro (backend) con encriptación de contraseña.
-4. Guardar datos en base de datos (MySQL/PostgreSQL).
-5. Pruebas de flujo de registro (manuales y unitarias).
+**Descripción**: Como ciudadano quiero registrarme con mi correo y contraseña para poder acceder y enviar reportes.
 
 **Criterios de aceptación:**
- - El usuario puede registrarse con email y contraseña válidos.
- - El sistema valida formato de email y longitud mínima de contraseña (8 caracteres).
- - Se muestra mensaje de confirmación tras registro exitoso.
 
-**Estimación de esfuerzo:** 8 horas.
+1. El correo debe ser único en el sistema.
 
-**Responsable:** Juan Ignacio Lotero (Frontend) + Miguel Villegas Nicholls (Backend).
+2. La contraseña debe tener mínimo 8 caracteres, incluir mayúscula, minúscula y número.
 
-**HU2: Inicio de sesión** -> 
-**Descripción:** Como usuario, quiero iniciar sesión para acceder a mi perfil.
+3. Al registrarme, debo recibir confirmación por correo.
 
-**Tareas:**
-1. Diseñar interfaz de login (frontend).
-2. Implementar formulario con validaciones.
-3. Crear endpoint de autenticación (backend) con verificación de credenciales.
-4. Generar token JWT en caso de login exitoso.
-5. Pruebas del flujo de inicio de sesión.
+
+**HU-02 – Inicio de sesión de usuario**
+
+**Descripción**: Como usuario quiero iniciar sesión con mis credenciales para acceder a mis funcionalidades.
 
 **Criterios de aceptación:**
- - El usuario puede iniciar sesión con credenciales válidas.
- - Si las credenciales son inválidas, se muestra mensaje de error.
- - El sistema mantiene la sesión activa hasta cerrar sesión.
 
-**Estimación de esfuerzo:** 6 horas.
+1. Debe validar credenciales en menos de 3 segundos.
 
-**Responsable:** Juan Ignacio Lotero (Frontend) + Miguel Villegas Nicholls (Backend).
+2. Si la contraseña es incorrecta, mostrar mensaje de error sin revelar qué campo está mal.
 
-**HU5: Ver catálogo de APIs ->  
-**Descripción:** Como consumidor, quiero ver un catálogo de APIs para elegir la que necesito.
 
-**Tareas:**
-1. Diseñar interfaz de catálogo (lista o tarjetas).
-2. Conectar con backend para obtener listado de APIs desde base de datos.
-3. Mostrar nombre, categoría y breve descripción.
-4. Asegurar diseño responsive.
+**HU-03 – Recuperación de contraseña**
+
+**Descripción**: Como usuario quiero recuperar mi contraseña a través del correo para poder acceder si la olvido.
 
 **Criterios de aceptación:**
- - El catálogo muestra todas las APIs registradas.
- - Cada API en el catálogo incluye nombre, categoría y descripción corta.
 
-**Estimación de esfuerzo:** 6 horas.
+1. Debe enviarse un enlace de restablecimiento válido por 24 horas.
 
-**Responsable:** Juan Ignacio Lotero (Frontend) + Miguel Villegas Nicholls (Backend para endpoint).
+2. El sistema debe exigir nueva contraseña diferente a las últimas 3 usadas.
 
-**HU6: Filtrar APIs por categoría** -> 
-**Descripción:** Como consumidor, quiero filtrar APIs por categoría para encontrar más rápido la que necesito.
+### Épica 2: Reporte de Residuos
 
-**Tareas:**
-1. Diseñar filtro desplegable por categorías en el catálogo.
-2. Implementar lógica en frontend para aplicar filtro.
-3. Crear/ajustar endpoint en backend que permita filtrar APIs por categoría.
-4. Pruebas de filtrado con diferentes categorías.
+**HU-04 – Captura de fotografía**
+
+**Descripción**: Como ciudadano quiero tomar una foto del residuo para que el sistema lo identifique y registre.
 
 **Criterios de aceptación:**
- - El usuario puede seleccionar una categoría y el catálogo solo muestra APIs de esa categoría.
- - Si no hay APIs en la categoría seleccionada, se muestra mensaje “No se encontraron resultados”.
 
-**Estimación de esfuerzo:** 4 horas.
+1. La foto debe tomarse desde la cámara integrada en la app.
 
-**Responsable:** Juan Ignacio Lotero (Frontend) + Miguel Villegas Nicholls (Backend).
+2. Debe tener resolución mínima de 800x600 px.
 
-**HU8: Ver detalles técnicos de una API** -> 
-**Descripción:** Como consumidor, quiero ver los detalles técnicos de una API antes de consumirla.
 
-**Tareas:**
-1. Diseñar página de detalle de API.
-2. Mostrar descripción completa, endpoints, parámetros y ejemplos de respuesta.
-3. Conectar con backend para obtener información completa de la API.
-4. Asegurar diseño responsive y legible.
+**HU-05 – Obtención automática de ubicación**
+
+**Descripción**: Como ciudadano quiero que el sistema obtenga mi ubicación GPS para registrar el lugar del reporte.
 
 **Criterios de aceptación:**
- - El detalle muestra toda la información de la API, incluyendo endpoints y ejemplos.
- - El usuario accede a la página de detalle desde el catálogo.
 
-**Estimación de esfuerzo:** 5 horas.
+1. Precisión mínima ±10 metros.
 
-**Responsable:** Juan Ignacio Lotero (Frontend) + Miguel Villegas Nicholls (Backend).
+2. Si no se puede obtener, solicitar permiso de ubicación o permitir ingreso manual.
+
+
+**HU-06 – Clasificación automática de residuos**
+
+**Descripción**: Como ciudadano quiero que el sistema clasifique automáticamente el residuo para simplificar mi reporte.
+
+**Criterios de aceptación:**
+
+1. Debe clasificarse en aprovechable, orgánico o no aprovechable.
+
+2. Mostrar el porcentaje de confianza de la IA.
+
+
+**HU-07 – Asignación automática de prioridad**
+
+**Descripción**: Como sistema quiero asignar prioridad al reporte para optimizar la recolección.
+
+**Criterios de aceptación:**
+
+1. Prioridad basada en tipo, tamaño estimado y frecuencia de reportes cercanos.
+
+2. Mostrar prioridad al ciudadano y empresa.
+
+
+**HU-08 – Envío del reporte**
+
+**Descripción**: Como ciudadano quiero enviar el reporte con foto, ubicación y clasificación para que la empresa lo gestione.
+
+**Criterios de aceptación:**
+
+1. Envío exitoso confirmado con mensaje y código de reporte.
+
+2. El backend debe recibir todos los datos en un solo paquete.
+
+
+### Épica 3: Gestión de Reportes por Empresas
+
+**HU-09 – Visualizar reportes asignados**
+
+**Descripción**: Como empresa quiero ver en un mapa o lista los reportes de mi zona para planificar recolecciones.
+
+**Criterios de aceptación:**
+
+1. Filtrar por estado, prioridad y tipo de residuo.
+
+2. Ver foto, ubicación y clasificación.
+
+
+**HU-10 – Actualizar estado de reporte**
+
+**Descripción**: Como empresa quiero cambiar el estado del reporte para que el ciudadano sepa el avance.
+
+**Criterios de aceptación:**
+
+1. Estados posibles: abierto, asignado, en curso, recogido.
+
+2. Guardar fecha y usuario que realizó el cambio.
+
+
+**HU-11 – Subir evidencia de cierre**
+
+**Descripción**: Como empresa quiero subir una foto del lugar limpio para validar la recolección.
+
+**Criterios de aceptación:**
+
+1. Foto obligatoria para cerrar el reporte.
+
+2. Imagen almacenada junto con fecha y hora.
+
+
+### Épica 4: Comunicación y Notificaciones
+
+**HU-12 – Notificaciones a ciudadanos**
+
+**Descripción**: Como ciudadano quiero recibir notificaciones push sobre cambios de estado en mis reportes.
+
+**Criterios de aceptación:**
+
+1. Notificación enviada en menos de 10 segundos tras el cambio de estado.
+
+2. Mensaje claro con tipo de cambio.
+
+
+**HU-13 – Notificaciones a empresas**
+
+**Descripción**: Como empresa quiero recibir notificaciones push de nuevos reportes en mi zona para actuar rápidamente.
+
+**Criterios de aceptación:**
+
+1. Notificación enviada al perfil de empresa asignada.
+
+2. Incluir enlace directo al reporte.
+
+
+### Épica 5: Gamificación
+
+**HU-14 – Acumulación de puntos**
+
+**Descripción**: Como ciudadano quiero ganar puntos por cada reporte válido para motivarme a participar más.
+
+**Criterios de aceptación:**
+
+1. Puntos otorgados según tipo y prioridad del reporte.
+
+2. Tabla de acumulación visible en perfil.
+
+
+**HU-15 – Desbloqueo de logros**
+
+**Descripción**: Como ciudadano quiero desbloquear insignias al cumplir hitos para sentir reconocimiento.
+
+**Criterios de aceptación:**
+
+1. Hitos configurables por el administrador.
+
+2. Notificación inmediata al desbloquear.
+
+
+**HU-16 – Ranking de usuarios**
+
+**Descripción**: Como ciudadano quiero ver un ranking de los mejores reporteros para competir de forma sana.
+
+**Criterios de aceptación:**
+
+1. Ranking por zona y global.
+
+2. Actualización en tiempo real.
+
+
+### Épica 6: Administración y Configuración
+
+**HU-17 – Gestión de usuarios**
+
+**Descripción**: Como administrador quiero crear, editar o eliminar cuentas para mantener la base de usuarios actualizada.
+
+**Criterios de aceptación:**
+
+1. Cambios registrados con fecha y usuario que los ejecutó.
+
+2. Roles asignables: ciudadano, empresa, administrador.
+
+
+**HU-18 – Configuración de criterios de prioridad**
+
+**Descripción**: Como administrador quiero ajustar criterios de prioridad para adaptarme a las necesidades reales.
+
+**Criterios de aceptación:**
+
+1. Cambios aplicados de forma inmediata a nuevos reportes.
+
+2. Parámetros editables con validación.
+
+
+**HU-19 – Administración de categorías**
+
+**Descripción**: Como administrador quiero añadir, editar o eliminar categorías de residuos para mantener el sistema actualizado.
+
+**Criterios de aceptación:**
+
+1. Cambios reflejados en la clasificación automática.
+
+2. Validación para no eliminar categorías en uso activo.
+
+
+**HU-20 – Generación de métricas**
+
+**Descripción**: Como administrador quiero generar estadísticas y gráficos para evaluar el uso de la plataforma.
+
+**Criterios de aceptación:**
+
+1. Posibilidad de filtrar por fecha, zona y tipo de residuo.
+
+2. Exportación en PDF o Excel.
+
+
+
 
 
 # 4. Sección 4 - Diseño de la Arquitectura
