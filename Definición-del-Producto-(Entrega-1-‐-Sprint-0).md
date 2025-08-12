@@ -844,35 +844,37 @@ erDiagram
 
 ## 4.4. Descripción de los Componentes
 
-```mermaid
-graph LR
-  MobileApp[Mobile App Android]
-  FirebaseAuth[Firebase Auth]
-  Firestore[Firestore (DB)]
-  Storage[Firebase Storage]
-  Backend[Backend / Orquestador (Cloud Run / Functions)]
-  IA[Microservicio IA (FastAPI)]
-  CompanyWeb[Panel Empresas (React)]
-  FCM[Firebase Cloud Messaging]
-  AdminWeb[Admin Panel]
-  Monitoring[Cloud Monitoring / Logging]
-
-  MobileApp -->|signin/signup| FirebaseAuth
-  MobileApp -->|write report metadata| Firestore
-  MobileApp -->|upload image| Storage
-  Backend -->|persist metadata| Firestore
-  Backend -->|call| IA
-  IA -->|result| Backend
-  Backend -->|notify companies/users| FCM
-  CompanyWeb -->|read reports| Firestore
-  CompanyWeb -->|upload evidence| Storage
-  AdminWeb -->|read/write| Firestore
-  Monitoring -->|logs & metrics| Backend
-  MobileApp -->|receive pushes| FCM
-```
 
 
 ## 4.5. Diagrama de Componentes del Sistema
+
+```mermaid
+graph LR
+    subgraph Frontend
+        A[Aplicación Flutter]
+    end
+
+    subgraph Backend
+        B[API Node.js]
+    end
+
+    subgraph Firebase
+        C[Firestore]
+        D[Firebase Storage]
+        E[Firebase Authentication]
+    end
+
+    subgraph AI
+        F[Google AI Studio]
+    end
+
+    A -->|Solicitudes HTTP/HTTPS| B
+    B -->|Lectura/Escritura| C
+    B -->|Guardar Archivos| D
+    A -->|Autenticación| E
+    B -->|Procesamiento de datos IA| F
+```
+
 
 # 5. Sección 5 - Diseño de las Interfaces
 ## 5.1. Prototipo
