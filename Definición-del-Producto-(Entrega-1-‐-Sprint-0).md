@@ -750,6 +750,7 @@ Se puede definir así (hay algunos números en desorden pero en el Backlog está
 
 
 # 4. Sección 4 - Diseño de la Arquitectura
+
 ## 4.1. Alcance
 
 **Alcance del MVP (a desarrollar en primera fase):**
@@ -769,8 +770,89 @@ Se puede definir así (hay algunos números en desorden pero en el Backlog está
 - Versionado / A/B del modelo, reglas de priorización sofisticadas.
 
 ## 4.2. Dimensiones del Sistema y Requisitos No Funcionales
+
+**Dimensiones esperadas (MVP — escenario inicial)**
+- Usuarios estimados (MVP): 10.000 registrados en 6 meses.
+- Usuarios activos diarios (DAU): ~1.000.
+- Usuarios concurrentes pico (móvil + web): ~200 simultáneos.
+- Reportes esperados (MVP): 10.000–30.000 reportes acumulados en 6 meses.
+- Tamaño promedio imagen: 0.8–1.5 MB (JPEG/WEBP).
+- Peticiones por segundo (RPS):
+ - Lecturas Firestore: pico 50–100 RPS (catálogo/mapas).
+ - Escrituras (envío de reportes): 3–10 RPS pico.
+ - Llamadas al microservicio IA: 2–20 RPS pico (según concurrencia de envíos).
+-Latencias objetivo:
+ - Clasificación IA: < 2 s por imagen (MVP).
+ - Respuesta backend a envío de reporte: < 500 ms (confirmación de recepción).
+ - Carga de lista/mapa de reportes: < 2–3 s (pico bajo carga).
+ - Notificaciones push entregadas < 10 s tras evento.
+
+**Disponibilidad y escalabilidad**
+Objetivo disponibilidad MVP: 99.5% (se escala a 99.9% en producción).
+Escalado automático para microservicio IA y consultas de backend (Cloud Run / GKE / App Engine o similar).
+Uso de CDN (para thumbnails) si crecen lecturas de imágenes.
+
+**Requisitos no funcionales**
+- Seguridad: cifrado en tránsito (TLS 1.2+), cifrado at-rest para Storage/DB, reglas de acceso Firebase Storage/Firestore, autenticación con Firebase Auth (correo/contraseña) y control de roles (cit, empresa, admin). Auditoría de acciones críticas.
+- Privacidad: cumplimiento de regulaciones locales sobre datos personales; retención mínima, anonimización para datasets de entrenamiento si se reutilizan imágenes.
+- Usabilidad / Accesibilidad: interfaces compatibles con tamaños de letra ajustable (WCAG AA objetivo básico), botones grandes para uso móvil, mensajes claros sobre permisos (ubicación/cámara).
+- Observabilidad: logs centralizados (Stackdriver / Cloud Logging), métricas (Cloud Monitoring / Prometheus), trazabilidad de peticiones a IA (request id).
+- Resiliencia: reintentos con backoff para envíos fallidos, colas (pub/sub) para procesar imágenes en caso de picos.
+- Coste: diseño para minimizar lecturas masivas en Firestore (usar paginación, índices y agregaciones).
+
 ## 4.3. Modelado del Dominio
+
+**Entidades principales**
+**1. User**
+ - id, nombre, email, rol (ciudadano/empresa/admin), puntos, avatar, created_at, last_login.
+**2. Report
+ - id, user_id, status (abierto, asignado, en_curso, recogido), category (aprovechable/orgánico/no_aprovechable), priority (alta/media/baja), created_at, updated_at, confidence, location (lat,long), size_estimate, description, assigned_company_id.
+**3. ReportImage**
+ - id, report_id, storage_path, thumbnail_path, uploaded_at.
+**4. Company**
+ - id, nombre, zona_coverage (polígono), contactos, api_keys, created_at.
+**5. Assignment**
+ - id, report_id, company_id, assigned_to (crew/vehicle), assigned_at, status_update_user.
+**6. Achievement (Badge)**
+ - id, name, criteria, points_rewarded.
+**7. UserPoints / Leaderboard**
+ - user_id, total_points, last_updated.
+**8. Notification**
+ - id, user_id/company_id, type, payload, sent_at, delivered.
+**AuditLog**
+ - id, entity, action, performed_by, timestamp, details.
+
+```mermaid
+erDiagram
+    USUARIO ||--o{ PEDIDO : realiza
+    USUARIO {
+        int id
+        string nombre
+        string email
+    }
+    PEDIDO {
+        int id
+        date fecha
+        float total
+    }
+    PRODUCTO ||--o{ DETALLE_PEDIDO : incluido
+    PRODUCTO {
+        int id
+        string nombre
+        float precio
+    }
+    DETALLE_PEDIDO {
+        int id
+        int cantidad
+    }
+    PEDIDO ||--o{ DETALLE_PEDIDO : contiene
+```
+
+
 ## 4.4. Descripción de los Componentes
+
+
+
 ## 4.5. Diagrama de Componentes del Sistema
 
 # 5. Sección 5 - Diseño de las Interfaces
