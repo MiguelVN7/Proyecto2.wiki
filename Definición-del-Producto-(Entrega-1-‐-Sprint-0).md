@@ -753,132 +753,221 @@ Se puede definir así (hay algunos números en desorden pero en el Backlog está
 
 ## 4.1. Alcance
 
-**Alcance del MVP (a desarrollar en primera fase):**
-- App móvil Android: registro/autenticación, captura de foto (cámara nativa), obtención GPS, previsualización y envío de reportes.
-- Backend ligero con API para recibir reportes, almacenar metadatos, gestionar usuarios y servir listados.
-- Microservicio de IA (FastAPI/Flask) para clasificación automática de imágenes en 3 clases (aprovechable, orgánico, no aprovechable) + confianza.
-- Almacenamiento de imágenes y metadatos: Firebase Storage + Firestore (o Storage + Firestore para prototipo).
-- Notificaciones push: Firebase Cloud Messaging (FCM).
-- Panel web básico para empresas: ver reportes (lista/mapa), actualizar estado y subir evidencia.
-- Módulo básico de gamificación: acumulación de puntos y ranking en Firestore.
+El **MVP** tendrá como objetivo validar la viabilidad técnica y la aceptación por parte de los usuarios de la aplicación de gestión de residuos con clasificación automática mediante inteligencia artificial y sistema de gamificación.
 
-**Funcionalidades fuera del MVP (fases siguientes):**
-- Optimización de rutas y asignación automática avanzada.
-- Dashboard administrativo completo con reportes y exportación avanzada.
-- Control avanzado de usuarios/roles y flujos de aprobación.
-- Entrenamiento continuo y pipeline MLOps del modelo IA.
-- Versionado / A/B del modelo, reglas de priorización sofisticadas.
+Esta primera versión incluirá las funcionalidades esenciales para que un ciudadano pueda **reportar un residuo con foto y ubicación**, y que una empresa gestora pueda **visualizar y gestionar ese reporte** hasta su cierre.
+
+---
+
+### Incluido en el MVP
+
+1. **Autenticación de usuarios**
+   - Registro e inicio de sesión para ciudadanos y empresas gestoras.
+   - Roles básicos: ciudadano, empresa.
+
+2. **Reporte de residuos**
+   - Captura de fotografía desde la app móvil.
+   - Obtención automática de coordenadas GPS.
+   - Clasificación automática del residuo en tres categorías (aprovechable, orgánico, no aprovechable) con modelo de IA preentrenado.
+   - Asignación automática de prioridad.
+   - Envío del reporte al servidor.
+
+3. **Visualización y gestión por empresas**
+   - Lista y mapa de reportes filtrables por estado, tipo y prioridad.
+   - Cambio de estado de reporte (abierto, asignado, en curso, recogido).
+   - Subida de foto de evidencia de cierre.
+
+4. **Comunicación**
+   - Notificaciones push a ciudadanos (actualización de estado de su reporte).
+   - Notificaciones push a empresas (nuevos reportes en su zona).
+
+5. **Gamificación básica**
+   - Acumulación de puntos por reporte válido.
+   - Ranking básico por zona.
+
+6. **Backend y almacenamiento**
+   - API REST para comunicación con la app móvil y panel empresa.
+   - Almacenamiento de imágenes y metadatos en la nube.
+
+---
+
+### Fuera del alcance del MVP (para fases posteriores)
+
+1. **Gamificación avanzada**
+   - Logros, insignias, retos y rachas de participación.
+
+2. **Optimización de rutas de recolección** para empresas.
+
+3. **Clasificación avanzada**
+   - Detección de múltiples tipos de residuos en una sola imagen.
+   - Segmentación para estimar volumen.
+
+4. **Panel de administración global** con métricas y reportes exportables.
+
+5. **Mecanismos anti-abuso** avanzados (detección automática de reportes falsos o irrelevantes).
+
+6. **Soporte multilingüe** y adaptaciones culturales.
+
+7. **Integración con sistemas municipales** y otras plataformas de gestión ambiental.
+
 
 ## 4.2. Dimensiones del Sistema y Requisitos No Funcionales
 
-**Dimensiones esperadas (MVP — escenario inicial)**
-- Usuarios estimados (MVP): 10.000 registrados en 6 meses.
-- Usuarios activos diarios (DAU): ~1.000.
-- Usuarios concurrentes pico (móvil + web): ~200 simultáneos.
-- Reportes esperados (MVP): 10.000–30.000 reportes acumulados en 6 meses.
-- Tamaño promedio imagen: 0.8–1.5 MB (JPEG/WEBP).
-- Peticiones por segundo (RPS):
- - Lecturas Firestore: pico 50–100 RPS (catálogo/mapas).
- - Escrituras (envío de reportes): 3–10 RPS pico.
- - Llamadas al microservicio IA: 2–20 RPS pico (según concurrencia de envíos).
--Latencias objetivo:
- - Clasificación IA: < 2 s por imagen (MVP).
- - Respuesta backend a envío de reporte: < 500 ms (confirmación de recepción).
- - Carga de lista/mapa de reportes: < 2–3 s (pico bajo carga).
- - Notificaciones push entregadas < 10 s tras evento.
+### 4.2.1. Dimensiones del Sistema
 
-**Disponibilidad y escalabilidad**
-- Objetivo disponibilidad MVP: 99.5% (se escala a 99.9% en producción).
-- Escalado automático para microservicio IA y consultas de backend (Cloud Run / GKE / App Engine o similar).
-- Uso de CDN (para thumbnails) si crecen lecturas de imágenes.
+**4.2.1.1 Escenario de uso (MVP)**
+- **Cobertura inicial:** 1–2 barrios en etapa piloto.
+- **Usuarios registrados:** 1.500 (70% ciudadanos, 25% empresas, 5% administradores).
+- **Usuarios activos diarios (DAU):** 300–500.
+- **Usuarios concurrentes pico:** 30–75 (10–15% de DAU).
+- **Reportes diarios estimados:** 150–250.
+- **Picos de uso:** 7–9 a.m. y 5–8 p.m.
+- **Relación lecturas/escrituras:** Aproximadamente 5:1 (más consultas que creación de reportes).
 
-**Requisitos no funcionales**
-- Seguridad: cifrado en tránsito (TLS 1.2+), cifrado at-rest para Storage/DB, reglas de acceso Firebase Storage/Firestore, autenticación con Firebase Auth (correo/contraseña) y control de roles (cit, empresa, admin). Auditoría de acciones críticas.
-- Privacidad: cumplimiento de regulaciones locales sobre datos personales; retención mínima, anonimización para datasets de entrenamiento si se reutilizan imágenes.
-- Usabilidad / Accesibilidad: interfaces compatibles con tamaños de letra ajustable (WCAG AA objetivo básico), botones grandes para uso móvil, mensajes claros sobre permisos (ubicación/cámara).
-- Observabilidad: logs centralizados (Stackdriver / Cloud Logging), métricas (Cloud Monitoring / Prometheus), trazabilidad de peticiones a IA (request id).
-- Resiliencia: reintentos con backoff para envíos fallidos, colas (pub/sub) para procesar imágenes en caso de picos.
-- Coste: diseño para minimizar lecturas masivas en Firestore (usar paginación, índices y agregaciones).
+**4.2.1.2 Tráfico y rendimiento esperado**
+- **Creación de reportes:** ~0,05 RPS (reports/sec) promedio, ráfagas de 2–3 RPS en picos.
+- **Consultas (mapas/listas):** ~0,25 RPS promedio, picos de 1–2 RPS.
+- **Clasificación IA (servidor):** Igual a creación de reportes (~0,05 RPS).
+- **Notificaciones push:** Lotes de 50–200 envíos por actualización masiva.
+
+**4.2.1.3 Latencias objetivo (P95)**
+- **Inicio de sesión:** ≤ 1,5 s.
+- **Crear reporte (incluyendo subida de imagen):** ≤ 5 s.
+- **Clasificación IA on-device:** 0,1–0,3 s.
+- **Clasificación IA en servidor:** 0,3–0,8 s.
+- **Listar reportes:** ≤ 2 s.
+- **Render de mapa:** ≤ 2 s con tiles cacheados.
+
+**4.2.1.4 Almacenamiento (3 meses)**
+- **Imagen por reporte:** 300–600 KB (JPEG comprimido).
+- **2 fotos por reporte:** 0,6–1,2 MB.
+- **200 reportes/día:** 11–22 GB en 90 días.
+- **Metadatos:** 18–36 MB en 90 días.
+- **Logs:** 5–10 GB con compresión y retención limitada.
+
+**4.2.1.5 Disponibilidad y recuperación**
+- **Disponibilidad objetivo (SLO):** 99,5% en piloto, 99,9% en producción ampliada.
+- **RTO (recuperación tras caída):** ≤ 2 h.
+- **RPO (pérdida máxima de datos):** ≤ 5 min.
+
+---
+
+### 4.2.2. Requisitos No Funcionales
+
+**4.2.2.1 Rendimiento y escalabilidad**
+- **RNF-01:** Cumplir latencias objetivo definidas (P95).
+- **RNF-02:** Soportar picos de 10–20 RPS durante 60 segundos sin degradación perceptible.
+- **RNF-03:** Escalabilidad horizontal de API y motor de IA.
+- **RNF-04:** Uso de caché y paginado en consultas (20/50 registros).
+- **RNF-05:** Funcionamiento en redes móviles con colas offline y reintentos.
+
+**4.2.2.2 Seguridad y privacidad**
+- **RNF-06:** Autenticación JWT/OAuth2 con roles definidos.
+- **RNF-07:** Cifrado TLS 1.2+ en tránsito y cifrado en reposo para datos sensibles.
+- **RNF-08:** Minimización de datos personales.
+- **RNF-09:** Difuminado automático de rostros y matrículas en imágenes.
+- **RNF-10:** Registro de auditoría para cambios en estados de reportes.
+
+**4.2.2.3 Fiabilidad y recuperación**
+- **RNF-11:** Operaciones idempotentes para creación de reportes.
+- **RNF-12:** Backups diarios y almacenamiento con versionado de objetos.
+- **RNF-13:** Monitoreo de métricas, logs estructurados y trazas distribuidas.
+
+**4.2.2.4 Usabilidad y accesibilidad**
+- **RNF-14:** Cumplimiento WCAG 2.1 AA (contraste, etiquetas, soporte lector de pantalla).
+- **RNF-15:** Flujo de creación de reporte ≤ 3 pasos.
+- **RNF-16:** Interfaz bilingüe (ES/EN) y formatos localizados.
+
+**4.2.2.5 Compatibilidad y dispositivos**
+- **RNF-17:** Compatibilidad con Android 8.0+ (API 26).
+- **RNF-18:** Optimización para operar en redes 3G/4G con imágenes comprimidas.
+
+**4.2.2.6 Cumplimiento y aspectos legales**
+- **RNF-19:** Consentimiento explícito y revocable para uso de ubicación.
+- **RNF-20:** Retención de metadatos por 24 meses e imágenes por 12 meses.
+- **RNF-21:** Mecanismo para reportar abuso o contenido inadecuado.
+
+**4.2.2.7 Mantenibilidad y calidad**
+- **RNF-22:** Cobertura mínima de tests del 70% en módulos críticos.
+- **RNF-23:** APIs documentadas con OpenAPI 3.x y control de versiones.
+- **RNF-24:** Documentación operativa y guías de resolución de incidentes.
+
 
 ## 4.3. Modelado del Dominio
-
-**- USUARIO:** Representa a la persona que interactúa con el sistema. Un usuario puede realizar varios pedidos.
-
-**- PEDIDO:** Registro de una compra o solicitud hecha por el usuario. Un pedido puede contener varios productos a través de los detalles del pedido.
-
-**- PRODUCTO:** Artículos que el usuario puede solicitar. Cada producto puede aparecer en varios pedidos.
-
-**- DETALLE_PEDIDO:** Une los pedidos con los productos, indicando la cantidad de cada producto en un pedido específico.
-
-**Relaciones clave:**
- - Un USUARIO puede realizar uno o más PEDIDOS.
- - Un PEDIDO contiene uno o más DETALLES DE PEDIDO.
- - Un PRODUCTO puede estar en muchos DETALLES DE PEDIDO.
-
-```mermaid
-erDiagram
-    USUARIO ||--o{ PEDIDO : realiza
-    USUARIO {
-        int id
-        string nombre
-        string email
-    }
-    PEDIDO {
-        int id
-        date fecha
-        float total
-    }
-    PRODUCTO ||--o{ DETALLE_PEDIDO : incluido
-    PRODUCTO {
-        int id
-        string nombre
-        float precio
-    }
-    DETALLE_PEDIDO {
-        int id
-        int cantidad
-    }
-    PEDIDO ||--o{ DETALLE_PEDIDO : contiene
-```
 
 
 ## 4.4. Descripción de los Componentes
 
-**1. Mobile App (Android)**
- - Función: UI, captura imagen/ubicación, preview, envío, ver historial, ranking.
- - Tecnología: Kotlin/Compose o Flutter. Conexión directa a Firebase Auth/Firestore/Storage; invoca endpoint IA o Cloud Function.
+### **1. Aplicación Móvil (Android)**
+- **Función:** Interfaz principal para el ciudadano. Permite capturar imágenes con geolocalización, previsualizarlas, enviar reportes, consultar el historial, visualizar el ranking y recibir notificaciones.
+- **Tecnología:** Kotlin con Jetpack Compose o Flutter (multiplataforma). Integración directa con **Firebase Auth**, **Firestore** y **Firebase Storage**. Invoca el **microservicio de IA** mediante API REST o Cloud Function.
 
-**2. Firebase Auth**
- - Función: gestión de usuarios, signin/signup, password reset.
- - Tecnología: Firebase Auth (email/password).
 
-**3. Firestore (DB)**
- - Función: almacenar colecciones (users, reports, assignments, achievements) y sincronización en tiempo real.
- - Notas: diseñar índices y reglas de seguridad.
+### **2. Firebase Authentication**
+- **Función:** Autenticación y gestión de usuarios (registro, inicio de sesión y recuperación de contraseña).
+- **Tecnología:** Firebase Auth con soporte para credenciales **email/contraseña** (MVP).  
+- **Seguridad:** Aplicación de reglas de acceso basadas en roles (ciudadano, empresa, administrador).
 
-**4. Firebase Storage**
- - Función: almacenar imágenes originales y thumbnails.
- - Notas: aplicar reglas de acceso y lifecycle (limpieza de objetos antiguos si aplica).
 
-**5. Microservicio IA**
- - Función: procesar imágenes, devolver clasificación y confianza.
- - Tecnología: Python + TensorFlow/PyTorch + FastAPI. Despliegue en Cloud Run para autoescalar.
+### **3. Firestore (Base de Datos)**
+- **Función:** Almacenar de forma segura y en tiempo real las colecciones principales:  
+  - `users` (usuarios)  
+  - `reports` (reportes)  
+  - `assignments` (asignaciones)  
+  - `achievements` (logros/gamificación)
+- **Notas:** Diseño optimizado de índices y consultas. Configuración de reglas de seguridad para restringir acceso por rol y propietario del dato.
 
-**6. Orquestación / Backend**
- - Función: endpoint que recibe el reporte (o trigger desde cliente), invoca IA, calcula prioridad, persiste en Firestore y notifica a empresas.
- - Implementación: Cloud Functions o Cloud Run service.
-**7. Panel Web para Empresas**
- - Función: mostrar reportes en lista y mapa, filtros, asignación y cierre con evidencia.
- - Tecnología: React + Mapbox/Leaflet.
 
-**8. Notificaciones (FCM)**
- - Función: enviar push a usuarios y empresas sobre eventos de interés.
+### **4. Firebase Storage**
+- **Función:** Almacenamiento de imágenes originales y miniaturas (thumbnails) asociadas a los reportes.
+- **Notas:**  
+  - Aplicación de políticas de acceso basadas en la identidad del usuario.  
+  - Uso de *lifecycle rules* para eliminar objetos antiguos si es necesario.  
+  - Procesamiento automático para difuminado de rostros y matrículas.
 
-**9. Admin Panel (opcional/básico)**
- - Función: gestionar categorías, criterios de prioridad, ver métricas.
 
-**10. MLOps / Entrenamiento**
- - Función: pipelines para reentrenar modelo con imágenes validadas. (Fase II)
+### **5. Microservicio de Inteligencia Artificial**
+- **Función:** Procesar imágenes para clasificar el tipo de residuo y devolver el resultado junto con un nivel de confianza.
+- **Tecnología:** Python con TensorFlow o PyTorch, expuesto mediante API REST en **FastAPI**.  
+- **Despliegue:** Google Cloud Run para escalabilidad automática y manejo eficiente de carga variable.
+
+
+### **6. Orquestación / Backend**
+- **Función:**  
+  - Recibir y validar reportes desde la aplicación móvil o panel web.  
+  - Invocar al microservicio de IA.  
+  - Calcular prioridad del reporte.  
+  - Persistir la información en Firestore.  
+  - Enviar notificaciones a las empresas y ciudadanos.
+- **Tecnología:** Cloud Functions o servicios en Cloud Run.
+
+
+### **7. Panel Web para Empresas**
+- **Función:**  
+  - Visualizar reportes en lista y en mapa.  
+  - Aplicar filtros (tipo de residuo, prioridad, estado).  
+  - Asignar y cerrar reportes, adjuntando evidencias.  
+- **Tecnología:** React con Mapbox o Leaflet para la visualización geoespacial.
+
+
+### **8. Sistema de Notificaciones (Firebase Cloud Messaging - FCM)**
+- **Función:** Enviar notificaciones *push* a ciudadanos y empresas cuando haya eventos relevantes, como:  
+  - Nuevos reportes.  
+  - Cambios de estado en un reporte.  
+  - Asignaciones y recordatorios.
+
+
+### **9. Panel de Administración (Opcional en MVP)**
+- **Función:**  
+  - Gestionar categorías de residuos.  
+  - Definir criterios de prioridad.  
+  - Visualizar métricas generales del sistema.
+- **Notas:** Se puede implementar en la Fase II.
+
+
+### **10. MLOps y Entrenamiento de Modelos (Fase II)**
+- **Función:** Implementar pipelines de entrenamiento continuo que utilicen imágenes previamente validadas para mejorar el modelo de IA.  
+- **Tecnología:** Integración con Vertex AI o similares para gestionar datasets, entrenamiento y despliegue.
 
 ## 4.5. Diagrama de Componentes del Sistema
 
