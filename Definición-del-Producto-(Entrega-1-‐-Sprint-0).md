@@ -894,6 +894,51 @@ Esta primera versión incluirá las funcionalidades esenciales para que un ciuda
 
 ## 4.3. Modelado del Dominio
 
+**Relaciones**
+- Un Usuario puede generar muchos Reportes.
+- Un Reporte está asociado a un Residuo.
+- Un Usuario puede organizar varios EventosEducativos.
+- Un PuntoDeRecoleccion puede recibir varios tipos de residuos.
+- Los EventosEducativos pueden estar asociados a un PuntoDeRecoleccion.
+
+```mermaid
+classDiagram
+    class Residuo {
+        - id: int
+        - tipo: string
+        - descripcion: string
+        - cantidad: float
+    }
+
+    class Usuario {
+        - id: int
+        - nombre: string
+        - direccion: string
+        - telefono: string
+    }
+
+    class PuntoRecoleccion {
+        - id: int
+        - ubicacion: string
+        - horario: string
+    }
+
+    class Vehiculo {
+        - id: int
+        - placa: string
+        - tipo: string
+    }
+
+    class Ruta {
+        - id: int
+        - nombre: string
+    }
+
+    Usuario "1" --> "*" Residuo : "genera"
+    Residuo "*" --> "1" PuntoRecoleccion : "depositado en"
+    PuntoRecoleccion "*" --> "*" Ruta : "incluido en"
+    Ruta "1" --> "*" Vehiculo : "asignado a"
+```
 
 ## 4.4. Descripción de los Componentes
 
