@@ -928,4 +928,7 @@ graph LR
 
 # 5. Sección 5 - Diseño de las Interfaces
 ## 5.1. Prototipo
-## 5.2. Prueba de Prototipo
+**Link:** https://www.figma.com/proto/450uGod41cBTKmWXYX0Cp0/Mokcups?node-id=0-1&t=ZzbuvXWjjVQJBqAn-1
+**Imagen:**
+
+<img width="716" height="866" alt="Captura de pantalla 2025-08-12 a la(s) 8 34 26" src="https://github.com/user-attachments/assets/daf0677c-76b2-4100-a4ec-30b4ca1b76cb" />
