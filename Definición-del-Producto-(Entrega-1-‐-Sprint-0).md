@@ -757,7 +757,6 @@ El **MVP** tendrá como objetivo validar la viabilidad técnica y la aceptación
 
 Esta primera versión incluirá las funcionalidades esenciales para que un ciudadano pueda **reportar un residuo con foto y ubicación**, y que una empresa gestora pueda **visualizar y gestionar ese reporte** hasta su cierre.
 
----
 
 ### Incluido en el MVP
 
@@ -789,7 +788,7 @@ Esta primera versión incluirá las funcionalidades esenciales para que un ciuda
    - API REST para comunicación con la app móvil y panel empresa.
    - Almacenamiento de imágenes y metadatos en la nube.
 
----
+
 
 ### Fuera del alcance del MVP (para fases posteriores)
 
@@ -850,7 +849,7 @@ Esta primera versión incluirá las funcionalidades esenciales para que un ciuda
 - **RTO (recuperación tras caída):** ≤ 2 h.
 - **RPO (pérdida máxima de datos):** ≤ 5 min.
 
----
+
 
 ### 4.2.2. Requisitos No Funcionales
 
@@ -971,49 +970,119 @@ Esta primera versión incluirá las funcionalidades esenciales para que un ciuda
 
 ## 4.5. Diagrama de Componentes del Sistema
 
-** - Frontend (Flutter)**
- - Es la aplicación móvil que usan los usuarios.
- - Se conecta con la API y con Firebase para autenticación.
+### 4.5.1. Decisiones de arquitectura y por qué
 
-** - Backend (Node.js)**
- - Procesa las solicitudes del frontend.
- - Administra la lógica de negocio y coordina el acceso a datos.
+**a) App móvil + Panel web**
+- **Qué:** App Android (Flutter/Kotlin) para ciudadanos y Panel Web (React) para empresas.  
+- **Por qué:** separa claramente **contextos de uso** (campo vs. escritorio), reduce complejidad en la app y facilita **operaciones** (mapas, filtros, exportación) en web.
 
-** - Firebase**
- - Firestore: Base de datos en la nube donde se guardan usuarios, vacantes y preferencias.
- - Storage: Almacena imágenes y documentos.
+**b) Autenticación directa con Firebase Auth**
+- **Qué:** la app y el panel autentican directo con Auth.  
+- **Por qué:** menor **latencia** y **superficie de ataque** (no se proxyea credenciales por el backend). Cumple **seguridad** y simplifica recuperación de contraseña.
 
-** - Authentication: Maneja el inicio de sesión de usuarios.**
- - AI (Google AI Studio)
- - Se usa para procesar y recomendar vacantes personalizadas según el perfil y las interacciones del usuario.
+**c) Subida de imágenes desde el cliente a Firebase Storage**
+- **Qué:** la app sube la foto directamente; el backend orquesta metadatos y post-procesos (thumbnails/blur).  
+- **Por qué:** minimiza **ancho de banda** del backend, mejora **rendimiento** (upload paralelo/cercano) y permite **reglas de acceso** por usuario/rol.
+
+**d) Firestore para datos operativos en tiempo real**
+- **Qué:** reports, assignments, achievements.  
+- **Por qué:** lecturas **realtime** para panel y app (mapas/listas), con **escalabilidad horizontal** administrada y **índices** configurables (cumple **rendimiento** y **time-to-market**).
+
+**e) API de Orquestación (Cloud Functions/Run)**
+- **Qué:** punto central que valida reportes, invoca IA, calcula prioridad, persiste y dispara notificaciones.  
+- **Por qué:** concentra **reglas de negocio** y **auditoría**, habilita **observabilidad** (logs/trazas), y es **elástica** con autoescalado.
+
+**f) Microservicio de IA (FastAPI + TF/PyTorch, Cloud Run)**
+- **Qué:** servicio aislado para inferencia; contrato REST.  
+- **Por qué:** **desacopla** ciclos de ML del resto, permite **MLOps** y escalado independiente (CPU/GPU). Cumple **rendimiento** (P95 < 800 ms) y **mantenibilidad**.
+
+**g) FCM para notificaciones**
+- **Qué:** eventos clave (nuevo reporte, cambio de estado, asignación).  
+- **Por qué:** entrega **confiable** y **económica**, cumple SLO de notificaciones (≥95% ≤60s).
+
+
+### 4.5.2. Cómo satisface los Requisitos No Funcionales (RNF)
+
+**Rendimiento y latencia (RNF-01/02)**
+- Upload directo a Storage, lectura directa (reglas) desde Firestore y API delgada → menor **hop count**.  
+- IA en Cloud Run con **autoscaling por concurrencia** y warm containers → P95 estable.  
+- Paginado y **caché** de consultas en panel; clustering de mapas.
+
+**Escalabilidad (RNF-03/04)**
+- Servicios **stateless** (API/IA) escalan horizontal.  
+- Firestore gestiona réplica/particionado; Storage es distribuido.  
+- Fácil aumento de RPS pico (objetivo 10–20 rps).
+
+**Resiliencia y recuperación (RNF-11/12/13)**
+- Operaciones **idempotentes** (UUID cliente) para crear reportes.  
+- **Versionado** de objetos en Storage; **backups** de metadatos.  
+- **Observabilidad**: métricas (latencia/error), logs estructurados y trazas.
+
+**Seguridad y privacidad (RNF-06/07/08/09/10)**
+- Auth con **roles** y reglas de acceso en Firestore/Storage.  
+- **TLS** en tránsito, cifrado en reposo administrado.  
+- **Blur** de rostros/matrículas en pipeline; **auditoría** de cambios de estado.  
+- **Rate-limiting**/validación en API; secretos en KMS.
+
+**Usabilidad y accesibilidad (RNF-14/15/16)**
+- Flujos móviles ≤ 3 pasos (captura, confirmación, envío).  
+- Panel web accesible (WCAG 2.1 AA); **realtime** para feedback inmediato.  
+- Localización ES/EN y formatos regionales.
+
+**Compatibilidad y conectividad (RNF-17/18)**
+- Android 8+; **compresión adaptativa** de imágenes y **reintentos** con cola local para redes 3G/4G.
+
+**Cumplimiento y legal (RNF-19/20/21)**
+- Consentimiento granular de ubicación (solo al reportar).  
+- Retención configurada (metadatos 24 m, imágenes 12 m).  
+- Canal de denuncia y borrado.
+
+**Mantenibilidad y calidad (RNF-22/23/24)**
+- Servicios separados (API, IA) con **OpenAPI 3.x** y **CI/CD**.  
+- Tests ≥ 70% en rutas críticas; **runbooks** (incidentes, rotación de llaves, rollback de modelos).
 
 ```mermaid
 graph LR
-    subgraph Frontend
-        A[Aplicación Flutter]
-    end
+  %% Arquitectura MVP - Gestion de Residuos
 
-    subgraph Backend
-        B[API Node.js]
-    end
+  subgraph Frontend
+    A[App Android - Flutter o Kotlin]
+    W[Panel Empresa - React]
+  end
 
-    subgraph Firebase
-        C[Firestore]
-        D[Firebase Storage]
-        E[Firebase Authentication]
-    end
+  subgraph Backend
+    B[API y Orquestacion - Cloud Functions o Cloud Run]
+  end
 
-    subgraph AI
-        F[Google AI Studio]
-    end
+  subgraph Firebase
+    E[Firebase Authentication]
+    C[Firestore]
+    D[Firebase Storage]
+    N[Firebase Cloud Messaging]
+  end
 
-    A -->|Solicitudes HTTP/HTTPS| B
-    B -->|Lectura/Escritura| C
-    B -->|Guardar Archivos| D
-    A -->|Autenticación| E
-    B -->|Procesamiento de datos IA| F
+  subgraph IA
+    F[Microservicio IA - FastAPI y TensorFlow o PyTorch]
+  end
+
+  %% Flujos principales
+  A -->|Login o Signup| E
+  A -->|Subir imagen| D
+  A -->|Crear reporte| B
+  W -->|Gestionar reportes| B
+
+  B -->|Clasificar imagen| F
+  B -->|Leer o Escribir| C
+  B -->|Leer o Generar thumbnails| D
+  B -->|Enviar notificaciones| N
+
+  N -->|Push| A
+  N -->|Push| W
+
+  %% Lecturas directas controladas por reglas
+  A -.->|Historial propio lectura| C
+  W -.->|Listados filtrados lectura| C
 ```
-
 
 # 5. Sección 5 - Diseño de las Interfaces
 ## 5.1. Prototipo
