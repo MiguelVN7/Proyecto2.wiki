@@ -848,6 +848,22 @@ erDiagram
 
 ## 4.5. Diagrama de Componentes del Sistema
 
+** - Frontend (Flutter)**
+ - Es la aplicación móvil que usan los usuarios.
+ - Se conecta con la API y con Firebase para autenticación.
+
+** - Backend (Node.js)**
+ - Procesa las solicitudes del frontend.
+ - Administra la lógica de negocio y coordina el acceso a datos.
+
+** - Firebase**
+ - Firestore: Base de datos en la nube donde se guardan usuarios, vacantes y preferencias.
+ - Storage: Almacena imágenes y documentos.
+
+** - Authentication: Maneja el inicio de sesión de usuarios.**
+ - AI (Google AI Studio)
+ - Se usa para procesar y recomendar vacantes personalizadas según el perfil y las interacciones del usuario.
+
 ```mermaid
 graph LR
     subgraph Frontend
