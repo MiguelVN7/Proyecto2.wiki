@@ -788,9 +788,9 @@ Se puede definir así (hay algunos números en desorden pero en el Backlog está
  - Notificaciones push entregadas < 10 s tras evento.
 
 **Disponibilidad y escalabilidad**
-Objetivo disponibilidad MVP: 99.5% (se escala a 99.9% en producción).
-Escalado automático para microservicio IA y consultas de backend (Cloud Run / GKE / App Engine o similar).
-Uso de CDN (para thumbnails) si crecen lecturas de imágenes.
+- Objetivo disponibilidad MVP: 99.5% (se escala a 99.9% en producción).
+- Escalado automático para microservicio IA y consultas de backend (Cloud Run / GKE / App Engine o similar).
+- Uso de CDN (para thumbnails) si crecen lecturas de imágenes.
 
 **Requisitos no funcionales**
 - Seguridad: cifrado en tránsito (TLS 1.2+), cifrado at-rest para Storage/DB, reglas de acceso Firebase Storage/Firestore, autenticación con Firebase Auth (correo/contraseña) y control de roles (cit, empresa, admin). Auditoría de acciones críticas.
@@ -844,7 +844,41 @@ erDiagram
 
 ## 4.4. Descripción de los Componentes
 
+**1. Mobile App (Android)**
+ - Función: UI, captura imagen/ubicación, preview, envío, ver historial, ranking.
+ - Tecnología: Kotlin/Compose o Flutter. Conexión directa a Firebase Auth/Firestore/Storage; invoca endpoint IA o Cloud Function.
 
+**2. Firebase Auth**
+ - Función: gestión de usuarios, signin/signup, password reset.
+ - Tecnología: Firebase Auth (email/password).
+
+**3. Firestore (DB)**
+ - Función: almacenar colecciones (users, reports, assignments, achievements) y sincronización en tiempo real.
+ - Notas: diseñar índices y reglas de seguridad.
+
+**4. Firebase Storage**
+ - Función: almacenar imágenes originales y thumbnails.
+ - Notas: aplicar reglas de acceso y lifecycle (limpieza de objetos antiguos si aplica).
+
+**5. Microservicio IA**
+ - Función: procesar imágenes, devolver clasificación y confianza.
+ - Tecnología: Python + TensorFlow/PyTorch + FastAPI. Despliegue en Cloud Run para autoescalar.
+
+**6. Orquestación / Backend**
+ - Función: endpoint que recibe el reporte (o trigger desde cliente), invoca IA, calcula prioridad, persiste en Firestore y notifica a empresas.
+ - Implementación: Cloud Functions o Cloud Run service.
+**7. Panel Web para Empresas**
+ - Función: mostrar reportes en lista y mapa, filtros, asignación y cierre con evidencia.
+ - Tecnología: React + Mapbox/Leaflet.
+
+**8. Notificaciones (FCM)**
+ - Función: enviar push a usuarios y empresas sobre eventos de interés.
+
+**9. Admin Panel (opcional/básico)**
+ - Función: gestionar categorías, criterios de prioridad, ver métricas.
+
+**10. MLOps / Entrenamiento**
+ - Función: pipelines para reentrenar modelo con imágenes validadas. (Fase II)
 
 ## 4.5. Diagrama de Componentes del Sistema
 
