@@ -760,12 +760,13 @@ Se puede definir así (hay algunos números en desorden pero en el Backlog está
 - Notificaciones push: Firebase Cloud Messaging (FCM).
 - Panel web básico para empresas: ver reportes (lista/mapa), actualizar estado y subir evidencia.
 - Módulo básico de gamificación: acumulación de puntos y ranking en Firestore.
+
 **Funcionalidades fuera del MVP (fases siguientes):**
 - Optimización de rutas y asignación automática avanzada.
 - Dashboard administrativo completo con reportes y exportación avanzada.
-Control avanzado de usuarios/roles y flujos de aprobación.
-Entrenamiento continuo y pipeline MLOps del modelo IA.
-Versionado / A/B del modelo, reglas de priorización sofisticadas.
+- Control avanzado de usuarios/roles y flujos de aprobación.
+- Entrenamiento continuo y pipeline MLOps del modelo IA.
+- Versionado / A/B del modelo, reglas de priorización sofisticadas.
 
 ## 4.2. Dimensiones del Sistema y Requisitos No Funcionales
 ## 4.3. Modelado del Dominio
