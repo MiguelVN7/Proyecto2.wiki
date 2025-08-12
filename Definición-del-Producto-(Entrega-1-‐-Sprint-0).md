@@ -802,25 +802,18 @@ Uso de CDN (para thumbnails) si crecen lecturas de imágenes.
 
 ## 4.3. Modelado del Dominio
 
-**Entidades principales**
-**1. User**
- - id, nombre, email, rol (ciudadano/empresa/admin), puntos, avatar, created_at, last_login.
-**2. Report
- - id, user_id, status (abierto, asignado, en_curso, recogido), category (aprovechable/orgánico/no_aprovechable), priority (alta/media/baja), created_at, updated_at, confidence, location (lat,long), size_estimate, description, assigned_company_id.
-**3. ReportImage**
- - id, report_id, storage_path, thumbnail_path, uploaded_at.
-**4. Company**
- - id, nombre, zona_coverage (polígono), contactos, api_keys, created_at.
-**5. Assignment**
- - id, report_id, company_id, assigned_to (crew/vehicle), assigned_at, status_update_user.
-**6. Achievement (Badge)**
- - id, name, criteria, points_rewarded.
-**7. UserPoints / Leaderboard**
- - user_id, total_points, last_updated.
-**8. Notification**
- - id, user_id/company_id, type, payload, sent_at, delivered.
-**AuditLog**
- - id, entity, action, performed_by, timestamp, details.
+**- USUARIO:** Representa a la persona que interactúa con el sistema. Un usuario puede realizar varios pedidos.
+
+**- PEDIDO:** Registro de una compra o solicitud hecha por el usuario. Un pedido puede contener varios productos a través de los detalles del pedido.
+
+**- PRODUCTO:** Artículos que el usuario puede solicitar. Cada producto puede aparecer en varios pedidos.
+
+**- DETALLE_PEDIDO:** Une los pedidos con los productos, indicando la cantidad de cada producto en un pedido específico.
+
+**Relaciones clave:**
+ - Un USUARIO puede realizar uno o más PEDIDOS.
+ - Un PEDIDO contiene uno o más DETALLES DE PEDIDO.
+ - Un PRODUCTO puede estar en muchos DETALLES DE PEDIDO.
 
 ```mermaid
 erDiagram
@@ -851,6 +844,32 @@ erDiagram
 
 ## 4.4. Descripción de los Componentes
 
+```mermaid
+graph LR
+  MobileApp[Mobile App Android]
+  FirebaseAuth[Firebase Auth]
+  Firestore[Firestore (DB)]
+  Storage[Firebase Storage]
+  Backend[Backend / Orquestador (Cloud Run / Functions)]
+  IA[Microservicio IA (FastAPI)]
+  CompanyWeb[Panel Empresas (React)]
+  FCM[Firebase Cloud Messaging]
+  AdminWeb[Admin Panel]
+  Monitoring[Cloud Monitoring / Logging]
+
+  MobileApp -->|signin/signup| FirebaseAuth
+  MobileApp -->|write report metadata| Firestore
+  MobileApp -->|upload image| Storage
+  Backend -->|persist metadata| Firestore
+  Backend -->|call| IA
+  IA -->|result| Backend
+  Backend -->|notify companies/users| FCM
+  CompanyWeb -->|read reports| Firestore
+  CompanyWeb -->|upload evidence| Storage
+  AdminWeb -->|read/write| Firestore
+  Monitoring -->|logs & metrics| Backend
+  MobileApp -->|receive pushes| FCM
+```
 
 
 ## 4.5. Diagrama de Componentes del Sistema
