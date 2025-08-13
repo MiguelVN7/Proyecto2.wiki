@@ -272,7 +272,7 @@ El sistema deberá permitir a los administradores y empresas gestoras exportar l
 * **Análisis de sistemas similares:** como se podrá ver en el siguiente numeral (2.2) se realizó una identificación de aplicaciones o sistemas similares, buscando identificar qué funcionalidades de estos podrían ser traídas al nuestro para construirlo de la forma más completa posible.
 
 **2.1.1.2. Evidencias del proceso:**
-Falta ponerlas: capturas de pantalla de las reuniones con fecha y hora.
+Falta ponerlas: (https://drive.google.com/file/d/1g5cV0N3dvqrA_lKvIRmn_37wMqLXx_PA/view)
 
 
 ## 2.2. Exploración de Antecedentes
