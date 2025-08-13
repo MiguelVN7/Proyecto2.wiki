@@ -271,8 +271,9 @@ El sistema deberá permitir a los administradores y empresas gestoras exportar l
 
 * **Análisis de sistemas similares:** como se podrá ver en el siguiente numeral (2.2) se realizó una identificación de aplicaciones o sistemas similares, buscando identificar qué funcionalidades de estos podrían ser traídas al nuestro para construirlo de la forma más completa posible.
 
-**2.1.1.2. Evidencias del proceso:**
-Falta ponerlas: (https://drive.google.com/file/d/1g5cV0N3dvqrA_lKvIRmn_37wMqLXx_PA/view)
+**2.1.1.2. Evidencias del proceso:** (https://drive.google.com/file/d/1g5cV0N3dvqrA_lKvIRmn_37wMqLXx_PA/view)
+<img width="1434" height="900" alt="Captura de pantalla 2025-08-13 a la(s) 7 48 06" src="https://github.com/user-attachments/assets/91855c0c-fcba-4577-a81f-7c93f91b36e2" />
+<img width="1428" height="828" alt="Captura de pantalla 2025-08-13 a la(s) 7 38 38" src="https://github.com/user-attachments/assets/a85ea259-ae35-495a-8f4a-74114a0101d2" />
 
 
 ## 2.2. Exploración de Antecedentes
