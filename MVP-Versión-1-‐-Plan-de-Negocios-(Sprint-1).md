@@ -274,3 +274,13 @@ La idea evolucionó significativamente cuando el equipo reconoció que el proble
 
 **Colaboración:** Reconocemos que la gestión de residuos es un desafío sistémico que requiere cooperación entre múltiples actores. Fomentamos partnerships estratégicos, compartimos datos para investigación académica y políticas públicas, y diseñamos nuestra plataforma para facilitar la coordinación entre ciudadanos, empresas y gobiernos locales.
 
+# Análisis del Mercado
+## Investigación del Mercado 
+
+
+## Segmentación del Mercado
+
+## Clientes Objetivo
+
+## Análisis de Competencia
+
