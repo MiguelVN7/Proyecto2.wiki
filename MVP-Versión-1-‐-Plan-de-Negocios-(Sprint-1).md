@@ -164,4 +164,35 @@ Regulaciones más estrictas sobre trazabilidad de residuos
 Mayor conciencia ciudadana post-pandemia sobre higiene urbana
 
 ## Competencia
+EcoTrack enfrenta un panorama competitivo fragmentado con soluciones parciales que abordan aspectos específicos del problema, pero ninguna que integre completamente la cadena de valor desde reporte ciudadano hasta gestión empresarial.
+### Competidores Directos
+**1. Snap Send Solve (Australia/Nueva Zelanda)**
 
+Fortalezas: 2+ millones de reportes gestionados, integración con 300+ autoridades
+Debilidades: Sin clasificación automática, sin gamificación, mercado limitado geográficamente
+Diferenciación: Solo reporte básico vs solución integral con IA
+
+**2. Litterati (Global)**
+
+Fortalezas: Base de datos global, enfoque en investigación y políticas
+Debilidades: No conecta con empresas recolectoras, sin seguimiento de incidencias
+Diferenciación: Enfoque académico vs solución operativa práctica
+
+**3. Trashy App (Estados Unidos)**
+
+Fortalezas: Interfaz simple, mapas integrados
+Debilidades: Sin IA, sin gamificación, sin conexión empresarial, limitado geográficamente
+Diferenciación: Herramienta básica vs plataforma completa de gestión
+
+### Competidores Indirectos
+**4. Aplicaciones de Denuncia Ciudadana Genéricas**
+
+Ejemplos: Mi Bogotá, Línea 195, apps municipales
+Fortalezas: Respaldo gubernamental, cobertura amplia de problemáticas
+Debilidades: Sin especialización en residuos, procesos burocráticos lentos, sin incentivos
+
+**5. Empresas de Gestión de Residuos Tradicionales**
+
+Ejemplos: Ciudad Limpia, Área Metropolitana
+Fortalezas: Infraestructura establecida, contratos municipales
+Debilidades: Operación reactiva, sin herramientas de reporte ciudadano
