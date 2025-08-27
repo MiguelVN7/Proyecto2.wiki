@@ -199,7 +199,7 @@ Debilidades: Operación reactiva, sin herramientas de reporte ciudadano
 
 
 ### EcoReport vs. Competidores: Fortalezas y Ventajas Competitivas
-| Característica | EcoReport | Snap Send Solve | Litterati | Apps Municipales | Gestoras Tradicionales |
+| Característica | EcoTrack | Snap Send Solve | Litterati | Apps Municipales | Gestoras Tradicionales |
 |---------------|-----------|-----------------|-----------|------------------|----------------------|
 | Clasificación Automática con IA | ✅ Sí | ❌ No | ❌ No | ❌ No | ❌ No |
 | Gamificación y Incentivos | ✅ Sí | ❌ No | ❌ No | ❌ No | ❌ No |
@@ -212,16 +212,26 @@ Debilidades: Operación reactiva, sin herramientas de reporte ciudadano
 | Panel de Gestión Empresarial | ✅ Sí | ⚠️ Parcial | ❌ No | ❌ No | ⚠️ Básico |
 | Base de Datos Histórica | ✅ Sí | ✅ Sí | ✅ Sí | ⚠️ Parcial | ⚠️ Parcial |
 
-Ventajas Competitivas Sostenibles
-1. Integración Tecnológica Completa:
-EcoReport es la única solución que combina clasificación automática, gamificación efectiva y gestión empresarial en una plataforma cohesiva, creando efectos de red entre usuarios y operadores.
-2. Especialización en Mercados Emergentes:
+### Ventajas Competitivas Sostenibles
+**1. Integración Tecnológica Completa:**
+
+EcoTrack es la única solución que combina clasificación automática, gamificación efectiva y gestión empresarial en una plataforma cohesiva, creando efectos de red entre usuarios y operadores.
+
+**2. Especialización en Mercados Emergentes:**
+
 Arquitectura optimizada para conectividad limitada y dispositivos de gama media-baja, con enfoque cultural específico en dinámicas sociales latinoamericanas.
-3. Modelo de Datos Abierto:
+
+**3. Modelo de Datos Abierto:**
+
 Generación de insights valiosos para políticas públicas y investigación académica, creando valor adicional para stakeholders gubernamentales y educativos.
-4. Escalabilidad Técnica:
+
+**4. Escalabilidad Técnica:**
+
 Infraestructura cloud-native que permite expansión rápida a nuevos mercados sin inversión significativa en infraestructura física.
-5. Barreras de Entrada por Red:
+
+**5. Barreras de Entrada por Red:**
+
 Mientras más ciudadanos usen la plataforma, más valiosa se vuelve para empresas gestoras. Mientras más empresas participen, mejor es la respuesta para ciudadanos, creando un ciclo virtuoso difícil de replicar para nuevos entrantes.
-Estrategia de Diferenciación
-EcoReport se posiciona como la "primera plataforma integral de gestión colaborativa de residuos" que transforma la gestión reactiva tradicional en un ecosistema proactivo impulsado por la comunidad, con tecnología de inteligencia artificial y mecánicas de engagement que aseguran adopción masiva y uso sostenido.
+
+### Estrategia de Diferenciación
+EcoTrack se posiciona como la "primera plataforma integral de gestión colaborativa de residuos" que transforma la gestión reactiva tradicional en un ecosistema proactivo impulsado por la comunidad, con tecnología de inteligencia artificial y mecánicas de engagement que aseguran adopción masiva y uso sostenido.
