@@ -476,7 +476,7 @@ Especialización en Mercados Emergentes: Arquitectura cloud-native optimizada pa
 
 **Adopción Tecnológica:** 73% de colombianos compraron smartphone en 2016, con crecimiento del 19% en usuarios 45-70 años, confirmando accesibilidad del mercado objetivo
 
-### Por Qué Elegir EcoTrack Primero
+### ¿Por Qué Elegir EcoTrack Primero?
 EcoTrack ofrece el único ROI cuantificable inmediato para empresas gestoras (reducción 25% costos operativos en 6 meses) combinado con engagement ciudadano medible (participación activa 80% vs 53% actual). Competidores requieren inversiones en múltiples soluciones separadas sin integración garantizada, mientras EcoTrack proporciona ecosistema completo con implementación en 30 días y soporte técnico local en español.
 
 ## Ciclo de Vida del Producto
