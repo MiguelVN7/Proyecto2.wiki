@@ -357,6 +357,13 @@ El público objetivo empresarial de EcoTrack comprende empresas gestoras de resi
 
 El mercado de aplicaciones para gestión colaborativa de residuos presenta fragmentación significativa, sin líderes dominantes que integren completamente la cadena ciudadano-empresa-gobierno. Las soluciones existentes abordan aspectos parciales del problema, creando oportunidades para una plataforma integral como EcoTrack.
 
+| Competidor | Fortalezas | Debilidades |
+|-----------|------------|-------------|
+| **Snap Send Solve** | Posee más de 2 millones de reportes gestionados y partnerships establecidos con 300+ autoridades gubernamentales en Australia y Nueva Zelanda. Su modelo de negocio B2G (Business to Government) les proporciona ingresos estables y credibilidad institucional. | Limitación geográfica extrema que los excluye de mercados emergentes. Carece de tecnologías diferenciadas como IA o gamificación. Su enfoque exclusivo en autoridades gubernamentales limita escalabilidad en mercados con débil infraestructura municipal. |
+| **Litterati** | Reconocimiento global y base de datos masiva que genera valor para investigación académica y políticas públicas. Partnerships con universidades y ONGs internacionales les proporcionan credibilidad científica y acceso a grants de investigación. | Ausencia total de modelo de monetización sostenible y conexión operativa con gestores de residuos. Su enfoque académico los posiciona como herramienta de investigación, no como solución empresarial escalable. |
+| **Trashy App** | Simplicidad de uso que facilita adopción rápida y costos operativos mínimos por su funcionalidad básica. | Falta de diferenciación competitiva significativa y ausencia de barreras de entrada. Su modelo simplista es fácilmente replicable y carece de elementos que generen lealtad de usuarios. |
+| **Apps Municipales Genéricas** | Respaldo gubernamental que les proporciona acceso directo a presupuestos públicos y integración con procesos administrativos establecidos. | Procesos burocráticos que generan tiempos de respuesta lentos y experiencia de usuario deficiente. Dependencia de ciclos políticos que afecta continuidad de proyectos y financiamiento. |
+
 ### Estrategias Competitivas Identificadas
 **Snap Send Solve: Estrategia de Integración Institucional**
 
@@ -388,10 +395,154 @@ EcoTrack puede desarrollar ventaja competitiva sostenible a través de la combin
 
 # Producto
 ## Descripción del Producto
+### ¿Qué es EcoTrack?
+EcoTrack es una plataforma digital integral compuesta por una aplicación móvil Android para ciudadanos y un panel web para empresas gestoras de residuos. La solución conecta la identificación ciudadana de residuos mal dispuestos con la operación de recolección empresarial mediante clasificación automática por inteligencia artificial y gamificación para incentivar participación sostenible.
+
+### Para Quién Está Diseñada
+**Usuarios Primarios:** Ciudadanos urbanos colombianos de 18-40 años con smartphones Android que desean contribuir al mejoramiento de su entorno mediante reportes de residuos georreferenciados.
+
+**Clientes Pagadores:** Empresas gestoras de residuos sólidos urbanos de 20-200 empleados operativos que requieren optimizar rutas de recolección, mejorar tiempos de respuesta y cumplir indicadores municipales de manera más eficiente.
+
+### Problema que Atiende
+Resuelve la desconexión entre ciudadanos que identifican residuos mal dispuestos y empresas gestoras que necesitan esta información para optimizar operaciones. El 52,2% de ciudadanos considera inapropiada la gestión actual de residuos, mientras las empresas operan reactivamente sin visibilidad de problemáticas en tiempo real, generando ineficiencias operativas del 30% en rutas de recolección.
+
+### Funcionalidades Esenciales
+**Aplicación Móvil:**
+
+* Captura fotográfica con validación automática de calidad mínima (800x600px)
+* Geolocalización automática con precisión ±10 metros
+* Clasificación automática de residuos en tres categorías mediante modelo de IA
+* Sistema de gamificación con puntos, rankings y logros
+* Seguimiento en tiempo real del estado de reportes
+* Notificaciones push sobre actualizaciones de estado
+
+**Panel Web Empresarial:**
+
+* Dashboard con reportes filtrados por ubicación, tipo y prioridad
+* Mapa interactivo con clustering de incidencias
+* Asignación de reportes a cuadrillas operativas
+* Actualización de estados con carga de evidencia fotográfica
+* Métricas operativas y reportes de rendimiento exportables
+
+### Estado Actual (MVP - Fase 1)
+**Alcance Implementado:**
+
+* Aplicación Android funcional con captura, geolocalización y envío básico
+* Modelo de IA entrenado con precisión del 85% para clasificación de residuos
+* Panel web básico para visualización y gestión de reportes
+* Infraestructura Firebase operativa para 10,000 usuarios concurrentes
+* Sistema básico de gamificación con puntos y ranking simple
+
+**Fuera del Alcance MVP:**
+
+* Optimización avanzada de rutas con algoritmos de machine learning
+* Integración con sistemas municipales y ERP empresariales existentes
+* Funcionalidades de inteligencia de negocio y analytics predictivos
+* Logros complejos, retos comunitarios y gamificación social avanzada
+* Soporte multiidioma y personalización cultural por región
+* APIs públicas para terceros y marketplace de servicios ambientales
+
+### Requisitos Técnicos Críticos
+
+**Integración obligatoria:** Firebase Authentication, Firestore, Firebase Storage, Firebase Cloud Messaging
+
+**Dependencias externas:** Google Maps API para geocoding y visualización de mapas
+
+**Requisitos de performance:** Latencia <2s para carga de reportes, <5s para clasificación IA
+
+**Infraestructura:** Google Cloud Platform con autoescalado para manejo de picos de tráfico
+
+**Seguridad:** Implementación de Security Rules de Firebase para control de acceso granular
 
 ## Propuesta de Valor
+### Beneficio Principal Medible
+EcoTrack reduce en 25% los costos operativos de empresas gestoras mediante optimización de rutas basada en reportes ciudadanos georreferenciados, mientras incrementa la participación ciudadana en gestión de residuos de 53,1% (nivel actual "regular") a 80% (nivel "activo") a través de gamificación efectiva y feedback inmediato sobre el impacto de sus reportes.
+
+### Comparación con Método Actual
+**Situación Actual:** Las empresas gestoras operan con rutas predefinidas sin visibilidad en tiempo real de problemáticas específicas. Los ciudadanos reportan mediante llamadas telefónicas o redes sociales sin seguimiento ni retroalimentación, generando frustración y abandono de participación.
+
+**Con EcoTrack:** Las empresas reciben reportes clasificados automáticamente con ubicación precisa y prioridad asignada, permitiendo asignación inteligente de recursos. Los ciudadanos obtienen confirmación inmediata de recepción, seguimiento del progreso y reconocimiento por su contribución mediante sistema de puntos y rankings.
+
+### Diferenciador Defendible
+**Combinación Única de Tecnologías:** EcoTrack es la única solución que integra clasificación automática mediante IA, gamificación comportamental y gestión empresarial en una plataforma cohesiva. Esta integración genera efectos de red bidireccionales donde más ciudadanos activos atraen más empresas gestoras, y mejor respuesta empresarial incentiva mayor participación ciudadana.
+Especialización en Mercados Emergentes: Arquitectura cloud-native optimizada para conectividad limitada, dispositivos Android de gama media-baja, y dinámicas sociales específicas de América Latina. Competidores internacionales no pueden replicar fácilmente esta especialización geográfica y cultural.
+
+### Evidencia de Credibilidad
+**Validación Técnica:** Modelo de IA alcanza 85% de precisión en clasificación, comparable a soluciones enterprise de computer vision
+
+**Demanda de Mercado:** Estudios regionales confirman que 52,2% de ciudadanos considera inadecuada la gestión actual, validando necesidad del problema
+
+**Viabilidad Económica:** Empresas gestoras en Colombia manejan presupuestos de $2-10 mil millones anuales con 35% destinado a costos operativos optimizables
+
+**Adopción Tecnológica:** 73% de colombianos compraron smartphone en 2016, con crecimiento del 19% en usuarios 45-70 años, confirmando accesibilidad del mercado objetivo
+
+### Por Qué Elegir EcoTrack Primero
+EcoTrack ofrece el único ROI cuantificable inmediato para empresas gestoras (reducción 25% costos operativos en 6 meses) combinado con engagement ciudadano medible (participación activa 80% vs 53% actual). Competidores requieren inversiones en múltiples soluciones separadas sin integración garantizada, mientras EcoTrack proporciona ecosistema completo con implementación en 30 días y soporte técnico local en español.
 
 ## Ciclo de Vida del Producto
+### Fase 1: Introducción (Meses 1-12)
+**Objetivos:** Validar product-market fit, alcanzar 5,000 usuarios activos mensuales, establecer 3 partnerships empresariales piloto en Medellín.
+
+**Métricas Clave:**
+
+* Tasa de retención usuarios a 30 días: >40%
+* Tiempo promedio de resolución reportes: <48 horas
+* Precisión IA en clasificación: >85%
+* Net Promoter Score ciudadanos: >30
+
+**Criterios de Paso a Fase 2:** 500 reportes procesados mensualmente, 70% tasa de resolución exitosa, $5,000 USD ingresos mensuales recurrentes, feedback positivo de empresas piloto.
+
+### Fase 2: Crecimiento (Años 2-3)
+**Objetivos:** Expansión nacional a 4 ciudades principales, escalamiento a 25,000 usuarios activos, establecimiento de 15 partnerships empresariales.
+
+**Métricas Clave:**
+
+* Monthly Recurring Revenue: $25,000 USD
+* Customer Acquisition Cost ciudadanos: <$2 USD
+* Lifetime Value empresas gestoras: >$15,000 USD
+* Tiempo de implementación empresarial: <30 días
+
+**Criterios de Paso a Fase 3:** Penetración >2% mercado objetivo en ciudades operativas, márgenes brutos >70%, churn rate empresarial <10% anual.
+
+### Fase 3: Madurez (Años 4-5)
+**Objetivos:** Expansión regional (México, Chile), diversificación servicios, establecimiento como plataforma líder en gestión colaborativa de residuos.
+
+**Métricas Clave:**
+
+* Revenue Run Rate: $2M USD anuales
+* Market Share en ciudades principales: >15%
+* Enterprise NPS: >50
+* Tiempo de recuperación Customer Acquisition Cost: <12 meses
+
+### Política de Actualizaciones y Soporte
+**Actualizaciones Aplicación Móvil:**
+
+* Releases menores cada 4 semanas con mejoras incrementales
+* Releases mayores cada 6 meses con nuevas funcionalidades core
+* Hotfixes críticos dentro de 48 horas para issues de seguridad o performance
+
+**Soporte Técnico:**
+
+* **Nivel 1:** Chat en vivo para ciudadanos, respuesta <2 horas
+* **Nivel 2:** Soporte dedicado para empresas gestoras, respuesta <4 horas
+* **Nivel 3:** Soporte técnico especializado para integraciones, respuesta <24 horas
+
+### Riesgos de Obsolescencia y Estrategia de Evolución
+**Riesgos Identificados:**
+
+* **Tecnológico:** Evolución de modelos de IA que superen significantly la precisión actual
+* **Regulatorio:** Cambios en normativas municipales de gestión de residuos que afecten operación
+* **Competitivo:** Entrada de players tecnológicos grandes con recursos superiores
+* **Mercado:** Consolidación del sector de empresas gestoras reduciendo número de clientes potenciales
+
+### Estrategia de Evolución:
+
+* **Años 2-3:** Migración a arquitectura de microservicios para mayor flexibilidad y escalabilidad
+* **Años 3-4:** Incorporación de tecnologías emergentes (IoT, blockchain para trazabilidad)
+* **Años 4-5:** Evolución hacia plataforma de economía circular con marketplace de servicios ambientales
+
+### Criterios de Retiro del Producto:
+Si después de 18 meses no se alcanzan métricas mínimas de tracción (1,000 usuarios activos mensuales, $10,000 MRR) o si costos de adquisición de cliente superan 3x el lifetime value por más de 12 meses consecutivos, se ejecutará plan de sunset con migración de datos a partners y devolución proporcional de pagos empresariales anticipados.
 
 # Implementación
 ## Cronograma
