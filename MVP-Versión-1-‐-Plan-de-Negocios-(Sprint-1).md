@@ -339,7 +339,7 @@ El público objetivo ciudadano de EcoTrack está compuesto por residentes urbano
 El público objetivo empresarial de EcoTrack comprende empresas gestoras de residuos sólidos urbanos con 20 a 200 empleados operativos, establecidas en las principales ciudades colombianas y con contratos municipales de aseo público o servicios privados de recolección. Incluye tanto empresas privadas con estructura corporativa como contratistas municipales que buscan optimizar sus operaciones mediante tecnología, cumplir más eficientemente con indicadores de gestión contractuales y diferenciarse competitivamente en procesos de licitación. Estas organizaciones tienen capacidad de inversión en tecnología empresarial, procesos de toma de decisiones que involucran múltiples stakeholders, y necesidad demostrable de herramientas que reduzcan costos operativos entre 15% y 25% mientras mejoran métricas de tiempo de respuesta y cobertura de servicio.
 
 ### Buyer Persona Ciudadano: "Camila Rodríguez"
-**Datos Demográficos: **Camila tiene 29 años, es ingeniera industrial, vive en el barrio Laureles de Medellín en un apartamento de estrato 4 que comparte con su pareja. Trabaja para una empresa mediana del sector textil y gana aproximadamente 3.5 salarios mínimos mensuales. Tiene educación universitaria completa y maneja un nivel de inglés intermedio.
+**Datos Demográficos:** Camila tiene 29 años, es ingeniera industrial, vive en el barrio Laureles de Medellín en un apartamento de estrato 4 que comparte con su pareja. Trabaja para una empresa mediana del sector textil y gana aproximadamente 3.5 salarios mínimos mensuales. Tiene educación universitaria completa y maneja un nivel de inglés intermedio.
 
 **Perfil Psicográfico:** Es una profesional consciente del impacto ambiental, especialmente motivada por crear un mejor entorno para cuando tenga hijos en los próximos años. Valora la eficiencia y la tecnología que simplifique su vida, es activa en Instagram y LinkedIn, y participa ocasionalmente en actividades comunitarias de su conjunto residencial. Le molesta profundamente ver basura mal dispuesta durante sus caminatas matutinas al trabajo y se siente frustrada cuando no encuentra canales efectivos para reportar estas situaciones a las autoridades competentes.
 
@@ -350,7 +350,52 @@ El público objetivo empresarial de EcoTrack comprende empresas gestoras de resi
 
 **Desafíos y Motivaciones:** Carlos enfrenta presión constante por optimizar rutas de recolección que actualmente operan con eficiencia del 70%, reducir costos de combustible que representan el 35% de gastos operativos, y mejorar la respuesta a reportes ciudadanos que llegan de forma desorganizada través de múltiples canales (línea telefónica, redes sociales, oficinas municipales). Su principal motivación es renovar el contrato municipal en 2026 demostrando mejoras cuantificables en eficiencia operativa y satisfacción ciudadana. Necesita herramientas que centralicen la recepción de reportes, optimicen la asignación de cuadrillas de trabajo y generen métricas automatizadas para presentar en informes municipales mensuales.
 
-**Comportamiento de Adopción: **La empresa toma decisiones tecnológicas mediante un comité conformado por Carlos, el jefe de operaciones y el contador, con un proceso de evaluación de 3 a 6 meses que incluye referencias comerciales, pruebas piloto y análisis detallado de retorno de inversión. Están dispuestos a pagar entre $2-5 millones de pesos mensuales por una solución SaaS que demuestre ahorro operativo del 20% y mejore indicadores de gestión municipal. Prefieren proveedores tecnológicos locales que ofrezcan capacitación presencial, soporte técnico inmediato y integración con sus sistemas contables existentes desarrollados en plataformas Microsoft.
+**Comportamiento de Adopción:** La empresa toma decisiones tecnológicas mediante un comité conformado por Carlos, el jefe de operaciones y el contador, con un proceso de evaluación de 3 a 6 meses que incluye referencias comerciales, pruebas piloto y análisis detallado de retorno de inversión. Están dispuestos a pagar entre $2-5 millones de pesos mensuales por una solución SaaS que demuestre ahorro operativo del 20% y mejore indicadores de gestión municipal. Prefieren proveedores tecnológicos locales que ofrezcan capacitación presencial, soporte técnico inmediato y integración con sus sistemas contables existentes desarrollados en plataformas Microsoft.
 
 ## Análisis de Competencia
+### **Contexto del Mercado**
 
+El mercado de aplicaciones para gestión colaborativa de residuos presenta fragmentación significativa, sin líderes dominantes que integren completamente la cadena ciudadano-empresa-gobierno. Las soluciones existentes abordan aspectos parciales del problema, creando oportunidades para una plataforma integral como EcoTrack.
+
+### Estrategias Competitivas Identificadas
+**Snap Send Solve: Estrategia de Integración Institucional**
+
+Su enfoque se centra en establecer partnerships directos con autoridades municipales y gubernamentales, posicionándose como canal oficial de comunicación ciudadano-gobierno. Esta estrategia les proporciona legitimidad institucional pero limita su agilidad para expandirse a nuevos mercados debido a los largos procesos de aprobación gubernamental requeridos.
+
+**Litterati: Estrategia de Impacto Social y Datos**
+
+Litterati construye valor a través de la generación de insights ambientales y datasets para investigación, monetizando indirectamente a través de partnerships académicos y grants internacionales. Su estrategia es sostenible a largo plazo pero no genera ingresos recurrentes significativos ni impacto operativo inmediato en gestión de residuos.
+
+**Apps Municipales: Estrategia de Monopolio Local**
+
+Las aplicaciones municipales aprovechan su posición como canal oficial único, eliminando competencia directa en su jurisdicción. Sin embargo, esta estrategia resulta en productos de baja calidad técnica debido a la ausencia de presión competitiva y limitaciones presupuestarias del sector público.
+
+### Análisis de Fortalezas y Debilidades Competitivas
+**Fortalezas del Ecosistema Competitivo:**
+Las soluciones existentes han validado la demanda de mercado y educado a usuarios sobre la importancia del reporte ciudadano de residuos. Algunas han establecido relationships valiosos con stakeholders gubernamentales y académicos que podrían convertirse en partners estratégicos. La experiencia operativa acumulada por estos competidores proporciona lecciones valiosas sobre desafíos de implementación y escalabilidad.
+
+**Debilidades Sistémicas del Mercado:**
+La fragmentación de soluciones crea fricción para usuarios que deben usar múltiples plataformas según su ubicación geográfica o tipo de problemática. Ningún competidor ha logrado crear efectos de red sostenibles que generen barreras de entrada significativas. La ausencia de modelos de monetización claros en muchos competidores indica oportunidades para modelos de negocio más robustos.
+
+### Oportunidad de Posicionamiento para EcoTrack
+EcoTrack puede posicionarse como la "primera plataforma integral de gestión colaborativa de residuos" que une ciudadanos, empresas gestoras y datos de impacto en un ecosistema cohesivo. Esta diferenciación se basa en tres pilares competitivos únicos: tecnología de IA para clasificación automática que reduce costos operativos empresariales, gamificación efectiva que genera engagement ciudadano sostenible, y arquitectura cloud-native optimizada para mercados emergentes latinoamericanos.
+
+La estrategia competitiva óptima involucra capturar market share rápidamente en Colombia mediante superior experiencia de usuario y resultados medibles, establecer partnerships con empresas gestoras privadas que valoren innovación por encima de procesos burocráticos tradicionales, y construir barreras de entrada a través de efectos de red bidireccionales donde más ciudadanos atraen más empresas gestoras y viceversa.
+
+**Ventaja Competitiva Sostenible**
+
+EcoTrack puede desarrollar ventaja competitiva sostenible a través de la combinación única de especialización geográfica (conocimiento profundo de mercados latinoamericanos), integración tecnológica completa (IA + gamificación + gestión empresarial), y modelo de datos abierto que genera valor adicional para stakeholders gubernamentales y académicos sin comprometer la monetización empresarial principal.
+
+# Producto
+## Descripción del Producto
+
+## Propuesta de Valor
+
+## Ciclo de Vida del Producto
+
+# Implementación
+## Cronograma
+
+## Hitos Clave
+
+## Recursos Necesarios
