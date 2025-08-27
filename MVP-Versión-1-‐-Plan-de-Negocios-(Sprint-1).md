@@ -82,3 +82,86 @@ Plataforma tecnológica robusta basada en Google Cloud Platform:
 
 El desarrollo sigue metodología ágil con sprints de 30 días, priorizando feedback temprano de usuarios y iteración rápida. La innovación se centra en tres pilares: (1) simplificación de la experiencia de reporte para maximizar adopción ciudadana, (2) optimización algorítmica del modelo de IA usando aprendizaje continuo, y (3) integración fluida con ecosistemas empresariales existentes para facilitar implementación.
 
+**Diferenciadores Competitivos:**
+
+* Primera solución que combina clasificación automática con gamificación efectiva
+* Arquitectura cloud-native diseñada para escalabilidad regional
+* Enfoque en mercados emergentes con optimización para conectividad limitada
+* Modelo de datos abierto que facilita investigación académica y políticas públicas
+
+## Mercado Objetivo
+EcoTrack se dirige a dos segmentos principales de usuarios con necesidades complementarias en el ecosistema de gestión de residuos urbanos.
+
+### Segmento Primario: Ciudadanos Reportantes
+**Perfil Demográfico:**
+
+Edad: 16-45 años, con concentración en 18-35 años
+Nivel educativo: Secundaria completa o superior
+Nivel socioeconómico: Estratos 2-5, con dispositivos Android
+Ocupación: Estudiantes, trabajadores, comerciantes, amas de casa
+
+**Perfil Geográfico:**
+
+Residentes de áreas urbanas y semi-urbanas en Latinoamérica
+Enfoque inicial: Colombia (Medellín, Bogotá, Cali, Barranquilla)
+Expansión planificada: México, Chile, Perú
+Zonas con alta densidad poblacional y problemática de residuos visible
+
+**Perfil Psicográfico:**
+
+Conciencia ambiental media-alta
+Usuarios activos de redes sociales y aplicaciones móviles
+Motivados por reconocimiento social y gamificación
+Interés en contribuir al bienestar comunitario
+Valoración de la simplicidad y eficiencia en herramientas digitales
+
+### Segmento Secundario: Empresas Gestoras de Residuos
+**Perfil Organizacional:**
+
+Empresas de aseo y recolección municipales y privadas
+Cooperativas de recicladores formalizadas
+Empresas de gestión ambiental urbana
+Tamaño: 10-500 empleados operativos
+
+**Perfil Geográfico:**
+
+Operadores en las mismas ciudades del mercado primario
+Cobertura regional o municipal definida
+Empresas con contratos gubernamentales o privados existentes
+
+**Necesidades Específicas:**
+
+Optimización de rutas y recursos operativos
+Mejora en tiempo de respuesta a incidencias
+Reducción de costos operativos
+Cumplimiento de indicadores municipales
+Transparencia y trazabilidad en servicios
+
+### Tamaño y Relevancia del Mercado
+**Mercado Direccionable Total (TAM):**
+
+180 millones de usuarios de smartphones en Latinoamérica urbana
+15,000 empresas gestoras de residuos en la región
+Mercado de gestión de residuos: USD $8.5 billones anuales en LATAM
+
+**Mercado Direccionable Serviceable (SAM):**
+
+25 millones de usuarios Android en ciudades principales de Colombia, México, Chile y Perú
+2,500 empresas gestoras con capacidad tecnológica
+Segmento de digitización: USD $850 millones anuales
+
+**Mercado Objetivo Inicial (SOM):**
+
+500,000 ciudadanos activos en 3 años
+150 empresas gestoras suscritas
+Penetración estimada: 2% del SAM de usuarios, 6% del SAM empresarial
+
+### Tendencias del Mercado:
+
+Crecimiento anual del 12% en adopción de apps de impacto social
+Incremento del 25% en presupuestos municipales para tecnología ambiental
+Regulaciones más estrictas sobre trazabilidad de residuos
+Mayor conciencia ciudadana post-pandemia sobre higiene urbana
+
+## Competencia
+
