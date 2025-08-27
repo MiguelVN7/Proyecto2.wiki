@@ -250,3 +250,27 @@ EcoTrack se posiciona como la "primera plataforma integral de gestión colaborat
 **Diversificación Tecnológica y de Servicios:** La compañía desarrollará capacidades tecnológicas avanzadas incluyendo visión computacional para estimación de volumen de residuos, algoritmos de optimización de rutas con machine learning e integración de tecnologías emergentes como realidad aumentada e Internet of Things para contenedores inteligentes. Paralelamente, EcoTrack diversificará sus fuentes de ingresos lanzando servicios de consultoría en gestión de residuos urbanos, productos de inteligencia de mercado basados en datos agregados y un marketplace de servicios ambientales, alcanzando $200,000 USD en ingresos mensuales recurrentes.
 
 **Consolidación como Plataforma de Impacto:** EcoTrack se posicionará como la empresa de referencia en gestión colaborativa de residuos capturando el 15% del mercado direccionable serviceable en sus países objetivo, procesando 1 millón de reportes anuales y facilitando la recolección de 100,000 toneladas de residuos. La empresa alcanzará $2 millones USD en ingresos anuales recurrentes, completará su Serie A de $2-5 millones USD para acelerar expansión internacional, y establecerá un programa de impacto social que genere empleos directos e indirectos para más de 1,000 personas mientras educa ambientalmente a 100,000 estudiantes a través de sus iniciativas comunitarias.
+
+# Descripción del Negocio
+## Historia y Antecedentes
+EcoTrack nació en 2025 como respuesta directa a la problemática observada por sus fundadores durante sus estudios de ingeniería en Medellín, donde constataron la desconexión entre ciudadanos que identifican problemas de residuos sólidos y las empresas encargadas de su recolección. El proyecto surgió inicialmente como una iniciativa académica cuando el equipo fundador - Miguel Villegas, Juan Esteban Zuluaga y Juan Ignacio Lotero - identificaron que muchas ciudades latinoamericanas carecían de mecanismos efectivos para el reporte y seguimiento de residuos mal dispuestos.
+
+
+La idea evolucionó significativamente cuando el equipo reconoció que el problema no era solo la falta de comunicación, sino también la ausencia de incentivos para la participación ciudadana y la ineficiencia en la clasificación manual de reportes. Esta observación los llevó a integrar inteligencia artificial para clasificación automática de residuos y elementos de gamificación para motivar la participación sostenida de los usuarios.
+
+## Misión y Visión
+**Misión:** Facilitar la gestión colaborativa de residuos sólidos urbanos mediante una plataforma tecnológica que conecta ciudadanos y empresas gestoras, utilizando inteligencia artificial para optimizar la clasificación y gamificación para incentivar la participación comunitaria, creando ciudades más limpias y sostenibles.
+
+**Visión:** Convertirnos en la plataforma líder de gestión colaborativa de residuos en Latinoamérica, transformando la manera como las comunidades urbanas abordan los desafíos ambientales y estableciendo un nuevo estándar de participación ciudadana en la sostenibilidad urbana que pueda replicarse globalmente.
+
+## Valores
+**Transparencia:** Mantenemos comunicación abierta y honesta con todos nuestros stakeholders - ciudadanos, empresas gestoras y gobiernos locales - proporcionando información clara sobre el estado de reportes, tiempos de respuesta y impacto generado. Creemos que la transparencia es fundamental para construir confianza en un sistema que depende de la participación voluntaria de la comunidad.
+
+**Impacto Social:** Priorizamos el beneficio colectivo sobre el individual, diseñando cada funcionalidad y decisión comercial con el objetivo primario de generar un impacto positivo medible en la limpieza urbana y la calidad de vida comunitaria. Nuestro éxito se mide tanto en métricas financieras como en toneladas de residuos gestionadas y ciudades impactadas positivamente.
+
+**Accesibilidad:** Desarrollamos tecnología inclusiva que puede ser utilizada efectivamente por personas de diferentes niveles socioeconómicos, educativos y tecnológicos. Esto se refleja en nuestras decisiones de diseño, desde la optimización para dispositivos de gama media hasta la simplicidad de la interfaz de usuario y el soporte para conectividad limitada.
+
+**Innovación Responsable:** Implementamos tecnologías avanzadas como inteligencia artificial y cloud computing, pero siempre con consideración cuidadosa de sus implicaciones éticas, ambientales y sociales. Innovamos no por el avance tecnológico en sí mismo, sino para resolver problemas reales de manera más eficiente y sostenible.
+
+**Colaboración:** Reconocemos que la gestión de residuos es un desafío sistémico que requiere cooperación entre múltiples actores. Fomentamos partnerships estratégicos, compartimos datos para investigación académica y políticas públicas, y diseñamos nuestra plataforma para facilitar la coordinación entre ciudadanos, empresas y gobiernos locales.
+
