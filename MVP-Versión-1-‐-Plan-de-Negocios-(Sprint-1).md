@@ -303,8 +303,54 @@ Estudios específicos revelan deficiencias significativas en la participación c
 **Fuentes:** Informes de Expertos (2024), UNEP Perspectiva Mundial 2024, BID (2015), MQRInvestigar (2024)
 
 ## Segmentación del Mercado
+### Segmentación de Ciudadanos Reportantes - EcoTrack
+
+**Segmento A1: "Eco-Activistas Jóvenes"**
+
+Los Eco-Activistas Jóvenes son estudiantes universitarios y recién graduados de 18 a 28 años que viven en zonas urbanas centrales. Pertenecen principalmente a estratos socioeconómicos 3 y 4, son usuarios intensivos de redes sociales y aplicaciones móviles, y tienen una alta conciencia ambiental. Están motivados por el reconocimiento social y la gamificación, reportando residuos tanto por convicción ambiental como por competir en rankings. Tienden a usar la aplicación de forma regular, especialmente durante desplazamientos en transporte público, y son influencers naturales que pueden generar adopción viral entre sus pares.
+
+**Segmento A2: "Padres de Familia Responsables"**
+
+Los Padres de Familia Responsables son adultos de 28 a 40 años con hijos menores, residentes de barrios familiares en estratos 2 y 3. Trabajan en empleos formales y están preocupados por la seguridad y limpieza del entorno donde crecen sus hijos. Su motivación principal es crear un ambiente más saludable para sus familias y dar el ejemplo de responsabilidad cívica. Reportan residuos principalmente en rutas escolares, parques y zonas recreativas durante fines de semana. Son usuarios constantes pero no intensivos, valorando más la funcionalidad práctica que los elementos de gamificación.
+
+**Segmento A3: "Comerciantes Locales Interesados"**
+
+Los Comerciantes Locales Interesados son propietarios de pequeños negocios y vendedores ambulantes de 25 a 45 años ubicados en zonas comerciales y mercados populares. Pertenecen a estratos 2 y 3, tienen educación secundaria o técnica, y ven la limpieza del entorno como fundamental para atraer clientes a sus establecimientos. Reportan residuos principalmente en sus áreas de trabajo y rutas comerciales, motivados por el beneficio económico indirecto de mantener zonas comerciales atractivas. Son adoptadores pragmáticos que necesitan ver resultados rápidos y tangibles para mantener el uso de la aplicación.
+
+**Segmento A4: "Ciudadanos Ocasionales Sensibilizados"**
+
+Los Ciudadanos Ocasionales Sensibilizados son trabajadores adultos de 30 a 50 años con conciencia ambiental moderada pero sin activismo previo. Viven en barrios residenciales de estratos 3 y 4, tienen empleos estables y rutinas establecidas. Su uso de la aplicación es esporádico, activándose principalmente cuando encuentran situaciones de residuos que afectan directamente su calidad de vida o la de su vecindario. Necesitan interfaces muy simples y procesos de reporte extremadamente rápidos, ya que no están dispuestos a invertir tiempo significativo en la actividad de reporte. Responden mejor a notificaciones sobre el impacto de sus reportes que a elementos de gamificación.
+
+### Segmentación de Empresas Gestoras - EcoTrack
+
+**Segmento B1: "Gestores Municipales Tradicionales"**
+
+Los Gestores Municipales Tradicionales son empresas contratistas de alcaldías con 50 a 200 empleados que operan bajo esquemas de concesión municipal. Tienen estructuras organizacionales jerárquicas, procesos establecidos y limitaciones presupuestarias estrictas. Su principal motivación es cumplir con indicadores contractuales municipales y evitar multas por incumplimiento. Son adoptadores lentos de tecnología, requieren demostraciones claras de ROI y aprobaciones burocráticas extensas. Necesitan soluciones que se integren con sus sistemas existentes y que demuestren mejoras inmediatas en métricas de cobertura y tiempos de respuesta.
+
+**Segmento B2: "Empresas Privadas Innovadoras"**
+
+Las Empresas Privadas Innovadoras son compañías de aseo con 20 a 100 empleados que buscan diferenciarse competitivamente a través de tecnología y servicio superior. Tienen estructuras más ágiles, presupuestos dedicados a innovación y libertad para tomar decisiones rápidas de inversión. Están motivadas por ganar nuevos contratos municipales y expandir su participación de mercado mediante propuestas técnicas superiores. Son adoptadores tempranos de tecnología, dispuestas a pagar precios premium por soluciones que les proporcionen ventajas competitivas claras y les permitan presentar ofertas más atractivas en licitaciones públicas.
 
 ## Clientes Objetivo
+### Público Objetivo Ciudadanos
+El público objetivo ciudadano de EcoTrack está compuesto por residentes urbanos de Colombia de 18 a 40 años, pertenecientes a estratos socioeconómicos 2, 3 y 4, con acceso a smartphones Android y conectividad regular a internet. Este segmento incluye estudiantes universitarios, trabajadores formales, padres de familia y comerciantes locales que comparten una preocupación moderada a alta por el bienestar de su entorno inmediato y están dispuestos a participar activamente en la solución de problemáticas comunitarias. Se caracterizan por ser usuarios regulares de aplicaciones móviles, activos en redes sociales, y motivados tanto por el impacto social de sus acciones como por elementos de reconocimiento y gamificación que validen su contribución al mejoramiento de su ciudad.
+
+### Público Objetivo Empresas
+El público objetivo empresarial de EcoTrack comprende empresas gestoras de residuos sólidos urbanos con 20 a 200 empleados operativos, establecidas en las principales ciudades colombianas y con contratos municipales de aseo público o servicios privados de recolección. Incluye tanto empresas privadas con estructura corporativa como contratistas municipales que buscan optimizar sus operaciones mediante tecnología, cumplir más eficientemente con indicadores de gestión contractuales y diferenciarse competitivamente en procesos de licitación. Estas organizaciones tienen capacidad de inversión en tecnología empresarial, procesos de toma de decisiones que involucran múltiples stakeholders, y necesidad demostrable de herramientas que reduzcan costos operativos entre 15% y 25% mientras mejoran métricas de tiempo de respuesta y cobertura de servicio.
+
+### Buyer Persona Ciudadano: "Camila Rodríguez"
+**Datos Demográficos: **Camila tiene 29 años, es ingeniera industrial, vive en el barrio Laureles de Medellín en un apartamento de estrato 4 que comparte con su pareja. Trabaja para una empresa mediana del sector textil y gana aproximadamente 3.5 salarios mínimos mensuales. Tiene educación universitaria completa y maneja un nivel de inglés intermedio.
+
+**Perfil Psicográfico:** Es una profesional consciente del impacto ambiental, especialmente motivada por crear un mejor entorno para cuando tenga hijos en los próximos años. Valora la eficiencia y la tecnología que simplifique su vida, es activa en Instagram y LinkedIn, y participa ocasionalmente en actividades comunitarias de su conjunto residencial. Le molesta profundamente ver basura mal dispuesta durante sus caminatas matutinas al trabajo y se siente frustrada cuando no encuentra canales efectivos para reportar estas situaciones a las autoridades competentes.
+
+**Comportamiento y Necesidades:** Camila usa su smartphone Android 4-6 horas diarias, principalmente para redes sociales, aplicaciones de transporte y mensajería. Camina 15 minutos diarios al trabajo y utiliza transporte público los fines de semana. Necesita una solución simple y rápida que le permita reportar residuos sin interrumpir significativamente su rutina, que le confirme que su reporte fue recibido y procesado, y que le muestre el impacto tangible de su participación. Está dispuesta a usar una aplicación gratuita que le tome máximo 2 minutos reportar una incidencia, especialmente si incluye elementos de gamificación que reconozcan su contribución social y le permitan competir sanamente con amigos y colegas en rankings de participación ciudadana.
+
+### Buyer Persona Empresa: "Gestiones Urbanas Medellín Ltda."
+**Perfil Organizacional:** Gestiones Urbanas Medellín es una empresa privada de 85 empleados fundada en 2015 que opera como contratista principal de aseo urbano para 3 comunas de Medellín. Su gerente general, Carlos Henao de 45 años, es ingeniero civil con 15 años de experiencia en servicios públicos. La empresa maneja un presupuesto anual de $2.8 mil millones de pesos colombianos y debe cumplir estrictos indicadores municipales de cobertura (95% de calles atendidas semanalmente) y tiempo de respuesta a quejas ciudadanas (máximo 48 horas).
+
+**Desafíos y Motivaciones:** Carlos enfrenta presión constante por optimizar rutas de recolección que actualmente operan con eficiencia del 70%, reducir costos de combustible que representan el 35% de gastos operativos, y mejorar la respuesta a reportes ciudadanos que llegan de forma desorganizada través de múltiples canales (línea telefónica, redes sociales, oficinas municipales). Su principal motivación es renovar el contrato municipal en 2026 demostrando mejoras cuantificables en eficiencia operativa y satisfacción ciudadana. Necesita herramientas que centralicen la recepción de reportes, optimicen la asignación de cuadrillas de trabajo y generen métricas automatizadas para presentar en informes municipales mensuales.
+
+**Comportamiento de Adopción: **La empresa toma decisiones tecnológicas mediante un comité conformado por Carlos, el jefe de operaciones y el contador, con un proceso de evaluación de 3 a 6 meses que incluye referencias comerciales, pruebas piloto y análisis detallado de retorno de inversión. Están dispuestos a pagar entre $2-5 millones de pesos mensuales por una solución SaaS que demuestre ahorro operativo del 20% y mejore indicadores de gestión municipal. Prefieren proveedores tecnológicos locales que ofrezcan capacitación presencial, soporte técnico inmediato y integración con sus sistemas contables existentes desarrollados en plataformas Microsoft.
 
 ## Análisis de Competencia
 
