@@ -196,3 +196,16 @@ Debilidades: Sin especialización en residuos, procesos burocráticos lentos, si
 Ejemplos: Ciudad Limpia, Área Metropolitana
 Fortalezas: Infraestructura establecida, contratos municipales
 Debilidades: Operación reactiva, sin herramientas de reporte ciudadano
+
+<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5">EcoReport vs. Competidores: Fortalezas y Ventajas Competitivas</h3>
+<pre class="font-ui border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
+Característica | EcoReport | Snap Send Solve | Litterati | Apps Municipales | Gestoras Tradicionales
+-- | -- | -- | -- | -- | --
+Clasificación Automática con IA | ✅ Sí | ❌ No | ❌ No | ❌ No | ❌ No
+Gamificación y Incentivos | ✅ Sí | ❌ No | ❌ No | ❌ No | ❌ No
+Conexión Ciudadano-Empresa | ✅ Sí | ⚠️ Parcial | ❌ No | ⚠️ Parcial | ❌ No
+Seguimiento en Tiempo Real | ✅ Sí | ✅ Sí | ❌ No | ⚠️ Parcial | ❌ No
+Optimización de Rutas | ✅ Sí | ❌ No | ❌ No | ❌ No | ⚠️ Básico
+Mercado Latinoamericano | ✅ Sí | ❌ No | ⚠️ Parcial | ✅ Sí | ✅ Sí
+
+</pre>
