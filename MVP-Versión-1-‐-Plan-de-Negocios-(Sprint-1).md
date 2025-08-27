@@ -276,7 +276,31 @@ La idea evolucionó significativamente cuando el equipo reconoció que el proble
 
 # Análisis del Mercado
 ## Investigación del Mercado 
+### Panorama General del Sector
+El mercado de gestión de residuos en América Latina alcanzó un valor estimado de USD 103,35 mil millones en 2024, con proyecciones de crecimiento a una TCAC del 5,20% entre 2025 y 2034 para alcanzar los USD 171,58 mil millones en 2034. Este crecimiento está impulsado por el rápido crecimiento demográfico y económico, el aumento de la industrialización, la infraestructura inadecuada de gestión de residuos y las iniciativas gubernamentales de apoyo.
 
+### Datos Críticos de la Problemática Regional
+**Generación y Disposición de Residuos:**
+
+* El promedio regional de generación per cápita de Residuos Sólidos Urbanos (RSU) es de 0,9 kg/hab/día
+* Un tercio de todos los residuos urbanos generados en América Latina y el Caribe termina en basurales a cielo abierto o en el medio ambiente
+* Cada día 145.000 toneladas de residuos son dispuestos inadecuadamente, equivalente a los desechos generados por el 27% de la población regional (170 millones de personas)
+
+**Participación Ciudadana:**
+Estudios específicos revelan deficiencias significativas en la participación ciudadana: el 52,2% de ciudadanos considera que la gestión de residuos se ejecuta de forma inapropiada, y el 53,1% percibe una participación ciudadana regular, evidenciando la necesidad crítica de mecanismos efectivos de participación como los que propone EcoTrack.
+
+### Tendencias del Mercado
+**Crecimiento Proyectado:**
+
+* La generación de residuos sólidos urbanos aumentará de 2.100 millones de toneladas en 2023 a 3.800 millones de toneladas en 2050
+* Se espera que la región genere más de 671.000 t/día de residuos urbanos en 2050, frente a las 541.000 t/día que se producían en 2014
+
+**Digitalización y Conciencia Ambiental:**
+
+* Las campañas de concienciación pública y las iniciativas educativas están ayudando a promover prácticas responsables de eliminación de residuos
+* Mayor concienciación sobre los riesgos medioambientales y sanitarios asociados a la eliminación inadecuada de residuos está influyendo en las perspectivas del mercado
+
+**Fuentes:** Informes de Expertos (2024), UNEP Perspectiva Mundial 2024, BID (2015), MQRInvestigar (2024)
 
 ## Segmentación del Mercado
 
