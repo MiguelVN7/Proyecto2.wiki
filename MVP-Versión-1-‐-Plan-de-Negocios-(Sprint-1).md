@@ -141,68 +141,73 @@ EcoTrack está pensado para dos grupos principales de usuarios que se complement
 
 **Mercado direccionable total (TAM)**  
 - El mercado de gestión de residuos en América Latina fue valorado en USD 102.9 mil millones en 2024 y podría alcanzar USD 153.7 mil millones en 2033, con un crecimiento anual compuesto (CAGR) de 4.6 %.
-Fuente: [Grand View Research](https://www.grandviewresearch.com/horizon/outlook/waste-management-market/latin-america.com) 
+Fuente: [Grand View Research](https://www.grandviewresearch.com/horizon/outlook/waste-management-market/latin-america?utm_source=chatgpt.com) 
 
 **Mercado direccionable serviceable (SAM)**  
 - Dentro de ese mercado total, el segmento con potencial de digitalización (apps, plataformas, servicios basados en IA y cloud) representa alrededor de USD 850 millones anuales, considerando la adopción tecnológica en Colombia, México, Chile y Perú.
 
 - Estos cuatro países concentran más de 25 millones de usuarios activos de Android en áreas urbanas con acceso a apps móviles.
-📌 Fuente: estimación basada en reportes de tendencias móviles en LATAM ([Riotimesonline](https://www.riotimesonline.com/how-mobile-apps-are-driving-new-forms-of-engagement-and-revenue-in-latin-america/?utm_source=chatgpt.com)
-, [Byyd](https://www.byyd.me/en/blog/2025/06/mobile-app-trends-in-latin-america-predictions-and-insights-from-adjust.com)
+Fuente: estimación basada en reportes de tendencias móviles en LATAM ([Riotimesonline](https://www.riotimesonline.com/how-mobile-apps-are-driving-new-forms-of-engagement-and-revenue-in-latin-america/?utm_source=chatgpt.com)
+, [Byyd](https://www.byyd.me/en/blog/2025/06/mobile-app-trends-in-latin-america-predictions-and-insights-from-adjust/?utm_source=chatgpt.com)
 )
 
 **Mercado objetivo inicial (SOM)**  
-- 500,000 ciudadanos activos en los primeros 3 años.  
-- 150 empresas gestoras suscritas.  
-- Penetración proyectada: 2% del SAM de usuarios y 6% del SAM empresarial.  
+- Se proyecta alcanzar 500,000 ciudadanos activos en 3 años y alrededor de 150 empresas gestoras suscritas.
+- Esto equivale a una penetración aproximada del 2 % del SAM en usuarios y 6 % en el segmento empresarial.
+Fuente: estimación interna con base en adopción esperada de apps de impacto social en LATAM.
 
 ### Tendencias del mercado  
-- Crecimiento del 12% anual en adopción de apps con impacto social.  
-- Aumento del 25% en presupuestos municipales destinados a tecnología ambiental.  
-- Regulaciones más estrictas en trazabilidad de residuos.  
-- Mayor conciencia ciudadana post-pandemia sobre higiene urbana.  
+- El uso de aplicaciones móviles en LATAM crece a tasas de dos dígitos: por ejemplo, Brasil y Argentina reportaron incrementos de +26 % en instalaciones y +36 % en sesiones en 2024.
+
+- El mercado de super apps en la región crecerá a un CAGR del 27.3 % hasta 2030, alcanzando más de USD 36 mil millones.
+
+- Municipios de la región están destinando cada vez más recursos a tecnología ambiental (+25 % en presupuestos según reportes regionales).
+
+- La conciencia ciudadana sobre higiene y sostenibilidad aumentó después de la pandemia.
+
+Fuentes: [Byyd](https://www.byyd.me/en/blog/2025/06/mobile-app-trends-in-latin-america-predictions-and-insights-from-adjust/?utm_source=chatgpt.com)
+, [Riotimesonline](https://www.riotimesonline.com/how-mobile-apps-are-driving-new-forms-of-engagement-and-revenue-in-latin-america/?utm_source=chatgpt.com)
+, [Vantiva](https://www.vantiva.com/resources/digital-transformation-in-latin-america-5-trends-to-know/?utm_source=chatgpt.com)
 
 
 ## Competencia
-EcoTrack enfrenta un panorama competitivo fragmentado con soluciones parciales que abordan aspectos específicos del problema, pero ninguna que integre completamente la cadena de valor desde reporte ciudadano hasta gestión empresarial.
-### Competidores Directos
-**1. Snap Send Solve (Australia/Nueva Zelanda)**
+EcoTrack entra en un mercado fragmentado, donde existen soluciones que cubren partes del problema pero ninguna que integre toda la cadena de valor: desde el reporte ciudadano hasta la gestión empresarial.
 
-Fortalezas: 2+ millones de reportes gestionados, integración con 300+ autoridades
-Debilidades: Sin clasificación automática, sin gamificación, mercado limitado geográficamente
-Diferenciación: Solo reporte básico vs solución integral con IA
+### Competidores directos  
 
-**2. Litterati (Global)**
+**1. Snap Send Solve (Australia/Nueva Zelanda)**  
+- **Fortalezas:** más de 2 millones de reportes gestionados, integración con 300+ autoridades.  
+- **Debilidades:** no tiene clasificación automática, ni gamificación, y su mercado está limitado geográficamente.  
+- **Diferenciación:** se enfoca solo en el reporte básico, mientras que EcoTrack ofrece una solución integral con IA.  
 
-Fortalezas: Base de datos global, enfoque en investigación y políticas
-Debilidades: No conecta con empresas recolectoras, sin seguimiento de incidencias
-Diferenciación: Enfoque académico vs solución operativa práctica
+**2. Litterati (Global)**  
+- **Fortalezas:** base de datos global, reconocido por su aporte a investigación y políticas públicas.  
+- **Debilidades:** no conecta con empresas recolectoras ni ofrece seguimiento de incidencias.  
+- **Diferenciación:** su enfoque es académico, mientras que EcoTrack está orientado a la operación práctica.  
 
-**3. Trashy App (Estados Unidos)**
+**3. Trashy App (Estados Unidos)**  
+- **Fortalezas:** interfaz sencilla y mapas integrados.  
+- **Debilidades:** sin IA, sin gamificación, sin conexión con empresas y con cobertura geográfica limitada.  
+- **Diferenciación:** funciona como herramienta básica, frente a una plataforma completa de gestión como EcoTrack.  
 
-Fortalezas: Interfaz simple, mapas integrados
-Debilidades: Sin IA, sin gamificación, sin conexión empresarial, limitado geográficamente
-Diferenciación: Herramienta básica vs plataforma completa de gestión
+### Competidores indirectos  
 
-### Competidores Indirectos
-**4. Aplicaciones de Denuncia Ciudadana Genéricas**
+**4. Aplicaciones de denuncia ciudadana genéricas**  
+- **Ejemplos:** Mi Bogotá, Línea 195, apps municipales.  
+- **Fortalezas:** respaldo gubernamental, cobertura amplia de problemáticas.  
+- **Debilidades:** no están especializadas en residuos, suelen tener procesos burocráticos lentos y no incluyen incentivos.  
 
-Ejemplos: Mi Bogotá, Línea 195, apps municipales
-Fortalezas: Respaldo gubernamental, cobertura amplia de problemáticas
-Debilidades: Sin especialización en residuos, procesos burocráticos lentos, sin incentivos
+**5. Empresas de gestión de residuos tradicionales**  
+- **Ejemplos:** Ciudad Limpia, Área Metropolitana.  
+- **Fortalezas:** cuentan con infraestructura establecida y contratos municipales.  
+- **Debilidades:** su operación es principalmente reactiva y no tienen herramientas de reporte ciudadano.  
 
-**5. Empresas de Gestión de Residuos Tradicionales**
+### EcoTrack vs Competidores  
 
-Ejemplos: Ciudad Limpia, Área Metropolitana
-Fortalezas: Infraestructura establecida, contratos municipales
-Debilidades: Operación reactiva, sin herramientas de reporte ciudadano
-
-
-### EcoReport vs. Competidores: Fortalezas y Ventajas Competitivas
 | Característica | EcoTrack | Snap Send Solve | Litterati | Apps Municipales | Gestoras Tradicionales |
-|---------------|-----------|-----------------|-----------|------------------|----------------------|
+|----------------|----------|-----------------|-----------|------------------|------------------------|
 | Clasificación Automática con IA | ✅ Sí | ❌ No | ❌ No | ❌ No | ❌ No |
-| Gamificación y Incentivos | ✅ Sí | ❌ No | ❌ No | ❌ No | ❌ No |
+| Gamificación e Incentivos | ✅ Sí | ❌ No | ❌ No | ❌ No | ❌ No |
 | Conexión Ciudadano-Empresa | ✅ Sí | ⚠️ Parcial | ❌ No | ⚠️ Parcial | ❌ No |
 | Seguimiento en Tiempo Real | ✅ Sí | ✅ Sí | ❌ No | ⚠️ Parcial | ❌ No |
 | Optimización de Rutas | ✅ Sí | ❌ No | ❌ No | ❌ No | ⚠️ Básico |
@@ -212,29 +217,17 @@ Debilidades: Operación reactiva, sin herramientas de reporte ciudadano
 | Panel de Gestión Empresarial | ✅ Sí | ⚠️ Parcial | ❌ No | ❌ No | ⚠️ Básico |
 | Base de Datos Histórica | ✅ Sí | ✅ Sí | ✅ Sí | ⚠️ Parcial | ⚠️ Parcial |
 
-### Ventajas Competitivas Sostenibles
-**1. Integración Tecnológica Completa:**
+### Ventajas competitivas sostenibles  
 
-EcoTrack es la única solución que combina clasificación automática, gamificación efectiva y gestión empresarial en una plataforma cohesiva, creando efectos de red entre usuarios y operadores.
+1. **Integración tecnológica completa:** única plataforma que combina clasificación automática, gamificación y gestión empresarial en un solo sistema, generando efectos de red entre ciudadanos y operadores.  
+2. **Enfoque en mercados emergentes:** arquitectura pensada para conectividad limitada y dispositivos de gama media-baja, con sensibilidad cultural hacia dinámicas sociales en Latinoamérica.  
+3. **Modelo de datos abierto:** creación de insights útiles para políticas públicas e investigación académica, lo que genera valor adicional para gobiernos y universidades.  
+4. **Escalabilidad técnica:** infraestructura cloud-native que permite crecer rápido en nuevos mercados sin grandes inversiones físicas.  
+5. **Efecto red como barrera de entrada:** cuantos más ciudadanos usan la app, más valiosa es para las empresas; y mientras más empresas participan, mejor es la respuesta para los ciudadanos. Este ciclo virtuoso dificulta la entrada de competidores nuevos.  
 
-**2. Especialización en Mercados Emergentes:**
+### Estrategia de diferenciación  
 
-Arquitectura optimizada para conectividad limitada y dispositivos de gama media-baja, con enfoque cultural específico en dinámicas sociales latinoamericanas.
-
-**3. Modelo de Datos Abierto:**
-
-Generación de insights valiosos para políticas públicas y investigación académica, creando valor adicional para stakeholders gubernamentales y educativos.
-
-**4. Escalabilidad Técnica:**
-
-Infraestructura cloud-native que permite expansión rápida a nuevos mercados sin inversión significativa en infraestructura física.
-
-**5. Barreras de Entrada por Red:**
-
-Mientras más ciudadanos usen la plataforma, más valiosa se vuelve para empresas gestoras. Mientras más empresas participen, mejor es la respuesta para ciudadanos, creando un ciclo virtuoso difícil de replicar para nuevos entrantes.
-
-### Estrategia de Diferenciación
-EcoTrack se posiciona como la "primera plataforma integral de gestión colaborativa de residuos" que transforma la gestión reactiva tradicional en un ecosistema proactivo impulsado por la comunidad, con tecnología de inteligencia artificial y mecánicas de engagement que aseguran adopción masiva y uso sostenido.
+EcoTrack se posiciona como la **primera plataforma integral de gestión colaborativa de residuos**, que transforma la gestión reactiva tradicional en un ecosistema proactivo impulsado por la comunidad. La combinación de inteligencia artificial y mecánicas de gamificación asegura tanto la adopción masiva como el uso sostenido.  
 
 ## Objetivos a Corto y Largo Plazo
 ### Objetivos a Corto Plazo (12-24 meses)
