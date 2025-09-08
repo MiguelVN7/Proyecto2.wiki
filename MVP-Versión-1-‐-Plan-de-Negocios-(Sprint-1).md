@@ -620,160 +620,107 @@ Si después de 18 meses no se logran las métricas mínimas de tracción (1.000 
 
 
 
-# Implementación
-## Cronograma
+# Implementación  
 
-## Hitos Clave
+## Cronograma por fases  
 
-## Recursos Necesarios
-<html><head></head><body><h1>Cronograma, Hitos Clave y Recursos Necesarios - EcoTrack</h1>
-<h2>Cronograma por Fases</h2>
-<h3>Fase 1: Desarrollo MVP (Enero - Junio 2025)</h3>
-<p><strong>Duración:</strong> 6 meses<br>
-<strong>Responsable General:</strong> Miguel Villegas (Backend) + Juan Ignacio Lotero (Frontend)</p>
+**Fase 1: Desarrollo MVP (Enero – Junio 2025)**  
+- **Duración:** 6 meses  
+- **Responsables:** Miguel Villegas (backend) y Juan Ignacio Lotero (frontend), con apoyo de Juan Esteban Zuluaga (QA)  
+- **Entregables clave por sprint:**  
+  - Sprints 1-2 (15 Ene – 15 Feb): App Android con captura fotográfica y geolocalización.  
+  - Sprints 3-4 (16 Feb – 15 Mar): Microservicio de IA con 85% de precisión en clasificación.  
+  - Sprints 5-6 (16 Mar – 15 Abr): Integración app-backend con envío de reportes en <5 segundos.  
+  - Sprints 7-8 (16 Abr – 15 May): Panel web básico para empresas gestoras.  
+  - Sprints 9-10 (16 May – 15 Jun): Testing integral y despliegue en producción (Google Play + panel web).  
 
-Sprint | Fechas | Responsable | Entregables Verificables
--- | -- | -- | --
-Sprint 1-2 | 15 Ene - 15 Feb | Juan Ignacio | App Android funcional con captura fotografía (HU-04) y geolocalización (HU-05). Criterio: APK instalable que capture fotos >800x600px con coordenadas GPS precisión ±10m
-Sprint 3-4 | 16 Feb - 15 Mar | Miguel | Microservicio IA operativo con 85% precisión clasificación. Criterio: API REST que recibe imagen y retorna categoría con confidence score >0.85
-Sprint 5-6 | 16 Mar - 15 Abr | Juan Ignacio + Miguel | Integración completa app-backend con envío reportes (HU-08). Criterio: Reporte end-to-end desde captura hasta almacenamiento Firestore <5 segundos
-Sprint 7-8 | 16 Abr - 15 May | Juan Ignacio | Panel web empresarial básico (HU-09, HU-10). Criterio: Dashboard funcional que muestra reportes en mapa y permite cambiar estados
-Sprint 9-10 | 16 May - 15 Jun | Juan Esteban + Miguel | Testing integral y deploy producción. Criterio: Aplicación en Google Play Store y panel web accesible públicamente con uptime >99%
+---
 
+## Hitos clave  
 
-<h2>Hitos Clave</h2>
-<h3>Hito 1: MVP Funcional Desplegado</h3>
-<p><strong>Fecha Objetivo:</strong> 15 Junio 2025<br>
-<strong>Resultado Observable:</strong> Aplicación Android disponible en Google Play Store con &gt;100 descargas orgánicas y panel web empresarial accesible públicamente<br>
-<strong>Criterio de Aceptación:</strong></p>
-<ul>
-<li>App funciona en dispositivos Android 8.0+ sin crashes críticos</li>
-<li>Tiempo carga inicial &lt;3 segundos en conexión 4G</li>
-<li>Panel web compatible con Chrome, Firefox, Safari últimas 2 versiones</li>
-<li>Uptime sistema &gt;99% medido por Google Cloud Monitoring</li>
-</ul>
-<h3>Hito 2: Primera Empresa Gestora Pagadora</h3>
-<p><strong>Fecha Objetivo:</strong> 31 Agosto 2025<br>
-<strong>Resultado Observable:</strong> Contrato firmado por empresa gestora de residuos por mínimo $1.5M COP mensuales durante 6 meses<br>
-<strong>Criterio de Aceptación:</strong></p>
-<ul>
-<li>Contrato legal firmado con términos de pago netos 30 días</li>
-<li>Empresa procesa mínimo 50 reportes mensuales a través de la plataforma</li>
-<li>Facturación mensual automatizada y cobro exitoso primer mes</li>
-<li>Métricas operativas empresa muestran reducción &gt;15% tiempo respuesta vs baseline</li>
-</ul>
-<h3>Hito 3: Tracción Ciudadana Sostenible</h3>
-<p><strong>Fecha Objetivo:</strong> 31 Octubre 2025<br>
-<strong>Resultado Observable:</strong> 1,000 usuarios activos mensuales con tasa retención 30 días &gt;40%<br>
-<strong>Criterio de Aceptación:</strong></p>
-<ul>
-<li>1,000 usuarios únicos con al menos 1 reporte en últimos 30 días</li>
-<li>Cohorte de usuarios mes anterior mantiene &gt;400 usuarios activos</li>
-<li>Promedio 2.5 reportes por usuario activo mensual</li>
-<li>Net Promoter Score &gt;30 basado en encuesta mínimo 100 usuarios</li>
-</ul>
-<h3>Hito 4: Break-Even Operativo</h3>
-<p><strong>Fecha Objetivo:</strong> 31 Marzo 2026<br>
-<strong>Resultado Observable:</strong> Ingresos mensuales recurrentes igualan o superan gastos operativos mensuales<br>
-<strong>Criterio de Aceptación:</strong></p>
-<ul>
-<li>Monthly Recurring Revenue &gt;$8,000 USD</li>
-<li>Gastos operativos (infraestructura + salarios + marketing) &lt;$8,000 USD</li>
-<li>Cash flow operativo positivo por 3 meses consecutivos</li>
-<li>Customer Acquisition Cost &lt;$50 USD para empresas gestoras</li>
-</ul>
-<h3>Hito 5: Validación de Escalabilidad</h3>
-<p><strong>Fecha Objetivo:</strong> 31 Agosto 2026<br>
-<strong>Resultado Observable:</strong> 10,000 reportes procesados mensualmente sin degradación de performance<br>
-<strong>Criterios de Aceptación:</strong></p>
-<ul>
-<li>Sistema maneja 10,000 reportes/mes con latencia promedio &lt;2 segundos</li>
-<li>10 empresas gestoras activas procesando reportes regularmente</li>
-<li>Infraestructura auto-escala correctamente en picos de tráfico</li>
-<li>Uptime &gt;99.9% durante mes de máximo volumen</li>
-</ul>
-<h2>Recursos Necesarios</h2>
-<h3>Recursos Humanos Indispensables</h3>
-<p><strong>Equipo Core (Meses 1-12):</strong></p>
-<ul>
-<li>Miguel Villegas (Backend Developer, 40h/semana): Desarrollo backend, arquitectura cloud, integración IA</li>
-<li>Juan Ignacio Lotero (Frontend Developer, 40h/semana): Desarrollo app Android, panel web empresarial</li>
-<li>Juan Esteban Zuluaga (QA/Operations, 30h/semana): Testing, deployment, soporte técnico inicial</li>
-</ul>
-<p><strong>Competencias Críticas Requeridas:</strong></p>
-<ul>
-<li>Backend: Node.js/TypeScript, Google Cloud Platform, Firebase, APIs RESTful</li>
-<li>Frontend: Flutter/Kotlin Android, React, integración APIs, UX/UI básico</li>
-<li>QA: Testing automatizado, metodologías ágiles, documentación técnica</li>
-<li>ML: Python, TensorFlow/PyTorch, computer vision (outsourcing inicial aceptable)</li>
-</ul>
-<h3>Recursos Humanos Deseables</h3>
-<p><strong>Expansión Equipo (Meses 13-24):</strong></p>
-<ul>
-<li>Desarrollador Full-Stack Senior (para acelerar desarrollo)</li>
-<li>Especialista Growth Marketing (adquisición usuario y empresa)</li>
-<li>Customer Success Manager (onboarding y retención empresas)</li>
-</ul>
-<h3>Infraestructura y Herramientas Indispensables</h3>
-<p><strong>Tecnología Core:</strong></p>
-<ul>
-<li>Google Cloud Platform: $500-2,000 USD/mes según escala usuarios</li>
-<li>Firebase (Auth, Firestore, Storage, FCM): incluido en GCP</li>
-<li>Google Play Store: $25 USD registro + 30% comisión</li>
-<li>Dominio y SSL: $50 USD/año</li>
-<li>Herramientas desarrollo: GitHub, VSCode, Android Studio (gratuitas)</li>
-</ul>
-<p><strong>Servicios Externos:</strong></p>
-<ul>
-<li>Modelo IA pre-entrenado: $1,000-5,000 USD setup + $0.01-0.05/imagen procesada</li>
-<li>Mapas (Google Maps API): $0.005-0.02/request según volumen</li>
-<li>Comunicaciones (SendGrid/Twilio): $50-200 USD/mes según usuarios</li>
-</ul>
-<h3>Infraestructura Deseable</h3>
-<ul>
-<li>Herramientas analytics (Mixpanel/Amplitude): $100-500 USD/mes</li>
-<li>Monitoring avanzado (DataDog): $200-1,000 USD/mes</li>
-<li>CDN global (CloudFlare): $200-500 USD/mes</li>
-</ul>
-<h3>Datos y Accesos Indispensables</h3>
-<ul>
-<li>Dataset imágenes residuos para entrenamiento IA: 10,000+ imágenes etiquetadas</li>
-<li>Acceso APIs Google (Maps, Firebase): cuentas corporativas configuradas</li>
-<li>Registros legales: registro mercantil, RUT, cuentas bancarias empresariales</li>
-<li>Contratos proveedores cloud con términos comerciales negociados</li>
-</ul>
-<h3>Presupuesto Operativo Estimado</h3>
-<p><strong>Meses 1-6 (Desarrollo MVP):</strong></p>
-<ul>
-<li>Salarios equipo: $18,000 USD (3 personas x 6 meses x promedio $1,000)</li>
-<li>Infraestructura y servicios: $2,000 USD</li>
-<li>Legal y administrativo: $1,000 USD</li>
-<li><strong>Total Fase 1: $21,000 USD</strong></li>
-</ul>
-<p><strong>Meses 7-12 (Validación):</strong></p>
-<ul>
-<li>Salarios: $18,000 USD</li>
-<li>Infraestructura: $6,000 USD (incremento por usuarios)</li>
-<li>Marketing y ventas: $5,000 USD</li>
-<li><strong>Total Fase 2: $29,000 USD</strong></li>
-</ul>
-<p><strong>Meses 13-24 (Escalamiento):</strong></p>
-<ul>
-<li>Salarios expandidos: $60,000 USD (6 personas)</li>
-<li>Infraestructura: $24,000 USD</li>
-<li>Marketing y ventas: $20,000 USD</li>
-<li><strong>Total Fase 3: $104,000 USD</strong></li>
-</ul>
-<h3>Supuestos Críticos y Planes de Respaldo</h3>
-<p><strong>Supuesto 1:</strong> Disponibilidad equipo core 40h/semana durante 24 meses
-<strong>Riesgo:</strong> Pérdida miembro clave del equipo
-<strong>Plan Respaldo:</strong> Budget adicional $10,000 USD para outsourcing temporal + proceso documentación conocimiento crítico</p>
-<p><strong>Supuesto 2:</strong> Costos infraestructura escalan linealmente con adopción
-<strong>Riesgo:</strong> Costos cloud crecen exponencialmente por ineficiencias arquitectura
-<strong>Plan Respaldo:</strong> Revisión arquitectura en Hito 3, migración microservicios si costos &gt;$0.50/usuario/mes</p>
-<p><strong>Supuesto 3:</strong> Modelo IA alcanza 85% precisión con dataset disponible
-<strong>Riesgo:</strong> Precisión insuficiente impacta adopción empresarial
-<strong>Plan Respaldo:</strong> Presupuesto adicional $15,000 USD para etiquetado manual dataset + consultoría ML especializada</p>
-<p><strong>Supuesto 4:</strong> Empresas gestoras adoptarán solución con ciclo venta 3-6 meses
-<strong>Riesgo:</strong> Ciclo venta &gt;12 meses por resistencia cambio organizacional
-<strong>Plan Respaldo:</strong> Pivotar a modelo freemium empresarial + foco inicial cooperativas pequeñas con menor resistencia</p></body></html>
+- **Hito 1: MVP funcional desplegado (15 Junio 2025)**  
+  App publicada en Google Play (>100 descargas) y panel web operativo con uptime >99%.  
+
+- **Hito 2: Primera empresa gestora pagadora (31 Agosto 2025)**  
+  Contrato firmado por $1.5M COP/mes durante 6 meses, procesando al menos 50 reportes mensuales.  
+
+- **Hito 3: Tracción ciudadana sostenible (31 Octubre 2025)**  
+  Alcanzar 1.000 usuarios activos/mes con retención >40% y NPS >30.  
+
+- **Hito 4: Break-even operativo (31 Marzo 2026)**  
+  Ingresos recurrentes >$8.000 USD/mes, gastos operativos ≤$8.000 USD/mes, flujo de caja positivo por 3 meses.  
+
+- **Hito 5: Validación de escalabilidad (31 Agosto 2026)**  
+  Procesar 10.000 reportes/mes con latencia <2s y uptime >99.9%, con al menos 10 empresas gestoras activas.  
+
+---
+
+## Recursos necesarios  
+
+### Recursos humanos  
+
+**Equipo core (Meses 1-12):**  
+- Miguel Villegas (Backend Developer, 40h/semana) – Arquitectura cloud, APIs, microservicio IA.  
+- Juan Ignacio Lotero (Frontend Developer, 40h/semana) – App Android y panel web.  
+- Juan Esteban Zuluaga (QA/Operations, 30h/semana) – Testing, despliegue y soporte inicial.  
+
+**Competencias críticas:**  
+- Backend: Node.js/TypeScript, GCP, Firebase, APIs REST.  
+- Frontend: Flutter/Kotlin Android, React, UX/UI.  
+- QA: testing automatizado, metodologías ágiles, documentación.  
+- ML: Python, TensorFlow/PyTorch, computer vision (outsourcing aceptable).  
+
+**Expansión equipo (Meses 13-24):**  
+- Desarrollador Full-Stack Senior.  
+- Especialista en Growth Marketing.  
+- Customer Success Manager.  
+
+---
+
+### Infraestructura y herramientas  
+
+**Tecnología core:**  
+- Google Cloud Platform: $500–2.000 USD/mes según escala.  
+- Firebase (Auth, Firestore, Storage, FCM).  
+- Google Play Store: $25 de registro + 30% comisión.  
+- Dominio y SSL: $50/año.  
+- Herramientas de desarrollo (GitHub, VSCode, Android Studio).  
+
+**Servicios externos:**  
+- Modelo de IA pre-entrenado: $1.000–5.000 USD + $0.01–0.05 por imagen procesada.  
+- Google Maps API: $0.005–0.02 por request.  
+- SendGrid/Twilio: $50–200 USD/mes.  
+
+**Infraestructura deseable (escala):**  
+- Analytics (Mixpanel/Amplitude): $100–500 USD/mes.  
+- Monitoring avanzado (DataDog): $200–1.000 USD/mes.  
+- CDN global (CloudFlare): $200–500 USD/mes.  
+
+---
+
+### Presupuesto operativo estimado  
+
+- **Meses 1-6 (Desarrollo MVP):** $21.000 USD (salarios, infraestructura y legal).  
+- **Meses 7-12 (Validación):** $29.000 USD (salarios, infraestructura y marketing inicial).  
+- **Meses 13-24 (Escalamiento):** $104.000 USD (equipo ampliado, infraestructura y ventas).  
+
+---
+
+### Supuestos críticos y planes de respaldo  
+
+1. **Disponibilidad del equipo core (40h/semana).**  
+   - *Riesgo:* pérdida de un miembro clave.  
+   - *Plan:* outsourcing temporal ($10.000 USD) + documentación rigurosa.  
+
+2. **Escalabilidad de costos cloud.**  
+   - *Riesgo:* costos por usuario >$0.50/mes.  
+   - *Plan:* migración a microservicios y optimización de arquitectura.  
+
+3. **Precisión de IA (85%).**  
+   - *Riesgo:* bajo desempeño del modelo afecta adopción empresarial.  
+   - *Plan:* presupuesto extra ($15.000 USD) para etiquetado manual y consultoría ML.  
+
+4. **Ciclo de ventas de 3-6 meses.**  
+   - *Riesgo:* demoras >12 meses por resistencia organizacional.  
+   - *Plan:* modelo freemium empresarial + enfoque en cooperativas pequeñas como primer segmento.  
+
