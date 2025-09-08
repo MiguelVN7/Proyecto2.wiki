@@ -724,3 +724,195 @@ Si después de 18 meses no se logran las métricas mínimas de tracción (1.000 
    - *Riesgo:* demoras >12 meses por resistencia organizacional.  
    - *Plan:* modelo freemium empresarial + enfoque en cooperativas pequeñas como primer segmento.  
 
+
+
+# Diseño de Casos de Pruebas Funcionales
+
+
+## Criterios de aceptación (resumen formal)
+
+**HU-04 – Captura de fotografía**
+- **Given** la app instalada y permisos de cámara concedidos, **when** el usuario toma una foto desde la cámara integrada, **then** la imagen se captura con **resolución ≥ 800×600 px**.
+- **Given** se intenta cargar una imagen con menor resolución, **then** la app debe impedir el envío y solicitar una nueva captura válida.
+
+**HU-05 – Obtención automática de ubicación**
+- **Given** permisos de ubicación activos, **when** se solicita la ubicación, **then** el sistema registra **precisión ±10 m**.
+- **Given** no hay permisos o señal, **then** la app solicita permiso o permite **ingreso manual** de la ubicación.
+
+**HU-08 – Envío del reporte**
+- **Given** hay foto válida, ubicación y clasificación, **when** el usuario envía, **then** se confirma con **mensaje + código de reporte** y el backend recibe **todos los datos en un único payload**.
+- **Then** el tiempo de **carga del reporte < 2 s** y **respuesta total < 5 s** (alineado a requisitos de performance del MVP).
+
+**HU-09 – Visualizar reportes asignados**
+- **Given** un usuario empresa autenticado, **when** abre el panel, **then** puede **filtrar por estado, prioridad y tipo**, y ver **foto, ubicación y clasificación** en mapa/lista.
+
+**HU-10 – Actualizar estado de reporte**
+- **Given** un reporte existente, **when** cambia el estado a **abierto / asignado / en curso / recogido**, **then** se guarda **fecha y usuario** del cambio y el ciudadano ve la actualización.
+
+---
+
+## Casos de prueba (CP)
+
+> Convención de IDs: **CP-[HU]-[n]**.  
+> Estado de ejecución: ☐ Pendiente / ☑ Ejecutado / ✖ Falló.
+
+### HU-04 – Captura de fotografía
+
+**CP-04-01 | Captura válida desde cámara (positivo)**  
+- **Precondición:** App instalada (Android 8.0+), permisos de cámara otorgados.  
+- **Pasos:** Abrir “Nuevo reporte” → Tocar “Capturar foto” → Tomar foto.  
+- **Datos:** Foto en condiciones normales.  
+- **Resultado esperado:** Imagen guardada **≥ 800×600 px**; vista previa visible; botón “Continuar” habilitado.  
+- **Evidencia:** Screenshot de vista previa + metadatos de imagen.  
+- **Estado:** ☐
+
+**CP-04-02 | Rechazo por baja resolución (negativo)**  
+- **Precondición:** Igual que CP-04-01.  
+- **Pasos:** Forzar captura con resolución inferior (modo ahorro/zoom extremo).  
+- **Resultado esperado:** Mensaje “Resolución insuficiente (mín. 800×600)”; no permite continuar.  
+- **Evidencia:** Video corto o captura del mensaje.  
+- **Estado:** ☐
+
+**CP-04-03 | Permisos de cámara denegados (negativo)**  
+- **Pasos:** Denegar permiso; intentar capturar.  
+- **Resultado esperado:** Diálogo del sistema solicitando permiso; enlace a ajustes.  
+- **Evidencia:** Screenshot del diálogo.  
+- **Estado:** ☐
+
+---
+
+### HU-05 – Obtención automática de ubicación
+
+**CP-05-01 | GPS con precisión adecuada (positivo)**  
+- **Precondición:** Permisos de ubicación “Mientras se usa la app”.  
+- **Pasos:** Abrir “Nuevo reporte” → Esperar adquisición de GPS.  
+- **Resultado esperado:** Coordenadas con **precisión ≤ ±10 m**; indicador “Ubicación lista”.  
+- **Evidencia:** Log de precisión + screenshot del chip de ubicación.  
+- **Estado:** ☐
+
+**CP-05-02 | Solicitud de permisos o modo manual (alterno)**  
+- **Pasos:** Permisos desactivados → intentar ubicar.  
+- **Resultado esperado:** Solicitud de permiso o habilitar **entrada manual** (mapa/pin o dirección).  
+- **Evidencia:** Capturas del flujo.  
+- **Estado:** ☐
+
+**CP-05-03 | Falla de señal GPS (negativo-controlado)**  
+- **Pasos:** Simular interior/sin señal; intentar.  
+- **Resultado esperado:** Mensaje “No se pudo obtener ubicación” + opción **ingreso manual**.  
+- **Evidencia:** Captura + logs.  
+- **Estado:** ☐
+
+---
+
+### HU-08 – Envío del reporte
+
+**CP-08-01 | Envío E2E exitoso (positivo)**  
+- **Precondición:** Foto válida (HU-04), ubicación válida/manual (HU-05), clasificación autogenerada.  
+- **Pasos:** Tocar “Enviar”.  
+- **Resultado esperado:** **HTTP 200/201**; confirmación en la app con **código de reporte**; en backend (Firestore/API) un **único documento/payload** con {fotoURL, lat, lng, precisión, clasificación, timestamp, userId}.  
+- **Performance:** **Carga < 2 s**, **respuesta total < 5 s**.  
+- **Evidencia:** Snackbar/Toast con código; registro en Firestore; captura de la respuesta API.  
+- **Estado:** ☐
+
+**CP-08-02 | Validaciones faltantes (negativo)**  
+- **Pasos:** Intentar enviar sin foto o sin ubicación.  
+- **Resultado esperado:** Botón “Enviar” deshabilitado; mensajes de validación clara.  
+- **Evidencia:** Capturas.  
+- **Estado:** ☐
+
+**CP-08-03 | Corte de red durante envío (resiliencia)**  
+- **Pasos:** Desconectar red al enviar.  
+- **Resultado esperado:** Reintento automático o cola offline; sincroniza al reconectar.  
+- **Evidencia:** Logs + registro posterior en Firestore.  
+- **Estado:** ☐
+
+---
+
+### HU-09 – Visualizar reportes asignados (panel empresa)
+
+**CP-09-01 | Listado y mapa con filtros (positivo)**  
+- **Precondición:** Empresa autenticada; base con ≥10 reportes.  
+- **Pasos:** Abrir panel → Aplicar filtros por **estado/ prioridad/tipo**.  
+- **Resultado esperado:** Lista y mapa reflejan filtros; cada reporte muestra **foto, ubicación, clasificación**.  
+- **Evidencia:** Capturas de lista y mapa con filtros activos.  
+- **Estado:** ☐
+
+**CP-09-02 | Clustering en mapa (usabilidad)**  
+- **Pasos:** Hacer zoom in/out.  
+- **Resultado esperado:** **Clustering** correcto de incidencias; no solapa pines.  
+- **Evidencia:** Capturas comparativas.  
+- **Estado:** ☐
+
+**CP-09-03 | Sin resultados para filtro (negativo-controlado)**  
+- **Pasos:** Filtro sin coincidencias.  
+- **Resultado esperado:** Estado vacío informativo (“Sin reportes para este filtro”).  
+- **Evidencia:** Captura del estado vacío.  
+- **Estado:** ☐
+
+---
+
+### HU-10 – Actualizar estado de reporte
+
+**CP-10-01 | Cambio de estado con auditoría (positivo)**  
+- **Precondición:** Reporte existente.  
+- **Pasos:** Cambiar estado **abierto → asignado → en curso → recogido**.  
+- **Resultado esperado:** Estado actualizado; se registran **fecha/hora** y **usuario**; el ciudadano ve el cambio (push o dentro de la app).  
+- **Evidencia:** Historial del reporte (panel) + notificación en móvil.  
+- **Estado:** ☐
+
+**CP-10-02 | Transiciones inválidas (negativo)**  
+- **Pasos:** Intentar salto inválido (p. ej., *recogido → abierto*).  
+- **Resultado esperado:** Bloqueo con mensaje “Transición no permitida”.  
+- **Evidencia:** Capturas + logs.  
+- **Estado:** ☐
+
+**CP-10-03 | Evidencia fotográfica de cierre (positivo)**  
+- **Pasos:** Al pasar a **recogido**, adjuntar foto “antes/después”.  
+- **Resultado esperado:** Evidencia almacenada y visible al ciudadano; metadatos vinculados al reporte.  
+- **Evidencia:** Enlace/preview de foto en detalle del reporte.  
+- **Estado:** ☐
+
+---
+
+## Ejecución de pruebas y reporte de errores
+
+- **Evidencias requeridas por CP:**
+  - Capturas de pantalla / videos cortos (móvil y web).
+  - **Logs** de la app (Logcat) y del backend (Cloud Run/Firestore).
+  - Pruebas de API (colección Postman/Insomnia con respuesta 200/4xx/5xx).
+  - Registro en herramienta (test run con fecha, build, dispositivo, navegador).
+
+- **Registro de bugs:**  
+  - Todo hallazgo debe crearse como **bug** en la herramienta de gestión, **vinculado** al CP y HU correspondientes.  
+  - Campos mínimos: **Resumen, Pasos, Resultado esperado/obtenido, Severidad, Evidencias, Ambiente**.
+  - Los bugs bloqueantes de criterios del sprint deben etiquetarse **Blocker** y tener **SLA ≤ 48 h**.
+
+---
+
+## Conexión HU–CP–Errores (trazabilidad)
+
+| HU | CP vinculados | Bugs abiertos | Bugs cerrados |
+|----|---------------|--------------|---------------|
+| HU-04 | CP-04-01, CP-04-02, CP-04-03 | BUG-04-01, … | … |
+| HU-05 | CP-05-01, CP-05-02, CP-05-03 | BUG-05-01, … | … |
+| HU-08 | CP-08-01, CP-08-02, CP-08-03 | BUG-08-01, … | … |
+| HU-09 | CP-09-01, CP-09-02, CP-09-03 | BUG-09-01, … | … |
+| HU-10 | CP-10-01, CP-10-02, CP-10-03 | BUG-10-01, … | … |
+
+> **Nota:** Los CP deben **probar requisitos**, no “lo que haya”. Si una validación no traza a una HU/criterio, no entra al plan.
+
+---
+
+## Matriz de ambientes y dispositivos (ejecución mínima)
+
+- **Android:** 8.0, 10, 13 (dos gamas de hardware).  
+- **Web (empresa):** Chrome, Firefox, Safari (últimas 2 versiones).  
+- **Red:** 4G estable y 3G/Intermitente (para validar reintentos/offline).  
+- **Backend:** Entorno de staging y producción (GCP + Firebase).
+
+---
+
+## Cierre del sprint (definición de “hecho” en QA)
+- 100% de **CP ejecutados** para HU comprometidas.
+- **Tasa de paso ≥ 90%**; bugs críticos **resueltos** o con **plan de hotfix < 48 h**.
+- **Evidencias** archivadas (carpeta por HU/CP) y **reporte de QA** publicado.
