@@ -229,313 +229,396 @@ EcoTrack entra en un mercado fragmentado, donde existen soluciones que cubren pa
 
 EcoTrack se posiciona como la **primera plataforma integral de gestión colaborativa de residuos**, que transforma la gestión reactiva tradicional en un ecosistema proactivo impulsado por la comunidad. La combinación de inteligencia artificial y mecánicas de gamificación asegura tanto la adopción masiva como el uso sostenido.  
 
+### Fuentes
+
+**Competidores directos**  
+- Snap Send Solve (Australia/Nueva Zelanda): [https://www.snapsendsolve.com](https://www.snapsendsolve.com)  
+- Litterati (Global): [https://www.litterati.org](https://www.litterati.org)  
+- Trashy App (Estados Unidos): [https://trashyapp.com](https://trashyapp.com)  
+
+**Competidores indirectos**  
+- Mi Bogotá App (Colombia): [https://bogota.gov.co/mi-ciudad/mi-bogota-app](https://bogota.gov.co/mi-ciudad/mi-bogota-app)  
+- Línea 195 (Bogotá): [https://bogota.gov.co/servicios/linea-195](https://bogota.gov.co/servicios/linea-195)  
+- Ciudad Limpia (Colombia): [https://www.ciudadlimpia.com](https://www.ciudadlimpia.com)  
+- Área Metropolitana del Valle de Aburrá (Colombia): [https://www.metropol.gov.co](https://www.metropol.gov.co)  
+
+**Tendencias y mercado**  
+- Grand View Research – Waste Management Market LATAM: [enlace](https://www.grandviewresearch.com/horizon/outlook/waste-management-market/latin-america?utm_source=chatgpt.com)  
+- NextMSC – Waste Management Market LATAM: [enlace](https://www.nextmsc.com/news/latin-america-waste-management-market?utm_source=chatgpt.com)  
+- Byyd – Mobile App Trends LATAM 2025: [enlace](https://www.byyd.me/en/blog/2025/06/mobile-app-trends-in-latin-america-predictions-and-insights-from-adjust/?utm_source=chatgpt.com)  
+- Riotimesonline – Super Apps LATAM: [enlace](https://www.riotimesonline.com/how-mobile-apps-are-driving-new-forms-of-engagement-and-revenue-in-latin-america/?utm_source=chatgpt.com)  
+- Vantiva – Digital Transformation LATAM: [enlace](https://www.vantiva.com/resources/digital-transformation-in-latin-america-5-trends-to-know/?utm_source=chatgpt.com)  
+
+
 ## Objetivos a Corto y Largo Plazo
-### Objetivos a Corto Plazo (12-24 meses)
-**Desarrollo y Lanzamiento del MVP:** EcoTrack completará el desarrollo de su aplicación móvil con funcionalidades core de captura fotográfica, clasificación automática mediante inteligencia artificial y sistema de reportes integrado. Durante los primeros 18 meses, la empresa se enfocará en lanzar la aplicación en el mercado colombiano, comenzando con una fase piloto en Medellín que incluya 100 usuarios beta y al menos 3 empresas gestoras de residuos como socios estratégicos. El objetivo es procesar 500 reportes mensuales con una tasa de resolución del 70% y alcanzar 5,000 descargas en Google Play Store.
 
-**Consolidación Técnica y Operativa:** La empresa establecerá su infraestructura tecnológica robusta en Google Cloud Platform con capacidad para manejar 10,000 usuarios concurrentes, mientras optimiza su modelo de inteligencia artificial para alcanzar una precisión mínima del 85% en la clasificación de residuos. Simultáneamente, EcoTrack desarrollará su modelo de ingresos a través de suscripciones empresariales, con la meta de generar $5,000 USD en ingresos mensuales recurrentes al final del primer año y establecer las bases operativas para expansión nacional.
+### Objetivos a corto plazo (12-24 meses)
 
-**Expansión Nacional:** Durante el segundo año, EcoTrack expandirá sus operaciones a las principales ciudades colombianas incluyendo Bogotá, Cali y Barranquilla, con el objetivo de alcanzar 25,000 usuarios registrados y 8,000 usuarios activos mensuales. Esta expansión incluye el establecimiento de partnerships con 15 empresas gestoras a nivel nacional, el procesamiento de 2,500 reportes mensuales y la generación de $25,000 USD en ingresos mensuales recurrentes, posicionando a la empresa para su primera ronda de inversión seed.
+**Desarrollo y lanzamiento del MVP**  
+EcoTrack completará el desarrollo de su aplicación móvil con las funciones principales: captura fotográfica, clasificación automática con inteligencia artificial y sistema de reportes integrado. Durante los primeros 18 meses se priorizará el mercado colombiano con una fase piloto en Medellín que incluirá 100 usuarios beta y al menos 3 empresas gestoras como aliados estratégicos. La meta inicial es procesar 500 reportes al mes, lograr una tasa de resolución del 70% y alcanzar 5,000 descargas en Google Play.  
 
-### Objetivos a Largo Plazo (3-5 años)
-**Expansión Regional Latinoamericana:** EcoTrack se consolidará como la plataforma líder de gestión colaborativa de residuos en Latinoamérica mediante su expansión a México y Chile como mercados prioritarios, estableciendo operaciones locales en al menos 3 países de la región. La empresa alcanzará 500,000 usuarios registrados y 150,000 usuarios activos mensuales, procesando 50,000 reportes mensuales a través de una red de más de 200 empresas gestoras asociadas, generando un impacto mensurable en la limpieza urbana de más de 50 ciudades latinoamericanas.
+**Consolidación técnica y operativa**  
+Se establecerá una infraestructura robusta en Google Cloud Platform, con capacidad para soportar 10,000 usuarios concurrentes. En paralelo, se optimizará el modelo de IA para lograr una precisión mínima del 85% en clasificación. EcoTrack también pondrá en marcha su modelo de ingresos vía suscripciones empresariales, con el objetivo de generar USD $5,000 en ingresos mensuales recurrentes al final del primer año y sentar las bases para crecer a nivel nacional.  
 
-**Diversificación Tecnológica y de Servicios:** La compañía desarrollará capacidades tecnológicas avanzadas incluyendo visión computacional para estimación de volumen de residuos, algoritmos de optimización de rutas con machine learning e integración de tecnologías emergentes como realidad aumentada e Internet of Things para contenedores inteligentes. Paralelamente, EcoTrack diversificará sus fuentes de ingresos lanzando servicios de consultoría en gestión de residuos urbanos, productos de inteligencia de mercado basados en datos agregados y un marketplace de servicios ambientales, alcanzando $200,000 USD en ingresos mensuales recurrentes.
+**Expansión nacional**  
+En el segundo año, EcoTrack ampliará operaciones a Bogotá, Cali y Barranquilla, buscando llegar a 25,000 usuarios registrados y 8,000 usuarios activos al mes. Para esto, se crearán alianzas con 15 empresas gestoras, se procesarán 2,500 reportes mensuales y se proyecta generar USD $25,000 en ingresos mensuales recurrentes. Esta etapa será clave para preparar la primera ronda de inversión *seed*.  
 
-**Consolidación como Plataforma de Impacto:** EcoTrack se posicionará como la empresa de referencia en gestión colaborativa de residuos capturando el 15% del mercado direccionable serviceable en sus países objetivo, procesando 1 millón de reportes anuales y facilitando la recolección de 100,000 toneladas de residuos. La empresa alcanzará $2 millones USD en ingresos anuales recurrentes, completará su Serie A de $2-5 millones USD para acelerar expansión internacional, y establecerá un programa de impacto social que genere empleos directos e indirectos para más de 1,000 personas mientras educa ambientalmente a 100,000 estudiantes a través de sus iniciativas comunitarias.
+### Objetivos a largo plazo (3-5 años)
 
-# Descripción del Negocio
-## Historia y Antecedentes
-EcoTrack nació en 2025 como respuesta directa a la problemática observada por sus fundadores durante sus estudios de ingeniería en Medellín, donde constataron la desconexión entre ciudadanos que identifican problemas de residuos sólidos y las empresas encargadas de su recolección. El proyecto surgió inicialmente como una iniciativa académica cuando el equipo fundador - Miguel Villegas, Juan Esteban Zuluaga y Juan Ignacio Lotero - identificaron que muchas ciudades latinoamericanas carecían de mecanismos efectivos para el reporte y seguimiento de residuos mal dispuestos.
+**Expansión regional en Latinoamérica**  
+EcoTrack se consolidará como la plataforma líder en gestión colaborativa de residuos en la región, priorizando México y Chile como primeros mercados de expansión. La meta es operar en al menos 3 países, alcanzar 500,000 usuarios registrados, 150,000 usuarios activos mensuales y procesar 50,000 reportes al mes junto con una red de más de 200 empresas gestoras. El impacto esperado será medible en más de 50 ciudades latinoamericanas.  
+
+**Diversificación tecnológica y de servicios**  
+La plataforma incorporará nuevas capacidades como visión computacional para estimar volúmenes de residuos, algoritmos de optimización de rutas con *machine learning* e integración con tecnologías emergentes (realidad aumentada e IoT en contenedores inteligentes). Además, EcoTrack diversificará sus ingresos con consultoría en gestión urbana, productos de inteligencia de mercado basados en datos y un *marketplace* de servicios ambientales. La meta: alcanzar USD $200,000 en ingresos mensuales recurrentes.  
+
+**Consolidación como plataforma de impacto**  
+EcoTrack buscará capturar el 15% del mercado direccionable *serviceable* en sus países objetivo, procesando 1 millón de reportes al año y apoyando la recolección de 100,000 toneladas de residuos. A nivel financiero, la meta es alcanzar USD $2 millones en ingresos anuales recurrentes, completar una Serie A de USD $2-5 millones para acelerar la expansión internacional y poner en marcha un programa de impacto social que genere más de 1,000 empleos directos e indirectos, además de educar a 100,000 estudiantes en temas ambientales.  
 
 
-La idea evolucionó significativamente cuando el equipo reconoció que el problema no era solo la falta de comunicación, sino también la ausencia de incentivos para la participación ciudadana y la ineficiencia en la clasificación manual de reportes. Esta observación los llevó a integrar inteligencia artificial para clasificación automática de residuos y elementos de gamificación para motivar la participación sostenida de los usuarios.
 
-## Misión y Visión
-**Misión:** Facilitar la gestión colaborativa de residuos sólidos urbanos mediante una plataforma tecnológica que conecta ciudadanos y empresas gestoras, utilizando inteligencia artificial para optimizar la clasificación y gamificación para incentivar la participación comunitaria, creando ciudades más limpias y sostenibles.
+# Descripción del Negocio  
 
-**Visión:** Convertirnos en la plataforma líder de gestión colaborativa de residuos en Latinoamérica, transformando la manera como las comunidades urbanas abordan los desafíos ambientales y estableciendo un nuevo estándar de participación ciudadana en la sostenibilidad urbana que pueda replicarse globalmente.
+## Historia y Antecedentes  
+EcoTrack nació en 2025 como respuesta a un problema que sus fundadores identificaron durante sus estudios de ingeniería en Medellín: la desconexión entre los ciudadanos que detectan residuos mal dispuestos y las empresas encargadas de recogerlos. El proyecto comenzó como una iniciativa académica liderada por Miguel Villegas, Juan Esteban Zuluaga y Juan Ignacio Lotero, quienes descubrieron que en muchas ciudades latinoamericanas no existían mecanismos efectivos para reportar ni hacer seguimiento a estos casos.  
 
-## Valores
-**Transparencia:** Mantenemos comunicación abierta y honesta con todos nuestros stakeholders - ciudadanos, empresas gestoras y gobiernos locales - proporcionando información clara sobre el estado de reportes, tiempos de respuesta y impacto generado. Creemos que la transparencia es fundamental para construir confianza en un sistema que depende de la participación voluntaria de la comunidad.
+Con el tiempo, el equipo entendió que el problema no era solo la falta de comunicación, sino también la ausencia de incentivos para la participación ciudadana y las limitaciones de la clasificación manual de reportes. Esa reflexión los llevó a integrar **inteligencia artificial** para la clasificación automática de residuos y elementos de **gamificación** para motivar la participación constante de los usuarios.  
 
-**Impacto Social:** Priorizamos el beneficio colectivo sobre el individual, diseñando cada funcionalidad y decisión comercial con el objetivo primario de generar un impacto positivo medible en la limpieza urbana y la calidad de vida comunitaria. Nuestro éxito se mide tanto en métricas financieras como en toneladas de residuos gestionadas y ciudades impactadas positivamente.
+## Misión y Visión  
+**Misión:** Facilitar la gestión colaborativa de residuos sólidos urbanos a través de una plataforma tecnológica que conecta ciudadanos y empresas gestoras. Lo hacemos usando inteligencia artificial para optimizar la clasificación y gamificación para incentivar la participación comunitaria, con el objetivo de crear ciudades más limpias y sostenibles.  
 
-**Accesibilidad:** Desarrollamos tecnología inclusiva que puede ser utilizada efectivamente por personas de diferentes niveles socioeconómicos, educativos y tecnológicos. Esto se refleja en nuestras decisiones de diseño, desde la optimización para dispositivos de gama media hasta la simplicidad de la interfaz de usuario y el soporte para conectividad limitada.
+**Visión:** Convertirnos en la plataforma líder en gestión colaborativa de residuos en Latinoamérica, transformando la manera en que las comunidades urbanas enfrentan los desafíos ambientales. Queremos establecer un nuevo estándar de participación ciudadana en sostenibilidad urbana que pueda replicarse a nivel global.  
 
-**Innovación Responsable:** Implementamos tecnologías avanzadas como inteligencia artificial y cloud computing, pero siempre con consideración cuidadosa de sus implicaciones éticas, ambientales y sociales. Innovamos no por el avance tecnológico en sí mismo, sino para resolver problemas reales de manera más eficiente y sostenible.
+## Valores  
+**Transparencia**  
+Nos comprometemos a mantener una comunicación clara y honesta con ciudadanos, empresas gestoras y gobiernos locales. Compartimos información sobre el estado de los reportes, tiempos de respuesta e impacto generado. Creemos que la transparencia es la base para construir confianza en un sistema que depende de la participación voluntaria.  
 
-**Colaboración:** Reconocemos que la gestión de residuos es un desafío sistémico que requiere cooperación entre múltiples actores. Fomentamos partnerships estratégicos, compartimos datos para investigación académica y políticas públicas, y diseñamos nuestra plataforma para facilitar la coordinación entre ciudadanos, empresas y gobiernos locales.
+**Impacto social**  
+Ponemos el beneficio colectivo por encima del individual. Cada funcionalidad y decisión de negocio busca generar un impacto positivo medible en la limpieza urbana y en la calidad de vida comunitaria. Nuestro éxito se mide tanto en ingresos como en toneladas de residuos gestionadas y ciudades transformadas.  
 
-# Análisis del Mercado
-## Investigación del Mercado 
-### Panorama General del Sector
-El mercado de gestión de residuos en América Latina alcanzó un valor estimado de USD 103,35 mil millones en 2024, con proyecciones de crecimiento a una TCAC del 5,20% entre 2025 y 2034 para alcanzar los USD 171,58 mil millones en 2034. Este crecimiento está impulsado por el rápido crecimiento demográfico y económico, el aumento de la industrialización, la infraestructura inadecuada de gestión de residuos y las iniciativas gubernamentales de apoyo.
+**Accesibilidad**  
+Creamos tecnología inclusiva, diseñada para ser usada por personas de distintos niveles socioeconómicos, educativos y tecnológicos. Esto se refleja en nuestras decisiones de diseño: optimización para dispositivos de gama media, interfaces simples y soporte para conectividad limitada.  
 
-### Datos Críticos de la Problemática Regional
-**Generación y Disposición de Residuos:**
+**Innovación responsable**  
+Adoptamos tecnologías avanzadas como inteligencia artificial y cloud computing, pero siempre evaluando sus implicaciones éticas, sociales y ambientales. Innovamos no por moda, sino para resolver problemas reales de manera más eficiente y sostenible.  
 
-* El promedio regional de generación per cápita de Residuos Sólidos Urbanos (RSU) es de 0,9 kg/hab/día
-* Un tercio de todos los residuos urbanos generados en América Latina y el Caribe termina en basurales a cielo abierto o en el medio ambiente
-* Cada día 145.000 toneladas de residuos son dispuestos inadecuadamente, equivalente a los desechos generados por el 27% de la población regional (170 millones de personas)
+**Colaboración**  
+Sabemos que la gestión de residuos es un desafío que requiere el trabajo conjunto de muchos actores. Por eso fomentamos alianzas estratégicas, compartimos datos con fines académicos y de políticas públicas, y diseñamos nuestra plataforma para facilitar la coordinación entre ciudadanos, empresas y gobiernos locales.  
 
-**Participación Ciudadana:**
-Estudios específicos revelan deficiencias significativas en la participación ciudadana: el 52,2% de ciudadanos considera que la gestión de residuos se ejecuta de forma inapropiada, y el 53,1% percibe una participación ciudadana regular, evidenciando la necesidad crítica de mecanismos efectivos de participación como los que propone EcoTrack.
 
-### Tendencias del Mercado
-**Crecimiento Proyectado:**
 
-* La generación de residuos sólidos urbanos aumentará de 2.100 millones de toneladas en 2023 a 3.800 millones de toneladas en 2050
-* Se espera que la región genere más de 671.000 t/día de residuos urbanos en 2050, frente a las 541.000 t/día que se producían en 2014
+# Análisis del Mercado  
 
-**Digitalización y Conciencia Ambiental:**
+## Investigación del mercado  
 
-* Las campañas de concienciación pública y las iniciativas educativas están ayudando a promover prácticas responsables de eliminación de residuos
-* Mayor concienciación sobre los riesgos medioambientales y sanitarios asociados a la eliminación inadecuada de residuos está influyendo en las perspectivas del mercado
+### Panorama general del sector  
+El mercado de gestión de residuos en América Latina alcanzó un valor estimado de **USD 103,35 mil millones en 2024**, con proyecciones de crecer a una **TCAC de 5,2% entre 2025 y 2034**, llegando a los **USD 171,58 mil millones en 2034**. Este crecimiento está impulsado por factores como el rápido aumento demográfico y económico, la industrialización, las deficiencias en infraestructura de gestión de residuos y las políticas gubernamentales de apoyo.  
 
-**Fuentes:** Informes de Expertos (2024), UNEP Perspectiva Mundial 2024, BID (2015), MQRInvestigar (2024)
+### Datos críticos de la problemática regional  
 
-## Segmentación del Mercado
-### Segmentación de Ciudadanos Reportantes - EcoTrack
+**Generación y disposición de residuos:**  
+- El promedio regional de generación per cápita de residuos sólidos urbanos (RSU) es de **0,9 kg por habitante/día**.  
+- Alrededor de **un tercio de todos los residuos urbanos en América Latina y el Caribe** termina en basurales a cielo abierto o directamente en el medio ambiente.  
+- Cada día, **145.000 toneladas de residuos** son dispuestas de forma inadecuada, equivalente a los desechos que generarían el **27% de la población regional** (170 millones de personas).  
 
-**Segmento A1: "Eco-Activistas Jóvenes"**
+**Participación ciudadana:**  
+Estudios regionales reflejan una baja percepción sobre la gestión y el rol ciudadano: el **52,2% considera que la gestión actual de residuos es inapropiada**, mientras que el **53,1% percibe la participación ciudadana como deficiente o regular**. Esto evidencia la necesidad urgente de mecanismos más efectivos de participación y colaboración ciudadana, como los que propone EcoTrack.  
 
-Los Eco-Activistas Jóvenes son estudiantes universitarios y recién graduados de 18 a 28 años que viven en zonas urbanas centrales. Pertenecen principalmente a estratos socioeconómicos 3 y 4, son usuarios intensivos de redes sociales y aplicaciones móviles, y tienen una alta conciencia ambiental. Están motivados por el reconocimiento social y la gamificación, reportando residuos tanto por convicción ambiental como por competir en rankings. Tienden a usar la aplicación de forma regular, especialmente durante desplazamientos en transporte público, y son influencers naturales que pueden generar adopción viral entre sus pares.
+### Tendencias del mercado  
 
-**Segmento A2: "Padres de Familia Responsables"**
+**Crecimiento proyectado:**  
+- A nivel global, la generación de residuos sólidos urbanos pasará de **2.100 millones de toneladas en 2023** a **3.800 millones en 2050**.  
+- En América Latina, se espera que la generación diaria llegue a **671.000 toneladas en 2050**, frente a las **541.000 toneladas por día en 2014**.  
 
-Los Padres de Familia Responsables son adultos de 28 a 40 años con hijos menores, residentes de barrios familiares en estratos 2 y 3. Trabajan en empleos formales y están preocupados por la seguridad y limpieza del entorno donde crecen sus hijos. Su motivación principal es crear un ambiente más saludable para sus familias y dar el ejemplo de responsabilidad cívica. Reportan residuos principalmente en rutas escolares, parques y zonas recreativas durante fines de semana. Son usuarios constantes pero no intensivos, valorando más la funcionalidad práctica que los elementos de gamificación.
+**Digitalización y conciencia ambiental:**  
+- Las campañas de educación y concienciación pública están promoviendo prácticas más responsables de separación y disposición de residuos.  
+- Existe una mayor sensibilización sobre los riesgos ambientales y sanitarios asociados a la disposición inadecuada, lo que refuerza la demanda de soluciones digitales y colaborativas.  
+- En paralelo, la adopción de **apps móviles y plataformas digitales en LATAM crece a tasas de dos dígitos**, lo que abre la puerta a la digitalización de servicios ambientales y de gestión de residuos.  
 
-**Segmento A3: "Comerciantes Locales Interesados"**
+---
 
-Los Comerciantes Locales Interesados son propietarios de pequeños negocios y vendedores ambulantes de 25 a 45 años ubicados en zonas comerciales y mercados populares. Pertenecen a estratos 2 y 3, tienen educación secundaria o técnica, y ven la limpieza del entorno como fundamental para atraer clientes a sus establecimientos. Reportan residuos principalmente en sus áreas de trabajo y rutas comerciales, motivados por el beneficio económico indirecto de mantener zonas comerciales atractivas. Son adoptadores pragmáticos que necesitan ver resultados rápidos y tangibles para mantener el uso de la aplicación.
+### Fuentes  
 
-**Segmento A4: "Ciudadanos Ocasionales Sensibilizados"**
+- **Informes de Expertos (2024)** – *Latin America Waste Management Market Report*  
+- **UNEP – Perspectiva Mundial de Residuos (2024)**  
+- **BID (2015)** – *Residuos sólidos en América Latina y el Caribe*  
+- **MQRInvestigar (2024)** – *Tendencias del sector de gestión de residuos*  
+- **Grand View Research (2024)** – [Latin America Waste Management Market Outlook](https://www.grandviewresearch.com/horizon/outlook/waste-management-market/latin-america?utm_source=chatgpt.com)  
+- **NextMSC (2023)** – [Latin America Waste Management Market Size](https://www.nextmsc.com/news/latin-america-waste-management-market?utm_source=chatgpt.com)  
+- **Byyd (2025)** – [Mobile App Trends in Latin America](https://www.byyd.me/en/blog/2025/06/mobile-app-trends-in-latin-america-predictions-and-insights-from-adjust/?utm_source=chatgpt.com)  
+- **Riotimesonline (2024)** – [Super Apps in Latin America](https://www.riotimesonline.com/how-mobile-apps-are-driving-new-forms-of-engagement-and-revenue-in-latin-america/?utm_source=chatgpt.com)  
+- **Vantiva (2024)** – [Digital Transformation in Latin America](https://www.vantiva.com/resources/digital-transformation-in-latin-america-5-trends-to-know/?utm_source=chatgpt.com)  
 
-Los Ciudadanos Ocasionales Sensibilizados son trabajadores adultos de 30 a 50 años con conciencia ambiental moderada pero sin activismo previo. Viven en barrios residenciales de estratos 3 y 4, tienen empleos estables y rutinas establecidas. Su uso de la aplicación es esporádico, activándose principalmente cuando encuentran situaciones de residuos que afectan directamente su calidad de vida o la de su vecindario. Necesitan interfaces muy simples y procesos de reporte extremadamente rápidos, ya que no están dispuestos a invertir tiempo significativo en la actividad de reporte. Responden mejor a notificaciones sobre el impacto de sus reportes que a elementos de gamificación.
 
-### Segmentación de Empresas Gestoras - EcoTrack
+# Segmentación del Mercado
 
-**Segmento B1: "Gestores Municipales Tradicionales"**
+## Segmentación de ciudadanos reportantes
 
-Los Gestores Municipales Tradicionales son empresas contratistas de alcaldías con 50 a 200 empleados que operan bajo esquemas de concesión municipal. Tienen estructuras organizacionales jerárquicas, procesos establecidos y limitaciones presupuestarias estrictas. Su principal motivación es cumplir con indicadores contractuales municipales y evitar multas por incumplimiento. Son adoptadores lentos de tecnología, requieren demostraciones claras de ROI y aprobaciones burocráticas extensas. Necesitan soluciones que se integren con sus sistemas existentes y que demuestren mejoras inmediatas en métricas de cobertura y tiempos de respuesta.
+**Segmento 1: Jóvenes ecoactivos**  
+Estudiantes y profesionales jóvenes (18-28 años) en zonas urbanas de estratos 3 y 4. Son usuarios intensivos de redes sociales, con alta conciencia ambiental y motivación por el reconocimiento social. Usan la app de forma constante, especialmente en desplazamientos. Valoran la gamificación y suelen influenciar a su círculo social.  
 
-**Segmento B2: "Empresas Privadas Innovadoras"**
+**Segmento 2: Familias responsables**  
+Padres y madres de 28-40 años con hijos pequeños en estratos 2 y 3. Están motivados por la seguridad y limpieza del entorno familiar. Usan la app en contextos cotidianos (escuela, parques, rutas escolares). No son usuarios intensivos, pero sí constantes, y valoran la utilidad práctica más que los juegos.  
 
-Las Empresas Privadas Innovadoras son compañías de aseo con 20 a 100 empleados que buscan diferenciarse competitivamente a través de tecnología y servicio superior. Tienen estructuras más ágiles, presupuestos dedicados a innovación y libertad para tomar decisiones rápidas de inversión. Están motivadas por ganar nuevos contratos municipales y expandir su participación de mercado mediante propuestas técnicas superiores. Son adoptadores tempranos de tecnología, dispuestas a pagar precios premium por soluciones que les proporcionen ventajas competitivas claras y les permitan presentar ofertas más atractivas en licitaciones públicas.
+**Segmento 3: Comerciantes locales**  
+Propietarios de pequeños negocios y vendedores (25-45 años, estratos 2 y 3) ubicados en zonas comerciales. Su motivación principal es mantener áreas limpias para atraer clientes. Adoptan la app si ven resultados rápidos y beneficios tangibles.  
 
-## Clientes Objetivo
-### Público Objetivo Ciudadanos
-El público objetivo ciudadano de EcoTrack está compuesto por residentes urbanos de Colombia de 18 a 40 años, pertenecientes a estratos socioeconómicos 2, 3 y 4, con acceso a smartphones Android y conectividad regular a internet. Este segmento incluye estudiantes universitarios, trabajadores formales, padres de familia y comerciantes locales que comparten una preocupación moderada a alta por el bienestar de su entorno inmediato y están dispuestos a participar activamente en la solución de problemáticas comunitarias. Se caracterizan por ser usuarios regulares de aplicaciones móviles, activos en redes sociales, y motivados tanto por el impacto social de sus acciones como por elementos de reconocimiento y gamificación que validen su contribución al mejoramiento de su ciudad.
+**Segmento 4: Ciudadanos sensibilizados ocasionales**  
+Adultos (30-50 años, estratos 3 y 4) con conciencia ambiental moderada. Usan la app de forma esporádica cuando la basura afecta directamente su calidad de vida. Necesitan procesos de reporte muy simples y rápidos, y responden mejor a notificaciones de impacto que a dinámicas de juego.  
 
-### Público Objetivo Empresas
-El público objetivo empresarial de EcoTrack comprende empresas gestoras de residuos sólidos urbanos con 20 a 200 empleados operativos, establecidas en las principales ciudades colombianas y con contratos municipales de aseo público o servicios privados de recolección. Incluye tanto empresas privadas con estructura corporativa como contratistas municipales que buscan optimizar sus operaciones mediante tecnología, cumplir más eficientemente con indicadores de gestión contractuales y diferenciarse competitivamente en procesos de licitación. Estas organizaciones tienen capacidad de inversión en tecnología empresarial, procesos de toma de decisiones que involucran múltiples stakeholders, y necesidad demostrable de herramientas que reduzcan costos operativos entre 15% y 25% mientras mejoran métricas de tiempo de respuesta y cobertura de servicio.
+---
 
-### Buyer Persona Ciudadano: "Camila Rodríguez"
-**Datos Demográficos:** Camila tiene 29 años, es ingeniera industrial, vive en el barrio Laureles de Medellín en un apartamento de estrato 4 que comparte con su pareja. Trabaja para una empresa mediana del sector textil y gana aproximadamente 3.5 salarios mínimos mensuales. Tiene educación universitaria completa y maneja un nivel de inglés intermedio.
+## Segmentación de empresas gestoras
 
-**Perfil Psicográfico:** Es una profesional consciente del impacto ambiental, especialmente motivada por crear un mejor entorno para cuando tenga hijos en los próximos años. Valora la eficiencia y la tecnología que simplifique su vida, es activa en Instagram y LinkedIn, y participa ocasionalmente en actividades comunitarias de su conjunto residencial. Le molesta profundamente ver basura mal dispuesta durante sus caminatas matutinas al trabajo y se siente frustrada cuando no encuentra canales efectivos para reportar estas situaciones a las autoridades competentes.
+**Segmento 1: Gestores municipales tradicionales**  
+Contratistas de alcaldías con 50-200 empleados. Operan bajo esquemas de concesión, con estructuras jerárquicas y presupuestos limitados. Buscan cumplir con indicadores contractuales y evitar sanciones. Son adoptadores lentos, requieren pruebas claras de retorno de inversión y soluciones que se integren fácilmente con sus sistemas actuales.  
 
-**Comportamiento y Necesidades:** Camila usa su smartphone Android 4-6 horas diarias, principalmente para redes sociales, aplicaciones de transporte y mensajería. Camina 15 minutos diarios al trabajo y utiliza transporte público los fines de semana. Necesita una solución simple y rápida que le permita reportar residuos sin interrumpir significativamente su rutina, que le confirme que su reporte fue recibido y procesado, y que le muestre el impacto tangible de su participación. Está dispuesta a usar una aplicación gratuita que le tome máximo 2 minutos reportar una incidencia, especialmente si incluye elementos de gamificación que reconozcan su contribución social y le permitan competir sanamente con amigos y colegas en rankings de participación ciudadana.
+**Segmento 2: Empresas privadas innovadoras**  
+Compañías de aseo de 20-100 empleados con visión competitiva. Tienen estructuras ágiles, presupuestos de innovación y procesos de decisión más rápidos. Buscan diferenciarse tecnológicamente, ganar contratos y expandirse. Están dispuestas a pagar por soluciones premium que les den ventajas competitivas claras.  
 
-### Buyer Persona Empresa: "Gestiones Urbanas Medellín Ltda."
-**Perfil Organizacional:** Gestiones Urbanas Medellín es una empresa privada de 85 empleados fundada en 2015 que opera como contratista principal de aseo urbano para 3 comunas de Medellín. Su gerente general, Carlos Henao de 45 años, es ingeniero civil con 15 años de experiencia en servicios públicos. La empresa maneja un presupuesto anual de $2.8 mil millones de pesos colombianos y debe cumplir estrictos indicadores municipales de cobertura (95% de calles atendidas semanalmente) y tiempo de respuesta a quejas ciudadanas (máximo 48 horas).
+---
 
-**Desafíos y Motivaciones:** Carlos enfrenta presión constante por optimizar rutas de recolección que actualmente operan con eficiencia del 70%, reducir costos de combustible que representan el 35% de gastos operativos, y mejorar la respuesta a reportes ciudadanos que llegan de forma desorganizada través de múltiples canales (línea telefónica, redes sociales, oficinas municipales). Su principal motivación es renovar el contrato municipal en 2026 demostrando mejoras cuantificables en eficiencia operativa y satisfacción ciudadana. Necesita herramientas que centralicen la recepción de reportes, optimicen la asignación de cuadrillas de trabajo y generen métricas automatizadas para presentar en informes municipales mensuales.
+## Clientes objetivo
 
-**Comportamiento de Adopción:** La empresa toma decisiones tecnológicas mediante un comité conformado por Carlos, el jefe de operaciones y el contador, con un proceso de evaluación de 3 a 6 meses que incluye referencias comerciales, pruebas piloto y análisis detallado de retorno de inversión. Están dispuestos a pagar entre $2-5 millones de pesos mensuales por una solución SaaS que demuestre ahorro operativo del 20% y mejore indicadores de gestión municipal. Prefieren proveedores tecnológicos locales que ofrezcan capacitación presencial, soporte técnico inmediato y integración con sus sistemas contables existentes desarrollados en plataformas Microsoft.
+### Público ciudadano  
+Residentes urbanos de Colombia entre 18 y 40 años, estratos 2 a 4, con acceso a smartphones Android e internet. Son estudiantes, trabajadores formales, padres de familia y comerciantes locales que valoran la limpieza de su entorno. Usan aplicaciones móviles y redes sociales con frecuencia, y están motivados tanto por el impacto social como por incentivos de gamificación.  
 
-## Análisis de Competencia
-### **Contexto del Mercado**
+### Público empresarial  
+Empresas gestoras de residuos urbanos con 20 a 200 empleados, ubicadas en las principales ciudades de Colombia, con contratos municipales o servicios privados de recolección. Buscan optimizar operaciones, cumplir indicadores de gestión y diferenciarse en licitaciones. Tienen capacidad de inversión en tecnología y necesitan herramientas que reduzcan costos operativos en un 15-25% mientras mejoran cobertura y tiempos de respuesta.  
 
-El mercado de aplicaciones para gestión colaborativa de residuos presenta fragmentación significativa, sin líderes dominantes que integren completamente la cadena ciudadano-empresa-gobierno. Las soluciones existentes abordan aspectos parciales del problema, creando oportunidades para una plataforma integral como EcoTrack.
+---
+
+## Buyer persona ciudadano: *Camila Rodríguez*  
+- **Edad y contexto:** 29 años, ingeniera industrial, vive en Medellín (estrato 4) con su pareja.  
+- **Ingresos:** 3.5 salarios mínimos mensuales.  
+- **Psicografía:** Alta conciencia ambiental, motivada por crear un entorno saludable para su futuro familiar. Activa en Instagram y LinkedIn. Se frustra al ver basura en su camino al trabajo.  
+- **Comportamiento:** Usa su Android 4-6 horas al día. Necesita una app que le permita reportar en menos de 2 minutos, que confirme recepción y le muestre impacto. Valora elementos de gamificación y rankings sociales.  
+
+## Buyer persona empresa: *Gestiones Urbanas Medellín Ltda.*  
+- **Perfil organizacional:** 85 empleados, contratista de aseo en Medellín desde 2015. Gerente: Carlos Henao, ingeniero civil con 15 años de experiencia. Presupuesto anual de $2.8 mil millones.  
+- **Desafíos:** Optimizar rutas (actualmente 70% de eficiencia), reducir costos de combustible (35% de gastos) y mejorar gestión de reportes ciudadanos.  
+- **Motivación:** Renovar contrato municipal en 2026 mostrando mejoras cuantificables.  
+- **Adopción:** Comité de decisión (gerente, jefe de operaciones, contador). Evalúan en 3-6 meses con pilotos y ROI. Dispuestos a pagar $2-5 millones de pesos mensuales por una solución SaaS con ahorro del 20%. Prefieren proveedores locales con soporte técnico y capacitación presencial.  
+
+
+# Análisis de Competencia  
+
+## Contexto del mercado  
+El sector de aplicaciones para gestión colaborativa de residuos se encuentra altamente fragmentado, sin un líder claro que logre integrar de forma completa la relación entre ciudadanos, empresas y gobiernos. La mayoría de soluciones actuales cubren solo partes del problema, lo que abre una oportunidad para una plataforma integral como EcoTrack.  
 
 | Competidor | Fortalezas | Debilidades |
-|-----------|------------|-------------|
-| **Snap Send Solve** | Posee más de 2 millones de reportes gestionados y partnerships establecidos con 300+ autoridades gubernamentales en Australia y Nueva Zelanda. Su modelo de negocio B2G (Business to Government) les proporciona ingresos estables y credibilidad institucional. | Limitación geográfica extrema que los excluye de mercados emergentes. Carece de tecnologías diferenciadas como IA o gamificación. Su enfoque exclusivo en autoridades gubernamentales limita escalabilidad en mercados con débil infraestructura municipal. |
-| **Litterati** | Reconocimiento global y base de datos masiva que genera valor para investigación académica y políticas públicas. Partnerships con universidades y ONGs internacionales les proporcionan credibilidad científica y acceso a grants de investigación. | Ausencia total de modelo de monetización sostenible y conexión operativa con gestores de residuos. Su enfoque académico los posiciona como herramienta de investigación, no como solución empresarial escalable. |
-| **Trashy App** | Simplicidad de uso que facilita adopción rápida y costos operativos mínimos por su funcionalidad básica. | Falta de diferenciación competitiva significativa y ausencia de barreras de entrada. Su modelo simplista es fácilmente replicable y carece de elementos que generen lealtad de usuarios. |
-| **Apps Municipales Genéricas** | Respaldo gubernamental que les proporciona acceso directo a presupuestos públicos y integración con procesos administrativos establecidos. | Procesos burocráticos que generan tiempos de respuesta lentos y experiencia de usuario deficiente. Dependencia de ciclos políticos que afecta continuidad de proyectos y financiamiento. |
+|------------|------------|-------------|
+| **Snap Send Solve** | Más de 2 millones de reportes gestionados y alianzas con 300+ autoridades en Australia y Nueva Zelanda. Su modelo B2G les da ingresos estables y respaldo institucional. | Limitación geográfica que los excluye de mercados emergentes. Carecen de IA o gamificación. Su dependencia de gobiernos limita la escalabilidad en contextos con baja capacidad institucional. |
+| **Litterati** | Reconocimiento global y base de datos útil para investigación y políticas públicas. Alianzas con universidades y ONGs que aportan credibilidad científica y acceso a grants. | No cuenta con un modelo de negocio sostenible ni con conexión directa con gestores de residuos. Se percibe más como herramienta de investigación que como solución operativa. |
+| **Trashy App** | Interfaz sencilla que facilita la adopción y bajos costos operativos gracias a funcionalidades básicas. | Falta de diferenciación y barreras de entrada. Su simplicidad lo hace fácilmente replicable y con baja fidelidad de usuarios. |
+| **Apps municipales genéricas** | Respaldo oficial que garantiza acceso a presupuestos públicos e integración con procesos administrativos. | Procesos burocráticos, tiempos de respuesta lentos y mala experiencia de usuario. Dependencia de ciclos políticos que afecta continuidad y financiamiento. |
 
-### Estrategias Competitivas Identificadas
-**Snap Send Solve: Estrategia de Integración Institucional**
+---
 
-Su enfoque se centra en establecer partnerships directos con autoridades municipales y gubernamentales, posicionándose como canal oficial de comunicación ciudadano-gobierno. Esta estrategia les proporciona legitimidad institucional pero limita su agilidad para expandirse a nuevos mercados debido a los largos procesos de aprobación gubernamental requeridos.
+## Estrategias competitivas identificadas  
 
-**Litterati: Estrategia de Impacto Social y Datos**
+**Snap Send Solve – Integración institucional**  
+Su estrategia se basa en alianzas directas con gobiernos locales, posicionándose como canal oficial de comunicación ciudadano-gobierno. Aunque les da legitimidad, también los hace lentos para expandirse a nuevos mercados por los largos procesos de aprobación.  
 
-Litterati construye valor a través de la generación de insights ambientales y datasets para investigación, monetizando indirectamente a través de partnerships académicos y grants internacionales. Su estrategia es sostenible a largo plazo pero no genera ingresos recurrentes significativos ni impacto operativo inmediato en gestión de residuos.
+**Litterati – Impacto social y datos**  
+Su valor está en generar datasets ambientales y apoyar la investigación. Monetizan de forma indirecta a través de grants y partnerships académicos. Aporta mucho a nivel social, pero no genera ingresos recurrentes ni soluciones operativas inmediatas.  
 
-**Apps Municipales: Estrategia de Monopolio Local**
+**Apps municipales – Monopolio local**  
+Aprovechan su rol como canal oficial único en cada ciudad. Sin embargo, al no enfrentar competencia real ni contar con grandes presupuestos, suelen ofrecer productos limitados técnicamente y poco innovadores.  
 
-Las aplicaciones municipales aprovechan su posición como canal oficial único, eliminando competencia directa en su jurisdicción. Sin embargo, esta estrategia resulta en productos de baja calidad técnica debido a la ausencia de presión competitiva y limitaciones presupuestarias del sector público.
+---
 
-### Análisis de Fortalezas y Debilidades Competitivas
-**Fortalezas del Ecosistema Competitivo:**
-Las soluciones existentes han validado la demanda de mercado y educado a usuarios sobre la importancia del reporte ciudadano de residuos. Algunas han establecido relationships valiosos con stakeholders gubernamentales y académicos que podrían convertirse en partners estratégicos. La experiencia operativa acumulada por estos competidores proporciona lecciones valiosas sobre desafíos de implementación y escalabilidad.
+## Fortalezas y debilidades del ecosistema competitivo  
 
-**Debilidades Sistémicas del Mercado:**
-La fragmentación de soluciones crea fricción para usuarios que deben usar múltiples plataformas según su ubicación geográfica o tipo de problemática. Ningún competidor ha logrado crear efectos de red sostenibles que generen barreras de entrada significativas. La ausencia de modelos de monetización claros en muchos competidores indica oportunidades para modelos de negocio más robustos.
+**Fortalezas**  
+- Han validado que existe demanda ciudadana para reportar residuos.  
+- Han educado al público sobre la importancia del reporte y seguimiento.  
+- Algunos han generado relaciones valiosas con gobiernos y universidades que podrían ser aliados estratégicos para EcoTrack.  
+- Sus experiencias dejan aprendizajes sobre implementación y escalabilidad.  
 
-### Oportunidad de Posicionamiento para EcoTrack
-EcoTrack puede posicionarse como la "primera plataforma integral de gestión colaborativa de residuos" que une ciudadanos, empresas gestoras y datos de impacto en un ecosistema cohesivo. Esta diferenciación se basa en tres pilares competitivos únicos: tecnología de IA para clasificación automática que reduce costos operativos empresariales, gamificación efectiva que genera engagement ciudadano sostenible, y arquitectura cloud-native optimizada para mercados emergentes latinoamericanos.
+**Debilidades**  
+- La fragmentación obliga a los usuarios a usar distintas apps según su ciudad o problema.  
+- Ninguna plataforma ha creado efectos de red sostenibles que generen barreras de entrada sólidas.  
+- Varios competidores no tienen un modelo de monetización claro, lo que abre espacio para propuestas más robustas.  
 
-La estrategia competitiva óptima involucra capturar market share rápidamente en Colombia mediante superior experiencia de usuario y resultados medibles, establecer partnerships con empresas gestoras privadas que valoren innovación por encima de procesos burocráticos tradicionales, y construir barreras de entrada a través de efectos de red bidireccionales donde más ciudadanos atraen más empresas gestoras y viceversa.
+---
 
-**Ventaja Competitiva Sostenible**
+## Oportunidad de posicionamiento para EcoTrack  
+EcoTrack puede diferenciarse como la **primera plataforma integral de gestión colaborativa de residuos** que conecta ciudadanos, empresas y gobiernos en un mismo ecosistema.  
 
-EcoTrack puede desarrollar ventaja competitiva sostenible a través de la combinación única de especialización geográfica (conocimiento profundo de mercados latinoamericanos), integración tecnológica completa (IA + gamificación + gestión empresarial), y modelo de datos abierto que genera valor adicional para stakeholders gubernamentales y académicos sin comprometer la monetización empresarial principal.
+Sus tres pilares de diferenciación son:  
+1. **Inteligencia artificial** para clasificación automática de residuos, que reduce costos y mejora eficiencia.  
+2. **Gamificación efectiva** que motiva al ciudadano y asegura participación sostenida.  
+3. **Arquitectura cloud-native**, diseñada para mercados emergentes con limitaciones de conectividad y dispositivos de gama media.  
 
-# Producto
-## Descripción del Producto
-### ¿Qué es EcoTrack?
-EcoTrack es una plataforma digital integral compuesta por una aplicación móvil Android para ciudadanos y un panel web para empresas gestoras de residuos. La solución conecta la identificación ciudadana de residuos mal dispuestos con la operación de recolección empresarial mediante clasificación automática por inteligencia artificial y gamificación para incentivar participación sostenible.
+La estrategia de entrada es clara:  
+- Captar usuarios en Colombia con una experiencia superior y resultados medibles.  
+- Formar alianzas con empresas privadas de gestión de residuos que valoren la innovación sobre la burocracia.  
+- Construir barreras de entrada a través de un **efecto red bidireccional**: más ciudadanos atraen más empresas, y más empresas generan mejores respuestas que retienen a los ciudadanos.  
 
-### Para Quién Está Diseñada
-**Usuarios Primarios:** Ciudadanos urbanos colombianos de 18-40 años con smartphones Android que desean contribuir al mejoramiento de su entorno mediante reportes de residuos georreferenciados.
+---
 
-**Clientes Pagadores:** Empresas gestoras de residuos sólidos urbanos de 20-200 empleados operativos que requieren optimizar rutas de recolección, mejorar tiempos de respuesta y cumplir indicadores municipales de manera más eficiente.
+## Ventaja competitiva sostenible  
+EcoTrack puede sostener su ventaja en el tiempo gracias a:  
+- **Especialización geográfica:** conocimiento profundo de la realidad latinoamericana.  
+- **Integración tecnológica completa:** combinación única de IA, gamificación y gestión empresarial en una sola plataforma.  
+- **Modelo de datos abierto:** que aporta valor a gobiernos y universidades sin comprometer la monetización principal.  
 
-### Problema que Atiende
-Resuelve la desconexión entre ciudadanos que identifican residuos mal dispuestos y empresas gestoras que necesitan esta información para optimizar operaciones. El 52,2% de ciudadanos considera inapropiada la gestión actual de residuos, mientras las empresas operan reactivamente sin visibilidad de problemáticas en tiempo real, generando ineficiencias operativas del 30% en rutas de recolección.
+Este conjunto de factores le permite proyectarse como la plataforma de referencia en gestión colaborativa de residuos en la región.  
 
-### Funcionalidades Esenciales
-**Aplicación Móvil:**
 
-* Captura fotográfica con validación automática de calidad mínima (800x600px)
-* Geolocalización automática con precisión ±10 metros
-* Clasificación automática de residuos en tres categorías mediante modelo de IA
-* Sistema de gamificación con puntos, rankings y logros
-* Seguimiento en tiempo real del estado de reportes
-* Notificaciones push sobre actualizaciones de estado
 
-**Panel Web Empresarial:**
+# Producto  
 
-* Dashboard con reportes filtrados por ubicación, tipo y prioridad
-* Mapa interactivo con clustering de incidencias
-* Asignación de reportes a cuadrillas operativas
-* Actualización de estados con carga de evidencia fotográfica
-* Métricas operativas y reportes de rendimiento exportables
+## Descripción del producto  
 
-### Estado Actual (MVP - Fase 1)
-**Alcance Implementado:**
+### ¿Qué es EcoTrack?  
+EcoTrack es una plataforma digital integral que combina una aplicación móvil para Android y un panel web para empresas gestoras de residuos. La solución conecta a los ciudadanos que reportan residuos mal dispuestos con las empresas encargadas de recogerlos, usando **inteligencia artificial** para la clasificación automática y **gamificación** para incentivar la participación sostenida.  
 
-* Aplicación Android funcional con captura, geolocalización y envío básico
-* Modelo de IA entrenado con precisión del 85% para clasificación de residuos
-* Panel web básico para visualización y gestión de reportes
-* Infraestructura Firebase operativa para 10,000 usuarios concurrentes
-* Sistema básico de gamificación con puntos y ranking simple
+### Para quién está diseñada  
+- **Usuarios primarios:** Ciudadanos urbanos de Colombia entre 18 y 40 años con smartphones Android, interesados en contribuir a la limpieza de su entorno mediante reportes georreferenciados.  
+- **Clientes pagadores:** Empresas gestoras de residuos sólidos urbanos con 20 a 200 empleados operativos, que necesitan optimizar rutas, mejorar tiempos de respuesta y cumplir indicadores de gestión de manera más eficiente.  
 
-**Fuera del Alcance MVP:**
+### Problema que atiende  
+Actualmente existe una desconexión entre ciudadanos que identifican residuos mal dispuestos y empresas que necesitan esa información para actuar. El **52,2% de ciudadanos considera inadecuada la gestión actual de residuos**, mientras que las empresas suelen operar de forma reactiva y sin visibilidad en tiempo real, generando **ineficiencias del 30% en las rutas de recolección**.  
 
-* Optimización avanzada de rutas con algoritmos de machine learning
-* Integración con sistemas municipales y ERP empresariales existentes
-* Funcionalidades de inteligencia de negocio y analytics predictivos
-* Logros complejos, retos comunitarios y gamificación social avanzada
-* Soporte multiidioma y personalización cultural por región
-* APIs públicas para terceros y marketplace de servicios ambientales
+### Funcionalidades esenciales  
 
-### Requisitos Técnicos Críticos
+**Aplicación móvil**  
+- Captura fotográfica con validación de calidad mínima (800x600 px).  
+- Geolocalización automática con precisión ±10 metros.  
+- Clasificación de residuos en tres categorías mediante IA.  
+- Sistema de gamificación con puntos, logros y rankings.  
+- Seguimiento en tiempo real del estado de reportes.  
+- Notificaciones push con actualizaciones de estado.  
 
-**Integración obligatoria:** Firebase Authentication, Firestore, Firebase Storage, Firebase Cloud Messaging
+**Panel web empresarial**  
+- Dashboard con filtros por ubicación, tipo y prioridad.  
+- Mapa interactivo con clustering de incidencias.  
+- Asignación de reportes a cuadrillas en campo.  
+- Actualización de estados con evidencia fotográfica.  
+- Reportes de métricas operativas exportables.  
 
-**Dependencias externas:** Google Maps API para geocoding y visualización de mapas
+### Estado actual (MVP – Fase 1)  
 
-**Requisitos de performance:** Latencia <2s para carga de reportes, <5s para clasificación IA
+**Incluido en el MVP:**  
+- App Android funcional con captura, geolocalización y envío básico.  
+- Modelo de IA entrenado con **85% de precisión** para clasificación de residuos.  
+- Panel web básico para visualizar y gestionar reportes.  
+- Infraestructura Firebase capaz de manejar 10.000 usuarios concurrentes.  
+- Sistema de gamificación inicial con puntos y ranking simple.  
 
-**Infraestructura:** Google Cloud Platform con autoescalado para manejo de picos de tráfico
+**Fuera del alcance MVP:**  
+- Algoritmos avanzados de optimización de rutas.  
+- Integración con sistemas municipales o ERP empresariales.  
+- Funcionalidades de analytics predictivo e inteligencia de negocio.  
+- Gamificación social avanzada (retos comunitarios, logros complejos).  
+- Soporte multiidioma y personalización cultural.  
+- APIs públicas para terceros y marketplace ambiental.  
 
-**Seguridad:** Implementación de Security Rules de Firebase para control de acceso granular
+### Requisitos técnicos críticos  
+- **Integración obligatoria:** Firebase Authentication, Firestore, Firebase Storage, Firebase Cloud Messaging.  
+- **Dependencias externas:** Google Maps API para geocoding y visualización.  
+- **Performance:** <2s para carga de reportes, <5s para clasificación con IA.  
+- **Infraestructura:** Google Cloud Platform con autoescalado.  
+- **Seguridad:** Security Rules de Firebase para control de acceso granular.  
 
-## Propuesta de Valor
-### Beneficio Principal Medible
-EcoTrack reduce en 25% los costos operativos de empresas gestoras mediante optimización de rutas basada en reportes ciudadanos georreferenciados, mientras incrementa la participación ciudadana en gestión de residuos de 53,1% (nivel actual "regular") a 80% (nivel "activo") a través de gamificación efectiva y feedback inmediato sobre el impacto de sus reportes.
+---
 
-### Comparación con Método Actual
-**Situación Actual:** Las empresas gestoras operan con rutas predefinidas sin visibilidad en tiempo real de problemáticas específicas. Los ciudadanos reportan mediante llamadas telefónicas o redes sociales sin seguimiento ni retroalimentación, generando frustración y abandono de participación.
+## Propuesta de valor  
 
-**Con EcoTrack:** Las empresas reciben reportes clasificados automáticamente con ubicación precisa y prioridad asignada, permitiendo asignación inteligente de recursos. Los ciudadanos obtienen confirmación inmediata de recepción, seguimiento del progreso y reconocimiento por su contribución mediante sistema de puntos y rankings.
+### Beneficio principal medible  
+EcoTrack permite a las empresas reducir hasta un **25% sus costos operativos**, gracias a reportes ciudadanos que optimizan las rutas de recolección. Al mismo tiempo, aumenta la participación ciudadana en la gestión de residuos del **53,1% actual (“regular”) al 80% (“activa”)**, usando gamificación y retroalimentación inmediata sobre el impacto.  
 
-### Diferenciador Defendible
-**Combinación Única de Tecnologías:** EcoTrack es la única solución que integra clasificación automática mediante IA, gamificación comportamental y gestión empresarial en una plataforma cohesiva. Esta integración genera efectos de red bidireccionales donde más ciudadanos activos atraen más empresas gestoras, y mejor respuesta empresarial incentiva mayor participación ciudadana.
-Especialización en Mercados Emergentes: Arquitectura cloud-native optimizada para conectividad limitada, dispositivos Android de gama media-baja, y dinámicas sociales específicas de América Latina. Competidores internacionales no pueden replicar fácilmente esta especialización geográfica y cultural.
+### Comparación con el método actual  
+- **Situación actual:** Empresas operan con rutas predefinidas sin visibilidad en tiempo real. Los ciudadanos reportan por llamadas o redes sociales, sin seguimiento ni respuesta, lo que genera frustración y abandono.  
+- **Con EcoTrack:** Los reportes llegan clasificados automáticamente con ubicación y prioridad, lo que permite asignar recursos de manera inteligente. Los ciudadanos reciben confirmación inmediata, seguimiento y reconocimiento a través de rankings y puntos.  
 
-### Evidencia de Credibilidad
-**Validación Técnica:** Modelo de IA alcanza 85% de precisión en clasificación, comparable a soluciones enterprise de computer vision
+### Diferenciador defendible  
+- **Integración única:** EcoTrack combina IA, gamificación y gestión empresarial en una sola plataforma. Esto genera efectos de red: más ciudadanos atraen más empresas, y mejor respuesta empresarial atrae más usuarios.  
+- **Enfoque en mercados emergentes:** La arquitectura está optimizada para **conectividad limitada y dispositivos Android de gama media-baja**, adaptada a la realidad de América Latina. Este grado de especialización es difícil de replicar por competidores internacionales.  
 
-**Demanda de Mercado:** Estudios regionales confirman que 52,2% de ciudadanos considera inadecuada la gestión actual, validando necesidad del problema
+### Evidencia de credibilidad  
+- **Validación técnica:** El modelo de IA ya alcanza un **85% de precisión**, comparable a soluciones empresariales de computer vision.  
+- **Demanda del mercado:** El **52,2% de ciudadanos** considera inadecuada la gestión actual de residuos, confirmando la necesidad.  
+- **Viabilidad económica:** Empresas gestoras en Colombia manejan presupuestos de **$2-10 mil millones anuales**, con hasta un 35% destinado a costos operativos optimizables.  
+- **Adopción tecnológica:** Más del **73% de colombianos posee un smartphone**, con creciente adopción en todos los rangos de edad, lo que confirma la accesibilidad al mercado.  
 
-**Viabilidad Económica:** Empresas gestoras en Colombia manejan presupuestos de $2-10 mil millones anuales con 35% destinado a costos operativos optimizables
+### ¿Por qué elegir EcoTrack primero?  
+EcoTrack ofrece el único **ROI inmediato y medible**: reducción del 25% en costos en 6 meses y aumento de la participación ciudadana activa al 80%. Los competidores obligan a invertir en múltiples soluciones sin integración, mientras EcoTrack entrega un ecosistema completo en **30 días**, con soporte local en español y acompañamiento técnico cercano.  
 
-**Adopción Tecnológica:** 73% de colombianos compraron smartphone en 2016, con crecimiento del 19% en usuarios 45-70 años, confirmando accesibilidad del mercado objetivo
 
-### ¿Por Qué Elegir EcoTrack Primero?
-EcoTrack ofrece el único ROI cuantificable inmediato para empresas gestoras (reducción 25% costos operativos en 6 meses) combinado con engagement ciudadano medible (participación activa 80% vs 53% actual). Competidores requieren inversiones en múltiples soluciones separadas sin integración garantizada, mientras EcoTrack proporciona ecosistema completo con implementación en 30 días y soporte técnico local en español.
+## Ciclo de vida del producto  
 
-## Ciclo de Vida del Producto
-### Fase 1: Introducción (Meses 1-12)
-**Objetivos:** Validar product-market fit, alcanzar 5,000 usuarios activos mensuales, establecer 3 partnerships empresariales piloto en Medellín.
+### Fase 1: Introducción (Meses 1-12)  
+**Objetivos:** Validar el encaje producto-mercado, llegar a 5.000 usuarios activos mensuales y cerrar al menos 3 alianzas piloto con empresas gestoras en Medellín.  
 
-**Métricas Clave:**
+**Métricas clave:**  
+- Retención de usuarios a 30 días: >40%  
+- Tiempo promedio de resolución de reportes: <48 horas  
+- Precisión de la IA en clasificación: >85%  
+- Net Promoter Score (NPS) ciudadanos: >30  
 
-* Tasa de retención usuarios a 30 días: >40%
-* Tiempo promedio de resolución reportes: <48 horas
-* Precisión IA en clasificación: >85%
-* Net Promoter Score ciudadanos: >30
+**Criterios para pasar a Fase 2:** 500 reportes procesados al mes, tasa de resolución >70%, ingresos recurrentes de $5.000 USD mensuales y feedback positivo de las empresas piloto.  
 
-**Criterios de Paso a Fase 2:** 500 reportes procesados mensualmente, 70% tasa de resolución exitosa, $5,000 USD ingresos mensuales recurrentes, feedback positivo de empresas piloto.
+---
 
-### Fase 2: Crecimiento (Años 2-3)
-**Objetivos:** Expansión nacional a 4 ciudades principales, escalamiento a 25,000 usuarios activos, establecimiento de 15 partnerships empresariales.
+### Fase 2: Crecimiento (Años 2-3)  
+**Objetivos:** Expandirse a nivel nacional en las principales ciudades (Bogotá, Cali, Barranquilla y Medellín), alcanzar 25.000 usuarios activos y consolidar 15 partnerships empresariales.  
 
-**Métricas Clave:**
+**Métricas clave:**  
+- Ingresos recurrentes mensuales (MRR): $25.000 USD  
+- CAC (costo de adquisición de usuario ciudadano): <$2 USD  
+- Lifetime Value de empresas gestoras: >$15.000 USD  
+- Tiempo de implementación empresarial: <30 días  
 
-* Monthly Recurring Revenue: $25,000 USD
-* Customer Acquisition Cost ciudadanos: <$2 USD
-* Lifetime Value empresas gestoras: >$15,000 USD
-* Tiempo de implementación empresarial: <30 días
+**Criterios para pasar a Fase 3:** >2% de penetración en ciudades operativas, márgenes brutos >70% y churn rate empresarial <10% anual.  
 
-**Criterios de Paso a Fase 3:** Penetración >2% mercado objetivo en ciudades operativas, márgenes brutos >70%, churn rate empresarial <10% anual.
+---
 
-### Fase 3: Madurez (Años 4-5)
-**Objetivos:** Expansión regional (México, Chile), diversificación servicios, establecimiento como plataforma líder en gestión colaborativa de residuos.
+### Fase 3: Madurez (Años 4-5)  
+**Objetivos:** Expandirse regionalmente a México y Chile, diversificar servicios y consolidarse como la plataforma líder en gestión colaborativa de residuos en Latinoamérica.  
 
-**Métricas Clave:**
+**Métricas clave:**  
+- Revenue Run Rate: $2M USD anuales  
+- Market share en ciudades principales: >15%  
+- NPS empresarial: >50  
+- Recuperación del CAC: <12 meses  
 
-* Revenue Run Rate: $2M USD anuales
-* Market Share en ciudades principales: >15%
-* Enterprise NPS: >50
-* Tiempo de recuperación Customer Acquisition Cost: <12 meses
+---
 
-### Política de Actualizaciones y Soporte
-**Actualizaciones Aplicación Móvil:**
+### Política de actualizaciones y soporte  
 
-* Releases menores cada 4 semanas con mejoras incrementales
-* Releases mayores cada 6 meses con nuevas funcionalidades core
-* Hotfixes críticos dentro de 48 horas para issues de seguridad o performance
+**Aplicación móvil**  
+- Releases menores cada 4 semanas con mejoras incrementales.  
+- Releases mayores cada 6 meses con nuevas funcionalidades clave.  
+- Hotfixes críticos en <48 horas para incidencias de seguridad o rendimiento.  
 
-**Soporte Técnico:**
+**Soporte técnico**  
+- **Nivel 1:** Chat en vivo para ciudadanos, respuesta <2 horas.  
+- **Nivel 2:** Soporte dedicado para empresas gestoras, respuesta <4 horas.  
+- **Nivel 3:** Soporte especializado para integraciones, respuesta <24 horas.  
 
-* **Nivel 1:** Chat en vivo para ciudadanos, respuesta <2 horas
-* **Nivel 2:** Soporte dedicado para empresas gestoras, respuesta <4 horas
-* **Nivel 3:** Soporte técnico especializado para integraciones, respuesta <24 horas
+---
 
-### Riesgos de Obsolescencia y Estrategia de Evolución
-**Riesgos Identificados:**
+### Riesgos de obsolescencia y estrategia de evolución  
 
-* **Tecnológico:** Evolución de modelos de IA que superen significantly la precisión actual
-* **Regulatorio:** Cambios en normativas municipales de gestión de residuos que afecten operación
-* **Competitivo:** Entrada de players tecnológicos grandes con recursos superiores
-* **Mercado:** Consolidación del sector de empresas gestoras reduciendo número de clientes potenciales
+**Riesgos identificados:**  
+- **Tecnológico:** avances en modelos de IA que superen la precisión actual.  
+- **Regulatorio:** cambios en normativas municipales que afecten la operación.  
+- **Competitivo:** entrada de grandes players tecnológicos con mayores recursos.  
+- **Mercado:** consolidación de empresas gestoras que reduzca la base de clientes potenciales.  
 
-### Estrategia de Evolución:
+**Estrategia de evolución:**  
+- **Años 2-3:** migración a arquitectura de microservicios para mayor escalabilidad.  
+- **Años 3-4:** integración de IoT y blockchain para trazabilidad de residuos.  
+- **Años 4-5:** evolución hacia una plataforma de economía circular con marketplace de servicios ambientales.  
 
-* **Años 2-3:** Migración a arquitectura de microservicios para mayor flexibilidad y escalabilidad
-* **Años 3-4:** Incorporación de tecnologías emergentes (IoT, blockchain para trazabilidad)
-* **Años 4-5:** Evolución hacia plataforma de economía circular con marketplace de servicios ambientales
+---
 
-### Criterios de Retiro del Producto:
-Si después de 18 meses no se alcanzan métricas mínimas de tracción (1,000 usuarios activos mensuales, $10,000 MRR) o si costos de adquisición de cliente superan 3x el lifetime value por más de 12 meses consecutivos, se ejecutará plan de sunset con migración de datos a partners y devolución proporcional de pagos empresariales anticipados.
+### Criterios de retiro del producto  
+Si después de 18 meses no se logran las métricas mínimas de tracción (1.000 usuarios activos mensuales y $10.000 USD en MRR), o si el costo de adquisición de cliente supera 3 veces el lifetime value por más de 12 meses consecutivos, se activará un plan de cierre ordenado. Este incluirá migración de datos a partners estratégicos y devolución proporcional de pagos anticipados a empresas.  
+
+
 
 # Implementación
 ## Cronograma
