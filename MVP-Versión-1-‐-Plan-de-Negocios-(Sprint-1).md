@@ -765,14 +765,7 @@ Si después de 18 meses no se logran las métricas mínimas de tracción (1.000 
 - **Evidencia:** 
 - **Estado:** ☑
 
-**CP-04-02 | Rechazo por baja resolución (negativo)**  
-- **Precondición:** Igual que CP-04-01.  
-- **Pasos:** Forzar captura con resolución inferior (modo ahorro/zoom extremo).  
-- **Resultado esperado:** Mensaje “Resolución insuficiente (mín. 800×600)”; no permite continuar.  
-- **Evidencia:**  
-- **Estado:** ☑
-
-**CP-04-03 | Permisos de cámara denegados (negativo)**  
+**CP-04-02 | Permisos de cámara denegados (negativo)**  
 - **Pasos:** Denegar permiso; intentar capturar.  
 - **Resultado esperado:** Diálogo del sistema solicitando permiso; enlace a ajustes.  
 - **Evidencia:** Screenshot del diálogo.  
@@ -869,7 +862,7 @@ Si después de 18 meses no se logran las métricas mínimas de tracción (1.000 
 
 | HU | CP vinculados | Bugs abiertos | Bugs cerrados |
 |----|---------------|--------------|---------------|
-| HU-04 | CP-04-01, CP-04-02, CP-04-03 | BUG-04-01, … | … |
+| HU-04 | CP-04-01, CP-04-02 | BUG-04-01, … | … |
 | HU-05 | CP-05-01, CP-05-02 | BUG-05-01, … | … |
 | HU-08 | CP-08-01, CP-08-02 | BUG-08-01, … | … |
 | HU-09 | CP-09-01, CP-09-02 | BUG-09-01, … | … |
