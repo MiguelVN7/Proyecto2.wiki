@@ -762,13 +762,11 @@ Si después de 18 meses no se logran las métricas mínimas de tracción (1.000 
 - **Pasos:** Abrir “Nuevo reporte” → Tocar “Capturar foto” → Tomar foto.  
 - **Datos:** Foto en condiciones normales.  
 - **Resultado esperado:** Imagen guardada **≥ 800×600 px**; vista previa visible; botón “Continuar” habilitado.  
-- **Evidencia:** 
 - **Estado:** ☑
 
 **CP-04-02 | Permisos de cámara denegados (negativo)**  
 - **Pasos:** Denegar permiso; intentar capturar.  
-- **Resultado esperado:** Diálogo del sistema solicitando permiso; enlace a ajustes.  
-- **Evidencia:** Screenshot del diálogo.  
+- **Resultado esperado:** Diálogo del sistema solicitando permiso; enlace a ajustes.   
 - **Estado:** ☑
 
 ---
@@ -779,15 +777,12 @@ Si después de 18 meses no se logran las métricas mínimas de tracción (1.000 
 - **Precondición:** Permisos de ubicación “Mientras se usa la app”.  
 - **Pasos:** Abrir “Nuevo reporte” → Esperar adquisición de GPS.  
 - **Resultado esperado:** Coordenadas con **precisión ≤ ±20 m**; indicador “Ubicación lista”.  
-- **Evidencia:**  
 - **Estado:** ☑
 
 **CP-05-02 | Solicitud de permisos o modo manual (alterno)**  
 - **Pasos:** Permisos desactivados → intentar ubicar.  
 - **Resultado esperado:** Solicitud de permiso o habilitar **entrada manual** (mapa/pin o dirección).  
-- **Evidencia:**  
 - **Estado:** ☑
-
 
 ---
 
@@ -798,14 +793,12 @@ Si después de 18 meses no se logran las métricas mínimas de tracción (1.000 
 - **Pasos:** Tocar “Enviar”.  
 - **Resultado esperado:** **HTTP 200/201**; confirmación en la app con **código de reporte**; en backend (Firestore/API) un **único documento/payload** con {fotoURL, lat, lng, precisión, clasificación, timestamp, userId}.  
 - **Performance:** **Carga < 2 s**, **respuesta total < 5 s**.  
-- **Evidencia:** 
-- **Estado:** ☐
+- **Estado:** ☑
 
 **CP-08-02 | Validaciones faltantes (negativo)**  
 - **Pasos:** Intentar enviar sin foto o sin ubicación.  
 - **Resultado esperado:** Botón “Enviar” deshabilitado; mensajes de validación clara.  
-- **Evidencia:** 
-- **Estado:** ☐
+- **Estado:** ☑
 
 ---
 
@@ -846,10 +839,17 @@ Si después de 18 meses no se logran las métricas mínimas de tracción (1.000 
 ## Ejecución de pruebas y reporte de errores
 
 - **Evidencias requeridas por CP:**
-  - Capturas de pantalla / videos cortos (móvil y web).
-  - **Logs** de la app (Logcat) y del backend (Cloud Run/Firestore).
-  - Pruebas de API (colección Postman/Insomnia con respuesta 200/4xx/5xx).
-  - Registro en herramienta (test run con fecha, build, dispositivo, navegador).
+ 
+![IMG_0641](https://github.com/user-attachments/assets/c6d8bb68-2e31-43dc-8a10-84d52ff030b5)
+
+![IMG_0639](https://github.com/user-attachments/assets/15f367ff-6dd5-42aa-afe5-eade7679e21d)
+
+![IMG_0640](https://github.com/user-attachments/assets/a71dc433-3853-4144-8c80-d5d92c1049d7)
+
+![IMG_0638](https://github.com/user-attachments/assets/511a7593-05c2-4c74-a2c2-600f96e6a67a)
+
+![IMG_0642](https://github.com/user-attachments/assets/6db3f316-afab-426b-91f8-8633bfe9d547)
+
 
 - **Registro de bugs:**  
   - Todo hallazgo debe crearse como **bug** en la herramienta de gestión, **vinculado** al CP y HU correspondientes.  
