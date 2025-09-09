@@ -795,11 +795,6 @@ Si después de 18 meses no se logran las métricas mínimas de tracción (1.000 
 - **Performance:** **Carga < 2 s**, **respuesta total < 5 s**.  
 - **Estado:** ☑
 
-**CP-08-02 | Validaciones faltantes (negativo)**  
-- **Pasos:** Intentar enviar sin foto o sin ubicación.  
-- **Resultado esperado:** Botón “Enviar” deshabilitado; mensajes de validación clara.  
-- **Estado:** ☑
-
 ---
 
 ### HU-09 – Visualizar reportes asignados (panel empresa)
@@ -856,11 +851,14 @@ Si después de 18 meses no se logran las métricas mínimas de tracción (1.000 
 - **Registro de bugs:**  
 Al ir programando la aplicación, y realizando los casos de prueba descritos arriba, incurrimos en varios bugs, errores y problemas que dificultaron un poco la continuación del proyecto, pero que al final pudimos resolver adecuadamente. 
 
-1. En cuanto a la HU-5 de la obtención automática de la ubicación, acá también encontramos ciertos problemas, dependiendo de los servicios de ubicación que usaramos e, incluso, nos tocó ajustar la exactitud del gps para que cumnpliera con los criterios de aceptación. Sin embargo, pudimos resolver el problema al final.
+1. En cuanto a la HU-4 de la captura de fotografía, tuvimos varios obstáculos, ya que primero usabamos unas "bibliotecas" o dependencias que utilizaban la cámara nativa de Android, pero con una calidad muy mala y un "aspect ratio" raro que hacía que las imágenes se vieran distorsionadas. Sin embargo, ya luego procedimos a diseñar nuestra propia pantalla de cámara que solucionó todos los problemas que estabamos teniendo.
+
+
+2. En cuanto a la HU-5 de la obtención automática de la ubicación, acá también encontramos ciertos problemas, dependiendo de los servicios de ubicación que usaramos e, incluso, nos tocó ajustar la exactitud del gps para que cumnpliera con los criterios de aceptación. Sin embargo, pudimos resolver el problema al final.
 ![IMG_0245](https://github.com/user-attachments/assets/d379eda7-e3c1-4add-a29a-4cc7d845f425)
 
  
-2. En relación con la HU-8 del envío del reporte, tuvimos varios inconvenientes y problemas: primero, a pesar de que habíamos creado la base de datos y un servidor del backend, los reportes no estaban siendo enviados a la BD exitósamente. Tuvimos dos errores diferentes en este caso de prueba, pero ambos pudieron ser solucionados.
+3. En relación con la HU-8 del envío del reporte, tuvimos varios inconvenientes y problemas: primero, a pesar de que habíamos creado la base de datos y un servidor del backend, los reportes no estaban siendo enviados a la BD exitósamente. Tuvimos dos errores diferentes en este caso de prueba, pero ambos pudieron ser solucionados.
 ![IMG_0637](https://github.com/user-attachments/assets/f477be4e-6819-4fbd-b005-29ca5b168248)
 
 ![IMG_0273(2)](https://github.com/user-attachments/assets/e133ed35-d0a9-49de-9f33-0a391fc948d3)
