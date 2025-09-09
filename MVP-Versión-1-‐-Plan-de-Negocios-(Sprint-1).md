@@ -852,9 +852,11 @@ Si después de 18 meses no se logran las métricas mínimas de tracción (1.000 
 
 
 - **Registro de bugs:**  
-  - Todo hallazgo debe crearse como **bug** en la herramienta de gestión, **vinculado** al CP y HU correspondientes.  
-  - Campos mínimos: **Resumen, Pasos, Resultado esperado/obtenido, Severidad, Evidencias, Ambiente**.
-  - Los bugs bloqueantes de criterios del sprint deben etiquetarse **Blocker** y tener **SLA ≤ 48 h**.
+Al ir programando la aplicación, y realizando los casos de prueba descritos arriba, incurrimos en varios bugs, errores y problemas que dificultaron un poco la continuación del proyecto, pero que al final pudimos resolver adecuadamente. 
+
+1. En relación con la HU-8 del envío del reporte, tuvimos varios inconvenientes y problemas: primero, a pesar de que habíamos creado la base de datos y un servidor del backend, los reportes no estaban siendo enviados a la BD exitósamente.
+![IMG_0637](https://github.com/user-attachments/assets/f477be4e-6819-4fbd-b005-29ca5b168248)
+
 
 ---
 
