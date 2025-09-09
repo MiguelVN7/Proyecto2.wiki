@@ -869,4 +869,7 @@ Al ir programando la aplicación, y realizando los casos de prueba descritos arr
 
 ---
 
+# Estándar de Nombramiento
+## Dart Official Style Guide
+Se encuentra en el siguiente enlace: https://dart.dev/effective-dart/style
 
