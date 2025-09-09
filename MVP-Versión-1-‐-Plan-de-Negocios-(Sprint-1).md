@@ -844,6 +844,8 @@ Si después de 18 meses no se logran las métricas mínimas de tracción (1.000 
 
 ![IMG_0639](https://github.com/user-attachments/assets/15f367ff-6dd5-42aa-afe5-eade7679e21d)
 
+![IMG_0245](https://github.com/user-attachments/assets/844a9117-f95a-4107-a05e-ce5cb3284faf)
+
 ![IMG_0640](https://github.com/user-attachments/assets/a71dc433-3853-4144-8c80-d5d92c1049d7)
 
 ![IMG_0638](https://github.com/user-attachments/assets/511a7593-05c2-4c74-a2c2-600f96e6a67a)
@@ -854,20 +856,17 @@ Si después de 18 meses no se logran las métricas mínimas de tracción (1.000 
 - **Registro de bugs:**  
 Al ir programando la aplicación, y realizando los casos de prueba descritos arriba, incurrimos en varios bugs, errores y problemas que dificultaron un poco la continuación del proyecto, pero que al final pudimos resolver adecuadamente. 
 
-1. En relación con la HU-8 del envío del reporte, tuvimos varios inconvenientes y problemas: primero, a pesar de que habíamos creado la base de datos y un servidor del backend, los reportes no estaban siendo enviados a la BD exitósamente.
+1. En cuanto a la HU-5 de la obtención automática de la ubicación, acá también encontramos ciertos problemas, dependiendo de los servicios de ubicación que usaramos e, incluso, nos tocó ajustar la exactitud del gps para que cumnpliera con los criterios de aceptación. Sin embargo, pudimos resolver el problema al final.
+![IMG_0245](https://github.com/user-attachments/assets/d379eda7-e3c1-4add-a29a-4cc7d845f425)
+
+ 
+2. En relación con la HU-8 del envío del reporte, tuvimos varios inconvenientes y problemas: primero, a pesar de que habíamos creado la base de datos y un servidor del backend, los reportes no estaban siendo enviados a la BD exitósamente. Tuvimos dos errores diferentes en este caso de prueba, pero ambos pudieron ser solucionados.
 ![IMG_0637](https://github.com/user-attachments/assets/f477be4e-6819-4fbd-b005-29ca5b168248)
+
+![IMG_0273(2)](https://github.com/user-attachments/assets/e133ed35-d0a9-49de-9f33-0a391fc948d3)
+
 
 
 ---
-
-## Conexión HU–CP–Errores (trazabilidad)
-
-| HU | CP vinculados | Bugs abiertos | Bugs cerrados |
-|----|---------------|--------------|---------------|
-| HU-04 | CP-04-01, CP-04-02 | BUG-04-01, … | … |
-| HU-05 | CP-05-01, CP-05-02 | BUG-05-01, … | … |
-| HU-08 | CP-08-01, CP-08-02 | BUG-08-01, … | … |
-| HU-09 | CP-09-01, CP-09-02 | BUG-09-01, … | … |
-| HU-10 | CP-10-01, CP-10-02 | BUG-10-01, … | … |
 
 
