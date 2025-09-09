@@ -839,6 +839,8 @@ Si después de 18 meses no se logran las métricas mínimas de tracción (1.000 
 
 ![IMG_0639](https://github.com/user-attachments/assets/15f367ff-6dd5-42aa-afe5-eade7679e21d)
 
+![IMG_0290(1)](https://github.com/user-attachments/assets/0d9b491c-9a0c-4309-ba8c-fbd3f7f66ddb)
+
 ![IMG_0245](https://github.com/user-attachments/assets/844a9117-f95a-4107-a05e-ce5cb3284faf)
 
 ![IMG_0640](https://github.com/user-attachments/assets/a71dc433-3853-4144-8c80-d5d92c1049d7)
