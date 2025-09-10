@@ -951,3 +951,6 @@ Gracias a esta estrategia, el equipo logra:
 - **Escalabilidad y mantenibilidad** a largo plazo, incluso con la incorporación de nuevos desarrolladores.  
 
 En resumen, el análisis estático en EcoTrack no solo cumple con requisitos académicos y técnicos, sino que también aporta un **valor real al ciclo de vida del software**, reduciendo deuda técnica y mejorando la colaboración del equipo.
+
+# Estrategia de Branching
+Utilizamos una especie de modificación o versión alternativa del Git Branching. En donde tenemos una rama Main, una rama Dev y una rama para cada uno de los miembros del equipo: Juan Esteban, Juan Ignacio y Miguel. La idea de esta estrategia es que cada uno de los miembros del equipo trabaje en su rama desarrollando las HU que tiene asignadas; luego, una vez terminen su parte, deben hacer el merge desde la rama dev, donde la idea es que esté todo lo que se haga termine en la dev para poder probar todas las funcionalidades desde ahí; ya, una vez se hayan resuelto todos los errores y se tenga todo listo, se pasa a la rama main.
