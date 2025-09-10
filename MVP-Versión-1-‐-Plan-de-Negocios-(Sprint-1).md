@@ -894,3 +894,60 @@ Usar un estilo reconocido incrementa la profesionalidad del proyecto y facilita 
 
 En conclusión, adoptar el estándar de nombramiento oficial de Dart no solo mejora la calidad técnica del código, sino que también fortalece la colaboración, la escalabilidad y la sostenibilidad del proyecto a largo plazo.
 
+
+# Análisis estático de código — EcoTrack
+
+## 1) Herramientas utilizadas
+
+- **flutter_lints**  
+  Conjunto oficial de reglas de estilo mantenido por Google/Flutter. Aplica convenciones de **Effective Dart** y asegura consistencia en nombres, documentación y buenas prácticas.
+
+- **dart analyze / flutter analyze**  
+  Motor de análisis estático incluido en Dart y Flutter. Detecta errores de compilación, warnings y posibles problemas antes de ejecutar la aplicación.
+
+- **dart format**  
+  Formateador oficial que asegura un estilo uniforme en todo el proyecto (indentación, saltos de línea, longitud de línea). Se integra con los IDEs y evita discusiones sobre formato en los PRs.
+
+- **dart fix / flutter fix**  
+  Herramienta de corrección automática que aplica sugerencias del analizador y facilita migraciones de API. Reduce trabajo manual y acelera la adopción de nuevas prácticas.
+
+- **import_sorter**  
+  Organiza automáticamente las declaraciones `import` por tipo (dart, package, relative) y elimina duplicados. Esto mantiene los archivos ordenados y facilita la lectura del código.
+
+- **dart_code_metrics (DCM)**  
+  Proporciona métricas avanzadas de calidad (complejidad ciclomática, mantenibilidad, anidamiento, parámetros por método). Genera reportes HTML que ayudan a identificar *hotspots* y a priorizar refactors.
+
+---
+
+## 2) Justificación de las herramientas
+
+- **flutter_lints + dart analyze**:  
+  Elegimos estas herramientas porque son el **estándar oficial** de la comunidad Flutter/Dart. Su mantenimiento directo por parte de Google asegura compatibilidad a largo plazo y actualizaciones alineadas con nuevas versiones del SDK. Además, aplican reglas de estilo claras (naming, documentación, const correctness), lo que facilita que el código sea consistente y entendible por cualquier desarrollador que se incorpore al equipo.
+
+- **dart format + import_sorter**:  
+  Estas herramientas garantizan **consistencia visual y estructural** en el código. Un formateo automático elimina la necesidad de discusiones subjetivas sobre estilo en los *code reviews* y acelera el flujo de trabajo. Import Sorter, en particular, resuelve un problema común en equipos grandes: mantener los imports ordenados y libres de duplicados.
+
+- **dart fix**:  
+  Su valor está en la **automatización de correcciones**. En lugar de perder tiempo resolviendo manualmente advertencias y sugerencias, `dart fix` aplica cambios de forma segura y validada por la comunidad. Esto incrementa la productividad y reduce errores humanos.
+
+- **dart_code_metrics**:  
+  Complementa el análisis tradicional al proporcionar **indicadores cuantitativos** de la calidad del código. Estas métricas permiten anticipar problemas de mantenibilidad y complejidad, facilitando la toma de decisiones informadas en refactors. Elegimos DCM sobre alternativas como SonarQube o CodeClimate porque es **ligera, fácil de integrar** y está orientada al ecosistema Dart/Flutter.
+
+En conjunto, estas herramientas no solo aseguran que el código compile sin errores, sino que además **mantienen altos estándares de calidad, legibilidad y mantenibilidad**, contribuyendo a la escalabilidad del proyecto y a la eficiencia del equipo.
+
+---
+
+## 3) Resumen ejecutivo
+
+EcoTrack implementa un sistema integral de **análisis estático de código** que combina herramientas oficiales y de la comunidad Flutter/Dart. El objetivo es garantizar que nuestro código sea **consistente, seguro, mantenible y alineado con las mejores prácticas**.  
+
+El sistema se apoya en `flutter_lints` y `dart analyze` para aplicar estándares oficiales, complementados por `dart format`, `dart fix` e `import_sorter` para mantener un estilo uniforme y aplicar correcciones automáticas. Además, `dart_code_metrics` nos permite monitorear métricas de calidad y complejidad, generando reportes visuales que facilitan la toma de decisiones técnicas.  
+
+Gracias a esta estrategia, el equipo logra:  
+- **Código legible y homogéneo**, independientemente del autor.  
+- **Prevención temprana de errores** antes de llegar a producción.  
+- **Productividad mejorada** al automatizar formato y correcciones.  
+- **Visibilidad de calidad** mediante métricas y reportes.  
+- **Escalabilidad y mantenibilidad** a largo plazo, incluso con la incorporación de nuevos desarrolladores.  
+
+En resumen, el análisis estático en EcoTrack no solo cumple con requisitos académicos y técnicos, sino que también aporta un **valor real al ciclo de vida del software**, reduciendo deuda técnica y mejorando la colaboración del equipo.
