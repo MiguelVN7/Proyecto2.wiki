@@ -873,3 +873,24 @@ Al ir programando la aplicación, y realizando los casos de prueba descritos arr
 ## Dart Official Style Guide
 Se encuentra en el siguiente enlace: https://dart.dev/effective-dart/style
 
+### Justificación del uso del estándar de nombramiento oficial de Dart
+
+En el desarrollo de este proyecto con Flutter y Dart se adoptó el estándar de nombramiento oficial definido en la guía de estilo de Dart. Esta decisión se justifica en los siguientes aspectos:
+
+- **Consistencia y legibilidad:**
+Seguir un estándar unificado garantiza que todas las clases, variables, métodos y constantes mantengan una nomenclatura clara y predecible. Esto facilita la lectura del código, su comprensión y el trabajo colaborativo entre desarrolladores.
+
+- **Buenas prácticas recomendadas por la comunidad:**
+El estándar de Dart es el mismo que se aplica en los paquetes oficiales de Flutter y en la mayoría de librerías de la comunidad. Adoptarlo asegura que el proyecto esté alineado con las prácticas reconocidas y probadas en la industria.
+
+- **Mantenibilidad y escalabilidad:**
+Un código con nombres consistentes es más fácil de mantener y refactorizar. Además, en proyectos grandes o en equipos con múltiples integrantes, este estándar evita confusiones y errores derivados de estilos de nombramiento dispares.
+
+- **Compatibilidad con herramientas y análisis estático:**
+Herramientas como dart analyze y linters automáticos ya están diseñados para evaluar el cumplimiento del estilo oficial. Seguir el estándar permite detectar problemas de manera temprana y mantener la calidad del código.
+
+- **Profesionalismo y documentación:**
+Usar un estilo reconocido incrementa la profesionalidad del proyecto y facilita la documentación, ya que los ejemplos en guías y tutoriales oficiales utilizan las mismas convenciones.
+
+En conclusión, adoptar el estándar de nombramiento oficial de Dart no solo mejora la calidad técnica del código, sino que también fortalece la colaboración, la escalabilidad y la sostenibilidad del proyecto a largo plazo.
+
