@@ -20,6 +20,9 @@ Posicionar a **EcoTrack** como la aplicación líder en gestión inteligente de 
    - Convenios con **empresas gestoras de residuos** para fortalecer la confiabilidad del servicio.  
    - Colaboración con **alcaldías, entes ambientales y ONG** para integrar EcoTrack en programas de sostenibilidad locales.  
    - Participación en **ferias de innovación, medio ambiente y emprendimiento** para posicionar la marca ante instituciones y potenciales clientes B2B. 
+
+### Presupuesto Estimado (12 meses)
+
 | Concepto                                   | Monto (USD) |
 |--------------------------------------------|-------------|
 | Publicidad digital (Meta Ads + TikTok Ads) | 6,000       |
@@ -27,11 +30,6 @@ Posicionar a **EcoTrack** como la aplicación líder en gestión inteligente de 
 | Producción de contenido (videos, diseños, reels) | 2,500  |
 | Eventos comunitarios y educativos          | 2,500       |
 | **Total**                                  | **14,000**  |
-
-
-</div></div>
-<hr data-start="2393" data-end="2396">
-<h2 data-start="2398" data-end="2430"></h2>
 
 
 ### Ventas y Distribución
