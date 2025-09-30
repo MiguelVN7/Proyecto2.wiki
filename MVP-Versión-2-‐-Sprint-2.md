@@ -106,13 +106,21 @@ Estos KPIs permiten al equipo evaluar de manera continua el éxito de las accion
 - Precios competitivos frente a consultorías tradicionales, con el valor agregado de **automatización, datos en tiempo real y reducción de costos operativos**.  
 
 
+---
 
 ## Finanzas
 ### Presupuesto Pre-operación
+---
 ### Presupuesto de la Operación
+---
 ### Primer Año de Operación
+---
 ### Balance y Punto de Equilibrio
 
+---
+
 # Protocolo de Pruebas de Usabilidad (Planeación)
+
+---
 
 # Pruebas Automáticas de Software
