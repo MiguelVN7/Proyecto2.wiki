@@ -21,7 +21,7 @@ Posicionar a **EcoTrack** como la aplicación líder en gestión inteligente de 
    - Colaboración con **alcaldías, entes ambientales y ONG** para integrar EcoTrack en programas de sostenibilidad locales.  
    - Participación en **ferias de innovación, medio ambiente y emprendimiento** para posicionar la marca ante instituciones y potenciales clientes B2B. 
 
-### Presupuesto Estimado (12 meses)
+**Presupuesto Estimado (12 meses):**
 
 | Concepto                                   | Monto (USD) |
 |--------------------------------------------|-------------|
@@ -48,6 +48,22 @@ Posicionar a **EcoTrack** como la aplicación líder en gestión inteligente de 
 
 
 ### Estrategia de Precios
+**Usuarios finales (ciudadanos):**  
+- **Gratis.** Modelo freemium que fomenta la participación masiva y genera datos para empresas y entes ambientales.  
+
+**Empresas y entidades (B2B):**  
+
+| Plan           | Precio (USD/mes) | Características principales                                      |
+|----------------|------------------|------------------------------------------------------------------|
+| **Básico**     | 49               | Panel de métricas básicas, reportes estándar.                    |
+| **Pro**        | 149              | Reportes avanzados, alertas automáticas, soporte prioritario.    |
+| **Enterprise** | 499              | Integraciones personalizadas, acceso API, consultoría ambiental, soporte dedicado. |
+
+**Justificación de precios:**  
+- El modelo freemium crea masa crítica de usuarios y promueve la adopción ciudadana.  
+- Los planes B2B están alineados con la disposición de pago de empresas medianas y grandes que buscan soluciones sostenibles y tecnológicas.  
+- Precios competitivos frente a consultorías tradicionales, con el valor agregado de **automatización, datos en tiempo real y reducción de costos operativos**.  
+
 
 Trabaje esta sección imaginando alguna estrategia de marketing que permita dar a
 conocer el producto y servicio, acercándose al público objetivo. Considere, en el
