@@ -31,6 +31,8 @@ Posicionar a **EcoTrack** como la aplicación líder en gestión inteligente de 
 | Eventos comunitarios y educativos          | 2,500       |
 | **Total**                                  | **14,000**  |
 
+---
+
 ### Segmentación de Mercado (Público Objetivo) 
 
 Para asegurar que EcoTrack se acerque efectivamente a su público objetivo, se han definido segmentos específicos tanto en el ámbito B2C como en el B2B:  
@@ -69,6 +71,7 @@ Para medir el impacto de las estrategias de marketing y ventas, se establecen in
 **Justificación:**  
 Estos KPIs permiten al equipo evaluar de manera continua el éxito de las acciones de marketing y ventas, facilitando ajustes estratégicos y garantizando que el presupuesto invertido en publicidad y promoción tenga un retorno medible.  
 
+---
 
 ### Ventas y Distribución
 **Modelo de distribución:**  
@@ -102,10 +105,6 @@ Estos KPIs permiten al equipo evaluar de manera continua el éxito de las accion
 - Los planes B2B están alineados con la disposición de pago de empresas medianas y grandes que buscan soluciones sostenibles y tecnológicas.  
 - Precios competitivos frente a consultorías tradicionales, con el valor agregado de **automatización, datos en tiempo real y reducción de costos operativos**.  
 
-
-Trabaje esta sección imaginando alguna estrategia de marketing que permita dar a
-conocer el producto y servicio, acercándose al público objetivo. Considere, en el
-presupuesto de la sección de Finanzas, los costos proyectados de estos servicios.
 
 
 ## Finanzas
