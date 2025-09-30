@@ -31,6 +31,44 @@ Posicionar a **EcoTrack** como la aplicación líder en gestión inteligente de 
 | Eventos comunitarios y educativos          | 2,500       |
 | **Total**                                  | **14,000**  |
 
+### Segmentación de Mercado (Público Objetivo) 
+
+Para asegurar que EcoTrack se acerque efectivamente a su público objetivo, se han definido segmentos específicos tanto en el ámbito B2C como en el B2B:  
+
+**1. Usuarios Finales (B2C)** 
+- **Jóvenes eco-conscientes (18–30 años):** estudiantes universitarios y profesionales jóvenes en Medellín, con alta actividad en redes sociales y disposición a usar aplicaciones móviles.  
+- **Hogares urbanos (30–50 años):** familias preocupadas por la gestión de residuos y el cuidado ambiental en barrios residenciales.  
+- **Comunidades educativas:** colegios y universidades que promueven proyectos de sostenibilidad y buscan herramientas digitales de apoyo.  
+
+**2. Empresas y Entidades (B2B)**  
+- **Empresas medianas y grandes de Medellín:** con programas de sostenibilidad que requieren métricas para sus reportes ESG.  
+- **Empresas gestoras de residuos:** interesadas en optimizar la recolección y el seguimiento de reportes ciudadanos.  
+- **Entidades gubernamentales y ONG ambientales:** que buscan soluciones tecnológicas para implementar políticas de gestión sostenible.  
+
+**Justificación:**  
+Esta segmentación permite diseñar campañas de marketing diferenciadas: contenido atractivo y gamificado para jóvenes, talleres y retos para instituciones educativas, y propuestas de valor con indicadores claros para empresas y entidades.  
+
+---
+
+### KPIs de Marketing y Ventas  
+
+Para medir el impacto de las estrategias de marketing y ventas, se establecen indicadores clave de desempeño (KPIs) bajo el enfoque SMART (específicos, medibles, alcanzables, relevantes y con tiempo definido).  
+
+**Marketing (B2C)** 
+- **Descargas de la app:** 5,000 en el primer año.  
+- **Usuarios activos mensuales (MAU):** alcanzar 2,000 al final del primer año.  
+- **Engagement en campañas digitales:** CTR promedio ≥ 3% en anuncios pagados.  
+- **Participación en retos comunitarios:** mínimo 500 usuarios por reto trimestral.  
+
+**Ventas (B2B)**  
+- **Leads generados:** 100 empresas contactadas durante el primer año.  
+- **Conversiones a clientes:** mínimo 10 contratos B2B en el primer año.  
+- **Retención de clientes:** ≥ 80% de renovación de suscripción en el segundo año.  
+- **Ingresos recurrentes mensuales (MRR):** USD $5,000 al final del primer año.  
+
+**Justificación:**  
+Estos KPIs permiten al equipo evaluar de manera continua el éxito de las acciones de marketing y ventas, facilitando ajustes estratégicos y garantizando que el presupuesto invertido en publicidad y promoción tenga un retorno medible.  
+
 
 ### Ventas y Distribución
 **Modelo de distribución:**  
