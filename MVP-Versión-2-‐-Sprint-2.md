@@ -110,8 +110,75 @@ Estos KPIs permiten al equipo evaluar de manera continua el éxito de las accion
 
 ## Finanzas
 ### Presupuesto Pre-operación
+
+| RUBROS                                   | FUENTES - Propio (equipo emprendedor) | FUENTES - Otras fuentes (inversionistas, convocatorias, etc.) | TOTAL (USD) |
+|------------------------------------------|---------------------------------------|--------------------------------------------------------------|-------------|
+| **PERSONAL**                             | 10,000 (tiempo equipo fundador)        | 15,000 (semilleros, convocatorias, pasantías)                | 25,000      |
+| **EQUIPOS**                              | 2,000 (laptops y celulares propios)    | 3,000 (servidor pruebas, equipos adicionales)                | 5,000       |
+| **SOFTWARE**                             | 1,000 (suscripciones iniciales, IDE)   | 2,000 (Google Cloud, Firebase, FastAPI hosting)              | 3,000       |
+| **MATERIALES**                           | 500 (material de oficina, promocional) | 1,000 (merchandising para pilotos y eventos)                 | 1,500       |
+| **SALIDAS DE CAMPO**                     | 500 (validación en Medellín)           | 1,000 (alianzas con gestores de residuos)                    | 1,500       |
+| **MATERIAL BIBLIOGRÁFICO**               | 300 (manuales, cursos online)          | 200 (suscripción a bases de datos técnicas)                  | 500         |
+| **PUBLICACIONES, PATENTES O REGISTRO**   | 0                                      | 2,500 (registro de marca y patente de software)              | 2,500       |
+| **SERVICIOS TÉCNICOS**                   | 0                                      | 4,000 (diseño UX/UI, asesorías legales y contables)          | 4,000       |
+| **VIAJES**                               | 500 (traslados locales)                | 1,000 (participación en ferias nacionales)                   | 1,500       |
+| **TOTAL**                                | **14,800**                             | **29,700**                                                   | **44,500**  |
+
+**Explicación Breve:**
+- **Personal:** valor del tiempo de los fundadores (equipo técnico y de negocio) + apoyo externo inicial.
+
+- **Equipos:** laptops, celulares de prueba, servidores de staging.
+
+- **Software:** suscripciones de Google Cloud, Firebase, FastAPI + licencias básicas.
+
+- **Materiales:** papelería, material de marketing para el piloto.
+
+- **Salidas de campo:** validación de la app en comunidades y con gestores de residuos.
+
+- **Material bibliográfico:** capacitaciones, manuales y recursos de investigación.
+
+- **Publicaciones/patentes:** registro de marca EcoTrack y posible protección de software.
+
+- **Servicios técnicos:** diseño UI/UX profesional, asesoría legal y contable para formalización.
+
+- **Viajes:** movilidad para validación y participación en ferias o eventos.
+
 ---
 ### Presupuesto de la Operación
+**Costos Fijos (mensuales):**  
+Costos que se mantienen estables independientemente del número de usuarios o clientes.  
+
+| Rubro                          | Valor mensual (USD) |
+|--------------------------------|----------------------|
+| Sueldos equipo técnico (1 dev + 1 soporte) | 4,000 |
+| Alquiler de oficina / coworking | 800 |
+| Servicios en la nube (Google Cloud, Firebase, almacenamiento IA) | 1,500 |
+| Marketing digital base (campañas de retención y awareness) | 1,000 |
+| Contabilidad, asesoría legal y administrativa | 700 |
+| Internet, utilidades y papelería | 300 |
+| **Total Costos Fijos** | **8,300** |
+
+---
+
+**Costos Variables (por usuario o cliente)  **
+Costos asociados directamente al uso del sistema y al crecimiento en usuarios o clientes.  
+
+| Rubro                          | Valor por unidad/cliente (USD) |
+|--------------------------------|--------------------------------|
+| Procesamiento IA por reporte (API TensorFlow/PyTorch en nube) | 0.10 por reporte |
+| Mensajería push (Firebase Cloud Messaging, SMS/Email) | 0.02 por usuario activo/mes |
+| Soporte técnico por empresa B2B | 20 por cliente/mes |
+| Material de fidelización (premios, gamificación) | 0.50 por usuario activo/mes |
+| **Total estimado por usuario B2C** | **~0.62/usuario** |
+| **Total estimado por cliente B2B** | **20/cliente + consumo adicional** |
+
+---
+
+**Notas: ** 
+- **Costos fijos** reflejan la infraestructura mínima para mantener la app operativa con capacidad para crecer hasta 10,000 usuarios activos.  
+- **Costos variables** escalan con la actividad: cada reporte ciudadano implica procesamiento IA y almacenamiento adicional.  
+- Este desglose permitirá calcular el **punto de equilibrio**: el número mínimo de usuarios B2B y B2C necesarios para cubrir los costos fijos mensuales.  
+
 ---
 ### Primer Año de Operación
 ---
