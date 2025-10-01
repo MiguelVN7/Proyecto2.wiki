@@ -160,7 +160,7 @@ Costos que se mantienen estables independientemente del número de usuarios o cl
 
 ---
 
-**Costos Variables (por usuario o cliente)  **
+**Costos Variables (por usuario o cliente):**
 Costos asociados directamente al uso del sistema y al crecimiento en usuarios o clientes.  
 
 | Rubro                          | Valor por unidad/cliente (USD) |
@@ -174,7 +174,7 @@ Costos asociados directamente al uso del sistema y al crecimiento en usuarios o 
 
 ---
 
-**Notas: ** 
+**Notas:** 
 - **Costos fijos** reflejan la infraestructura mínima para mantener la app operativa con capacidad para crecer hasta 10,000 usuarios activos.  
 - **Costos variables** escalan con la actividad: cada reporte ciudadano implica procesamiento IA y almacenamiento adicional.  
 - Este desglose permitirá calcular el **punto de equilibrio**: el número mínimo de usuarios B2B y B2C necesarios para cubrir los costos fijos mensuales.  
