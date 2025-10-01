@@ -181,6 +181,43 @@ Costos asociados directamente al uso del sistema y al crecimiento en usuarios o 
 
 ---
 ### Primer Año de Operación
+**Tipo de producto o servicio a ofrecer y valor de venta:**  
+
+| Producto o Servicio                 | Valor por Unidad o Cliente (USD/mes) |
+|-------------------------------------|--------------------------------------|
+| Suscripción Básica B2B              | 49                                   |
+| Suscripción Pro B2B                 | 149                                  |
+| Suscripción Enterprise B2B          | 499                                  |
+
+**Nota:** Los usuarios B2C acceden gratuitamente al servicio. Su valor se mide en términos de crecimiento de base de datos y generación de reportes, que son el insumo de valor para las empresas.  
+
+---
+
+**Proyección Primer Año (12 meses):**  
+
+| Mes | Clientes B2B estimados | Ingresos (USD) | Egresos (USD) | Total (USD) |
+|-----|-------------------------|----------------|---------------|-------------|
+| 1   | 2 (1 Básico, 1 Pro)     | 198            | 8,300         | -8,102      |
+| 2   | 3 (1 Básico, 2 Pro)     | 347            | 8,300         | -7,953      |
+| 3   | 5 (2 Básico, 2 Pro, 1 Enterprise) | 895  | 8,300         | -7,405      |
+| 4   | 6 (2 Básico, 3 Pro, 1 Enterprise) | 1,044 | 8,300         | -7,256      |
+| 5   | 8 (2 Básico, 4 Pro, 2 Enterprise) | 1,542 | 8,300         | -6,758      |
+| 6   | 10 (3 Básico, 5 Pro, 2 Enterprise)| 1,740 | 8,300         | -6,560      |
+| 7   | 12 (3 Básico, 6 Pro, 3 Enterprise)| 2,238 | 8,300         | -6,062      |
+| 8   | 14 (4 Básico, 7 Pro, 3 Enterprise)| 2,536 | 8,300         | -5,764      |
+| 9   | 16 (4 Básico, 8 Pro, 4 Enterprise)| 3,084 | 8,300         | -5,216      |
+| 10  | 18 (5 Básico, 9 Pro, 4 Enterprise)| 3,382 | 8,300         | -4,918      |
+| 11  | 20 (5 Básico, 10 Pro, 5 Enterprise)| 3,980| 8,300         | -4,320      |
+| 12  | 24 (6 Básico, 12 Pro, 6 Enterprise)| 4,776| 8,300         | -3,524      |
+
+---
+
+**Observaciones:**  
+- La operación inicia con pérdidas, ya que los **costos fijos (USD 8,300)** superan los ingresos iniciales.  
+- El crecimiento progresivo de clientes B2B reduce las pérdidas mensuales.  
+- El **punto de equilibrio** se alcanzaría hacia el segundo año, cuando se logren entre **50–55 clientes B2B activos** (mezcla de planes).  
+- Mientras tanto, el valor real en el primer año está en la **adquisición de usuarios B2C gratuitos**, que generan reportes y hacen atractivo el producto para los clientes de pago.  
+
 ---
 ### Balance y Punto de Equilibrio
 
