@@ -225,6 +225,30 @@ Costos asociados directamente al uso del sistema y al crecimiento en usuarios o 
 ---
 ### Balance y Punto de Equilibrio
 
+**Resumen anual:**
+- **Ingresos totales (Año 1):** USD 25,762  
+- **Egresos totales (Año 1):** USD 99,600  
+- **Resultado neto anual:** USD -73,838  
+
+La proyección muestra que EcoTrack, en su primer año de operación, funcionará en pérdidas operativas, lo cual es esperado en startups tecnológicas que requieren inversión inicial para alcanzar masa crítica de usuarios y clientes B2B.  
+
+---
+
+**Gráfica de ingresos vs egresos:**
+
+La siguiente gráfica muestra la evolución mes a mes de los **ingresos (verde)**, **egresos (rojo)** y el **resultado neto (azul punteado)**:
+
+<img width="1979" height="1180" alt="grafica balance" src="https://github.com/user-attachments/assets/3251e2f1-8eba-4fb0-a269-d89b59a58d91" />
+
+
+---
+
+**Conclusiones:**
+- Durante el **primer año no se alcanza el punto de equilibrio**, ya que los ingresos se mantienen por debajo de los egresos.  
+- Para que los egresos (USD 8,300 mensuales) se igualen a los ingresos, EcoTrack necesitaría alcanzar aproximadamente **55 clientes B2B activos** en mezcla de planes (Básico, Pro y Enterprise).  
+- Esto se proyecta como alcanzable en el **segundo año de operación**, considerando un crecimiento sostenido de clientes y una base amplia de usuarios ciudadanos gratuitos que incrementen el atractivo del servicio.  
+
+
 ---
 
 # Protocolo de Pruebas de Usabilidad (Planeación)
