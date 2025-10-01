@@ -285,6 +285,47 @@ La siguiente gráfica muestra la evolución mes a mes de los **ingresos (verde)*
 
 ---
 
+**Proyección Año 3:**
+
+**Supuestos clave:**
+- Base mes 1 (Año 3): 70 clientes B2B, creciendo hasta 120 al mes 12.  
+- Ingreso promedio por cliente: **USD 211.5/mes** (mix de planes Básico, Pro y Enterprise).  
+- Costos fijos: **USD 9,130/mes** (10% más que en Año 2 por expansión y nuevo personal).  
+- Costos variables: **USD 20/cliente B2B/mes** + **USD 1,200/mes** por usuarios B2C (mayor actividad ciudadana).  
+
+---
+
+**Tabla de proyección (Año 3):**
+
+| Mes | Clientes B2B | Ingresos (USD) | Egresos (USD) | Resultado Neto (USD) |
+|-----|--------------|----------------|---------------|----------------------|
+| 1   | 70  | 14,805 | 11,730 | +3,075 |
+| 2   | 75  | 15,862 | 11,830 | +4,032 |
+| 3   | 80  | 16,920 | 11,930 | +4,990 |
+| 4   | 85  | 17,978 | 12,030 | +5,948 |
+| 5   | 90  | 19,035 | 12,130 | +6,905 |
+| 6   | 95  | 20,093 | 12,230 | +7,863 |
+| 7   | 100 | 21,150 | 12,330 | +8,820 |
+| 8   | 105 | 22,208 | 12,430 | +9,778 |
+| 9   | 110 | 23,265 | 12,530 | +10,735 |
+| 10  | 115 | 24,323 | 12,630 | +11,693 |
+| 11  | 118 | 24,958 | 12,690 | +12,268 |
+| 12  | 120 | 25,380 | 12,730 | +12,650 |
+| **Total Año 3** | **Promedio: 96.9** | **246,917** | **145,120** | **+101,797** |
+
+---
+
+**Resultados clave:**
+- **EcoTrack mantiene el punto de equilibrio desde el Mes 1 del Año 3**, ya que inicia con ingresos muy superiores a los egresos.  
+- El **resultado neto anual** asciende a **+USD 101,797**, consolidando la sostenibilidad financiera del proyecto.  
+- El crecimiento a más de **100 clientes B2B promedio** convierte a EcoTrack en una operación rentable y escalable.  
+
+---
+
+**Gráfica ingresos vs egresos (Año 3):**
+
+---
+
 # Protocolo de Pruebas de Usabilidad (Planeación)
 
 ---
