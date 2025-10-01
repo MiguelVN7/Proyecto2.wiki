@@ -196,22 +196,21 @@ Costos asociados directamente al uso del sistema y al crecimiento en usuarios o 
 
 **Proyección Primer Año (12 meses):**  
 
-
-| Mes | Clientes B2B estimados             | Ingresos (USD) | Egresos (USD) | Total (USD) |
-|-----|------------------------------------|----------------|---------------|-------------|
-| 1   | 2 (1 Básico, 1 Pro)                | 198            | 8,300         | -8,102      |
-| 2   | 3 (1 Básico, 2 Pro)                | 347            | 8,300         | -7,953      |
-| 3   | 5 (2 Básico, 2 Pro, 1 Enterprise)  | 895            | 8,300         | -7,405      |
-| 4   | 6 (2 Básico, 3 Pro, 1 Enterprise)  | 1,044          | 8,300         | -7,256      |
-| 5   | 8 (2 Básico, 4 Pro, 2 Enterprise)  | 1,542          | 8,300         | -6,758      |
-| 6   | 10 (3 Básico, 5 Pro, 2 Enterprise) | 1,740          | 8,300         | -6,560      |
-| 7   | 12 (3 Básico, 6 Pro, 3 Enterprise) | 2,238          | 8,300         | -6,062      |
-| 8   | 14 (4 Básico, 7 Pro, 3 Enterprise) | 2,536          | 8,300         | -5,764      |
-| 9   | 16 (4 Básico, 8 Pro, 4 Enterprise) | 3,084          | 8,300         | -5,216      |
-| 10  | 18 (5 Básico, 9 Pro, 4 Enterprise) | 3,382          | 8,300         | -4,918      |
-| 11  | 20 (5 Básico, 10 Pro, 5 Enterprise)| 3,980          | 8,300         | -4,320      |
-| 12  | 24 (6 Básico, 12 Pro, 6 Enterprise)| 4,776          | 8,300         | -3,524      |
-| **Total Año 1** | **Promedio: 11 clientes** | **25,762**     | **99,600**    | **-73,838** |
+| Mes | Clientes B2B | Ingresos (USD) | Egresos (USD) | Resultado Neto (USD) |
+|-----|--------------|----------------|---------------|-----------------------|
+| 1   | 2            | 198            | 8,840         | -8,642                |
+| 2   | 3            | 347            | 8,860         | -8,513                |
+| 3   | 5            | 895            | 8,900         | -8,005                |
+| 4   | 6            | 1,044          | 8,920         | -7,876                |
+| 5   | 8            | 1,542          | 8,960         | -7,418                |
+| 6   | 10           | 1,740          | 9,000         | -7,260                |
+| 7   | 12           | 2,238          | 9,040         | -6,802                |
+| 8   | 14           | 2,536          | 9,080         | -6,544                |
+| 9   | 16           | 3,084          | 9,120         | -6,036                |
+| 10  | 18           | 3,382          | 9,160         | -5,778                |
+| 11  | 20           | 3,980          | 9,200         | -5,220                |
+| 12  | 24           | 4,776          | 9,280         | -4,504                |
+| **Total Año 1** | **Promedio: 11** | **25,762**     | **108,360**           | **-82,598**            |
 
 
 ---
@@ -227,10 +226,10 @@ Costos asociados directamente al uso del sistema y al crecimiento en usuarios o 
 
 **Resumen anual:**
 - **Ingresos totales (Año 1):** USD 25,762  
-- **Egresos totales (Año 1):** USD 99,600  
-- **Resultado neto anual:** USD -73,838  
+- **Egresos totales (Año 1):** USD 108,360  
+- **Resultado neto anual:** USD -82,598  
 
-La proyección muestra que EcoTrack, en su primer año de operación, funcionará en pérdidas operativas, lo cual es esperado en startups tecnológicas que requieren inversión inicial para alcanzar masa crítica de usuarios y clientes B2B.  
+La inclusión de los costos variables (soporte a clientes B2B y procesamiento/infraestructura de usuarios B2C) incrementa los egresos en aproximadamente **USD 9,000 adicionales** respecto a la proyección solo con costos fijos.  
 
 ---
 
@@ -238,16 +237,15 @@ La proyección muestra que EcoTrack, en su primer año de operación, funcionar�
 
 La siguiente gráfica muestra la evolución mes a mes de los **ingresos (verde)**, **egresos (rojo)** y el **resultado neto (azul punteado)**:
 
-<img width="1979" height="1180" alt="grafica balance" src="https://github.com/user-attachments/assets/3251e2f1-8eba-4fb0-a269-d89b59a58d91" />
+<img width="1279" height="580" alt="Grafica Balance EcoTrack" src="https://github.com/user-attachments/assets/7faf252c-c259-4e65-9649-1bcd8b5ea638" />
 
 
 ---
 
 **Conclusiones:**
-- Durante el **primer año no se alcanza el punto de equilibrio**, ya que los ingresos se mantienen por debajo de los egresos.  
-- Para que los egresos (USD 8,300 mensuales) se igualen a los ingresos, EcoTrack necesitaría alcanzar aproximadamente **55 clientes B2B activos** en mezcla de planes (Básico, Pro y Enterprise).  
-- Esto se proyecta como alcanzable en el **segundo año de operación**, considerando un crecimiento sostenido de clientes y una base amplia de usuarios ciudadanos gratuitos que incrementen el atractivo del servicio.  
-
+- Durante el **primer año no se alcanza el punto de equilibrio**, pues los ingresos mensuales se mantienen por debajo de los egresos.  
+- El déficit anual se incrementa a **USD 82,598** con los costos variables.  
+- El **punto de equilibrio** se alcanzaría en el **segundo año de operación**, estimando que se logren entre **60–65 clientes B2B activos** (mezcla de planes) y un crecimiento sostenido de usuarios B2C.  
 
 ---
 
