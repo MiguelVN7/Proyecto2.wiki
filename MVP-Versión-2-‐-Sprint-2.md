@@ -324,7 +324,10 @@ La siguiente gráfica muestra la evolución mes a mes de los **ingresos (verde)*
 
 **Gráfica ingresos vs egresos (Año 3):**
 
+<img width="834" height="519" alt="Captura de pantalla 2025-09-30 a la(s) 20 16 25" src="https://github.com/user-attachments/assets/e722788e-a0eb-4089-b8dc-b7cd11d28c80" />
+
 ---
+
 
 # Protocolo de Pruebas de Usabilidad (Planeación)
 
