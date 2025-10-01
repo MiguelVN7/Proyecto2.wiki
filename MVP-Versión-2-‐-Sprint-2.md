@@ -237,7 +237,7 @@ La inclusión de los costos variables (soporte a clientes B2B y procesamiento/in
 
 La siguiente gráfica muestra la evolución mes a mes de los **ingresos (verde)**, **egresos (rojo)** y el **resultado neto (azul punteado)**:
 
-<img width="1279" height="580" alt="Grafica Balance EcoTrack" src="https://github.com/user-attachments/assets/7faf252c-c259-4e65-9649-1bcd8b5ea638" />
+<img width="879" height="580" alt="Grafica Balance EcoTrack" src="https://github.com/user-attachments/assets/7faf252c-c259-4e65-9649-1bcd8b5ea638" />
 
 
 ---
@@ -246,6 +246,42 @@ La siguiente gráfica muestra la evolución mes a mes de los **ingresos (verde)*
 - Durante el **primer año no se alcanza el punto de equilibrio**, pues los ingresos mensuales se mantienen por debajo de los egresos.  
 - El déficit anual se incrementa a **USD 82,598** con los costos variables.  
 - El **punto de equilibrio** se alcanzaría en el **segundo año de operación**, estimando que se logren entre **60–65 clientes B2B activos** (mezcla de planes) y un crecimiento sostenido de usuarios B2C.  
+
+---
+
+**Proyección Año 2:**
+
+**Supuestos clave:**
+- Base mes 1 (Año 2): 28 clientes B2B, creciendo hasta 65 al mes 12.
+- Mix de planes promedio por cliente ≈ **USD 211.5/mes** (25% Básico, 50% Pro, 25% Enterprise).
+- Costos fijos: **USD 8,300/mes**.
+- Costos variables: **USD 20/cliente B2B/mes** + **USD 800/mes B2C** (mayor actividad de usuarios).
+
+**Tabla de proyección (Año 2):**
+
+| Mes | Clientes B2B | Ingresos (USD) | Egresos (USD) | Resultado Neto (USD) |
+|-----|--------------|----------------|---------------|----------------------|
+| 1   | 28 | 5,922  | 9,660  | -3,738 |
+| 2   | 32 | 6,768  | 9,740  | -2,972 |
+| 3   | 36 | 7,614  | 9,820  | -2,206 |
+| 4   | 40 | 8,460  | 9,900  | -1,440 |
+| 5   | 44 | 9,306  | 9,980  | -674   |
+| 6   | 48 | 10,152 | 10,060 | **+92**  ← **Punto de equilibrio** |
+| 7   | 52 | 10,998 | 10,140 | +858   |
+| 8   | 56 | 11,844 | 10,220 | +1,624 |
+| 9   | 60 | 12,690 | 10,300 | +2,390 |
+| 10  | 62 | 13,113 | 10,340 | +2,773 |
+| 11  | 64 | 13,536 | 10,380 | +3,156 |
+| 12  | 65 | 13,748 | 10,400 | +3,348 |
+| **Total Año 2** | **Promedio: 48.9** | **124,151** | **120,940** | **+3,211** |
+
+**Resultados clave:**
+- **Punto de equilibrio:** **Mes 6** (ingresos ≥ egresos).
+- **Resultado neto anual Año 2:** **+USD 3,211** (ya en terreno positivo).
+- **Condición para sostener el equilibrio:** mantener ≥ **48 clientes B2B** con el mix de planes asumido.
+
+**Gráfica ingresos vs egresos (Año 2):**
+<img width="835" height="520" alt="Captura de pantalla 2025-09-30 a la(s) 20 12 36" src="https://github.com/user-attachments/assets/83b8e4dd-421f-42ce-8511-970a933d9aec" />
 
 ---
 
