@@ -264,19 +264,21 @@ Costos asociados a la cantidad de usuarios activos y clientes corporativos.
 
 #### Gráfica de Proyección
 
-Balance Mensual (Millones COP)
-+15M │                                    ╱──╱──╱
-+10M │                              ╱──╱──╱
-+5M │                        ╱──╱──╱
-0M ├────────────────────╱──────────────  ← Punto equilibrio (Mes 7-8)
--5M │              ╱──╱
--10M │        ╱──╱
--15M │  ╱──╱
--20M │╱─
-└──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──
-1  2  3  4  5  6  7  8  9 10 11 12
+### Gráfica de Proyección
 
-Tendencia: Positiva desde Mes 8
+| Mes | Balance (Millones COP) |
+|-----|------------------------:|
+| 1   | -20                    |
+| 2   | -15                    |
+| 3   | -10                    |
+| 4   |  -5                    |
+| 5   |   0                    |
+| 6   |  +5                    |
+| 7   |  +10                   |
+| 8   |  +15                   |
+
+**Punto de equilibrio:** Entre Mes 7 y 8  
+**Tendencia:** Positiva desde Mes 8
 
 #### Indicadores Financieros Año 1
 
