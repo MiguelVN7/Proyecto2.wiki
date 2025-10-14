@@ -330,6 +330,205 @@ La siguiente gráfica muestra la evolución mes a mes de los **ingresos (verde)*
 
 
 # Protocolo de Pruebas de Usabilidad (Planeación)
+Protocolo de Pruebas de Usabilidad - EcoTrack
+Nombre del Proyecto
+EcoTrack - Aplicación Móvil de Gestión Colaborativa de Residuos
+Objetivo Principal
+Evaluar la usabilidad de la aplicación móvil Android EcoTrack para garantizar una experiencia eficaz, eficiente y satisfactoria que permita a ciudadanos reportar residuos de manera simple y rápida, cumpliendo con el objetivo de completar un reporte en menos de 2 minutos.
+Logística de la Prueba
+Descripción de la Prueba
+Pruebas moderadas de usabilidad con usuarios reales del segmento objetivo, donde cada participante completará 5 tareas específicas relacionadas con las historias de usuario del Sprint 1-2 (HU-04, HU-05, HU-08). Las sesiones serán individuales y se observará el comportamiento natural del usuario mientras interactúa con un prototipo funcional de la aplicación en dispositivos Android reales.
+Lugar
+Universidad EAFIT, Medellín - Laboratorio de Ingeniería de Software
+Dirección alternativa: Espacios públicos cercanos a zonas residenciales (parques del barrio Laureles) para pruebas en contexto real de uso.
+Fecha
+Planeación: Semana del 3 al 7 de febrero de 2025
+Ejecución: Sprint 3 - Semana del 10 al 14 de marzo de 2025
+Duración
+
+Por sesión individual: 45 minutos (30 min prueba + 15 min cuestionario post-test)
+Duración total programa: 5 días (2 sesiones diarias = 10 participantes totales)
+
+Personas
+Equipo Evaluador:
+
+Miguel Villegas - Moderador principal y observador técnico (backend)
+Juan Ignacio Lotero - Observador de interacciones UI y anotador
+Juan Esteban Zuluaga - Responsable de métricas, cronometraje y registro de errores
+
+Participantes (Usuarios de Prueba):
+
+5 participantes Segmento A1 (Eco-Activistas Jóvenes): Estudiantes universitarios 18-28 años
+3 participantes Segmento A2 (Padres de Familia): Adultos 28-40 años con hijos
+2 participantes Segmento A4 (Ciudadanos Ocasionales): Adultos 30-50 años trabajadores
+
+Equipos
+Hardware:
+
+2 smartphones Android (gama media): Samsung Galaxy A54 y Xiaomi Redmi Note 12
+1 cámara de video para grabación de sesión (opcional, con consentimiento)
+1 laptop para registro de observaciones en tiempo real
+
+Software:
+
+Aplicación EcoTrack (versión beta Sprint 2)
+Google Forms para cuestionarios pre/post test
+Herramienta de screencast (scrcpy) para captura de pantalla dispositivo
+Hoja de cálculo para registro de métricas (Google Sheets)
+
+Flujo de Actividades de una Sesión
+1. Adecuación del Equipo para la Prueba (5 minutos)
+
+Verificar funcionamiento correcto de la aplicación en dispositivo de prueba
+Configurar herramientas de grabación y registro
+Preparar guión de prueba y formularios
+Crear cuenta de prueba temporal para el participante
+
+2. Contextualización del Usuario de Prueba (10 minutos)
+
+Bienvenida y consentimiento: Explicar propósito de la prueba y obtener consentimiento informado
+Cuestionario demográfico: Edad, ocupación, experiencia con apps móviles, frecuencia de uso smartphone
+Brief del contexto: Explicar brevemente qué es EcoTrack sin revelar detalles de funcionamiento específico
+Técnica de pensamiento en voz alta: Instruir al usuario para verbalizar sus pensamientos mientras realiza tareas
+
+3. Ejecución de la Sesión (25 minutos)
+
+Tarea 1: Captura de fotografía de residuo (5 min)
+Tarea 2: Validación de ubicación GPS (3 min)
+Tarea 3: Envío de reporte completo (5 min)
+Tarea 4: Consulta de estado de reporte enviado (4 min)
+Tarea 5: Navegación en ranking de usuarios (3 min)
+Preguntas post-tarea: Después de cada tarea (5 min distribuidos)
+
+4. Cuestionario Post-Test y Cierre (5 minutos)
+
+Aplicar System Usability Scale (SUS)
+Preguntas abiertas sobre experiencia general
+Agradecimiento y compensación simbólica (si aplica)
+
+Hipótesis, Tareas y Preguntas
+Hipótesis 1: Facilidad de Captura Fotográfica
+Hipótesis: Los usuarios podrán capturar una fotografía de un residuo con resolución adecuada (>800x600px) en menos de 30 segundos sin asistencia, ya que el flujo de captura utiliza la interfaz nativa de cámara de Android con la que están familiarizados.
+Tarea 1:
+"Imagina que estás caminando por tu barrio y encuentras una bolsa de basura tirada en la acera. Usa la aplicación para tomar una fotografía de este residuo (simulado con objeto en la mesa)."
+Criterios de Evaluación:
+
+Tiempo de tarea: <30 segundos (exitoso), 30-60 segundos (aceptable), >60 segundos (fallido)
+Tasa de éxito: % usuarios que completan sin ayuda del moderador
+Errores críticos: Número de usuarios que no encuentran el botón de cámara o capturan foto con resolución insuficiente
+Satisfacción: Escala Likert 1-5 sobre facilidad percibida
+
+Preguntas:
+
+Pre-tarea: "¿Con qué frecuencia usas la cámara de tu smartphone para tomar fotos?"
+Post-tarea: "¿Fue fácil encontrar la opción para tomar la foto? ¿Qué esperabas que sucediera después de capturar la imagen?"
+
+
+Hipótesis 2: Comprensión de Geolocalización Automática
+Hipótesis: Los usuarios comprenderán que la ubicación GPS se obtiene automáticamente sin necesidad de ingresarla manualmente, aunque el 30% intentará buscar un campo de texto para escribir la dirección debido a patrones aprendidos de otras aplicaciones.
+Tarea 2:
+"Verifica que la ubicación donde se encuentra el residuo sea correcta. Si no lo es, corrígela."
+Criterios de Evaluación:
+
+Tasa de comprensión: % usuarios que identifican correctamente que la ubicación es automática
+Intentos de modificación manual: Número de usuarios que buscan campo de texto para escribir dirección
+Tiempo de verificación: <15 segundos para confirmar ubicación
+Precisión percibida: % usuarios que confían en la ubicación mostrada
+
+Preguntas:
+
+Durante tarea: (Observar sin preguntar) ¿El usuario intenta modificar la ubicación? ¿Busca un campo de texto?
+Post-tarea: "¿Cómo determinó la app dónde se encuentra el residuo? ¿Confías en que la ubicación es correcta?"
+
+
+Hipótesis 3: Fluidez en el Flujo Completo de Reporte
+Hipótesis: Los usuarios completarán el flujo completo de crear un reporte (foto + ubicación + envío) en menos de 2 minutos cumpliendo el requisito de diseño de ≤3 pasos, con una tasa de éxito del 80% sin asistencia.
+Tarea 3:
+"Completa el proceso de enviar el reporte del residuo que acabas de fotografiar. Asegúrate de que el reporte quede registrado en el sistema."
+Criterios de Evaluación:
+
+Tiempo total flujo: <120 segundos (exitoso), 120-180 segundos (aceptable), >180 segundos (fallido)
+Tasa de finalización: % usuarios que llegan hasta confirmación de envío exitoso
+Número de pasos ejecutados: Contar pasos reales vs los 3 pasos diseñados
+Abandonos: Puntos específicos donde usuarios se confunden o intentan retroceder
+
+Preguntas:
+
+Post-tarea: "¿Cuántos pasos crees que realizaste para enviar el reporte? ¿Hubo algún paso que te pareció innecesario o confuso?"
+Seguimiento: "En una escala de 1 a 5, ¿qué tan seguro estás de que tu reporte fue enviado exitosamente?"
+
+
+Hipótesis 4: Visibilidad del Estado del Reporte
+Hipótesis: Los usuarios podrán localizar y comprender el estado actual de su reporte (abierto, asignado, en curso, recogido) en menos de 20 segundos accediendo a la sección de "Mis Reportes", aunque el 40% buscará primero en notificaciones o pantalla principal.
+Tarea 4:
+"Han pasado unos días desde que enviaste el reporte. Verifica qué ha pasado con tu reporte del residuo."
+Criterios de Evaluación:
+
+Tiempo de localización: <20 segundos hasta visualizar estado
+Tasa de éxito primera búsqueda: % usuarios que encuentran información en primer intento
+Caminos explorados: Mapeo de rutas de navegación (¿buscan en perfil, notificaciones, menú?)
+Comprensión de estados: % usuarios que entienden correctamente qué significa cada estado
+
+Preguntas:
+
+Pre-tarea: "¿Dónde esperarías encontrar información sobre reportes que ya enviaste?"
+Post-tarea: "¿El estado mostrado es claro? ¿Qué significa para ti que el reporte esté en estado 'asignado'?"
+
+
+Hipótesis 5: Motivación por Sistema de Gamificación
+Hipótesis: El sistema de puntos y ranking será percibido como motivador por el 70% de usuarios del segmento Eco-Activistas Jóvenes (A1), mientras que solo el 40% del segmento Ciudadanos Ocasionales (A4) lo considerará relevante, debido a diferencias en sus perfiles psicográficos.
+Tarea 5:
+"Explora la aplicación para descubrir si hay alguna forma de ver cómo tu participación se compara con otros usuarios de EcoTrack."
+Criterios de Evaluación:
+
+Tiempo de descubrimiento: Segundos hasta encontrar sección de ranking
+Tasa de descubrimiento espontáneo: % usuarios que encuentran ranking sin ayuda
+Nivel de interés: Tiempo que dedican a explorar ranking (>30 seg = alto interés)
+Satisfacción por segmento: Comparar puntuación Likert entre segmentos A1 vs A4
+
+Preguntas:
+
+Pre-tarea: "¿Qué tipo de reconocimiento o recompensa te motivaría a usar más frecuentemente una app como esta?"
+Post-tarea: "¿El sistema de puntos y ranking te parece atractivo? ¿Competirías con amigos o familiares?"
+Seguimiento: "En una escala de 1 a 5, ¿qué tan probable es que uses la app más frecuentemente por el sistema de puntos?"
+
+
+Métricas y Herramientas de Medición
+Métricas Cuantitativas
+
+System Usability Scale (SUS): Cuestionario estándar de 10 preguntas (puntaje objetivo: >68)
+Tiempo en tarea: Cronómetro para cada tarea individual
+Tasa de éxito: Exitoso / Exitoso con ayuda / Fallido
+Número de errores: Conteo de clics incorrectos, retrocesos, confusiones
+
+Métricas Cualitativas
+
+Verbalizaciones negativas: Frecuencia de comentarios de frustración
+Expresiones faciales: Confusión, frustración, satisfacción (observación)
+Preguntas al moderador: Número y tipo de preguntas solicitando ayuda
+Sugerencias de mejora: Compilación de feedback abierto
+
+Criterios de Éxito General del Test
+
+SUS Score promedio >70
+Tasa de finalización exitosa >75% en Tareas 1, 2, 3
+Tiempo promedio reporte completo <150 segundos
+Menos de 3 errores críticos promedio por usuario
+Net Promoter Score >30
+
+Materiales y Consentimientos
+Consentimiento Informado
+Los participantes firmarán un documento que incluye:
+
+Propósito de la investigación
+Uso de datos y grabaciones
+Derecho a retirarse en cualquier momento
+Confidencialidad de información personal
+
+Compensación
+
+Bono de $20,000 COP en efectivo por participación completa
+Acceso anticipado a la versión completa de EcoTrack al lanzamiento oficial
 
 ---
 
