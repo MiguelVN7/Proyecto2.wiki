@@ -330,205 +330,143 @@ La siguiente gráfica muestra la evolución mes a mes de los **ingresos (verde)*
 
 
 # Protocolo de Pruebas de Usabilidad (Planeación)
-Protocolo de Pruebas de Usabilidad - EcoTrack
-Nombre del Proyecto
-EcoTrack - Aplicación Móvil de Gestión Colaborativa de Residuos
-Objetivo Principal
-Evaluar la usabilidad de la aplicación móvil Android EcoTrack para garantizar una experiencia eficaz, eficiente y satisfactoria que permita a ciudadanos reportar residuos de manera simple y rápida, cumpliendo con el objetivo de completar un reporte en menos de 2 minutos.
-Logística de la Prueba
-Descripción de la Prueba
-Pruebas moderadas de usabilidad con usuarios reales del segmento objetivo, donde cada participante completará 5 tareas específicas relacionadas con las historias de usuario del Sprint 1-2 (HU-04, HU-05, HU-08). Las sesiones serán individuales y se observará el comportamiento natural del usuario mientras interactúa con un prototipo funcional de la aplicación en dispositivos Android reales.
-Lugar
-Universidad EAFIT, Medellín - Laboratorio de Ingeniería de Software
-Dirección alternativa: Espacios públicos cercanos a zonas residenciales (parques del barrio Laureles) para pruebas en contexto real de uso.
-Fecha
-Planeación: Semana del 3 al 7 de febrero de 2025
-Ejecución: Sprint 3 - Semana del 10 al 14 de marzo de 2025
-Duración
-
-Por sesión individual: 45 minutos (30 min prueba + 15 min cuestionario post-test)
-Duración total programa: 5 días (2 sesiones diarias = 10 participantes totales)
-
-Personas
-Equipo Evaluador:
-
-Miguel Villegas - Moderador principal y observador técnico (backend)
-Juan Ignacio Lotero - Observador de interacciones UI y anotador
-Juan Esteban Zuluaga - Responsable de métricas, cronometraje y registro de errores
-
-Participantes (Usuarios de Prueba):
-
-5 participantes Segmento A1 (Eco-Activistas Jóvenes): Estudiantes universitarios 18-28 años
-3 participantes Segmento A2 (Padres de Familia): Adultos 28-40 años con hijos
-2 participantes Segmento A4 (Ciudadanos Ocasionales): Adultos 30-50 años trabajadores
-
-Equipos
-Hardware:
-
-2 smartphones Android (gama media): Samsung Galaxy A54 y Xiaomi Redmi Note 12
-1 cámara de video para grabación de sesión (opcional, con consentimiento)
-1 laptop para registro de observaciones en tiempo real
-
-Software:
-
-Aplicación EcoTrack (versión beta Sprint 2)
-Google Forms para cuestionarios pre/post test
-Herramienta de screencast (scrcpy) para captura de pantalla dispositivo
-Hoja de cálculo para registro de métricas (Google Sheets)
-
-Flujo de Actividades de una Sesión
-1. Adecuación del Equipo para la Prueba (5 minutos)
-
-Verificar funcionamiento correcto de la aplicación en dispositivo de prueba
-Configurar herramientas de grabación y registro
-Preparar guión de prueba y formularios
-Crear cuenta de prueba temporal para el participante
-
-2. Contextualización del Usuario de Prueba (10 minutos)
-
-Bienvenida y consentimiento: Explicar propósito de la prueba y obtener consentimiento informado
-Cuestionario demográfico: Edad, ocupación, experiencia con apps móviles, frecuencia de uso smartphone
-Brief del contexto: Explicar brevemente qué es EcoTrack sin revelar detalles de funcionamiento específico
-Técnica de pensamiento en voz alta: Instruir al usuario para verbalizar sus pensamientos mientras realiza tareas
-
-3. Ejecución de la Sesión (25 minutos)
-
-Tarea 1: Captura de fotografía de residuo (5 min)
-Tarea 2: Validación de ubicación GPS (3 min)
-Tarea 3: Envío de reporte completo (5 min)
-Tarea 4: Consulta de estado de reporte enviado (4 min)
-Tarea 5: Navegación en ranking de usuarios (3 min)
-Preguntas post-tarea: Después de cada tarea (5 min distribuidos)
-
-4. Cuestionario Post-Test y Cierre (5 minutos)
-
-Aplicar System Usability Scale (SUS)
-Preguntas abiertas sobre experiencia general
-Agradecimiento y compensación simbólica (si aplica)
-
-Hipótesis, Tareas y Preguntas
-Hipótesis 1: Facilidad de Captura Fotográfica
-Hipótesis: Los usuarios podrán capturar una fotografía de un residuo con resolución adecuada (>800x600px) en menos de 30 segundos sin asistencia, ya que el flujo de captura utiliza la interfaz nativa de cámara de Android con la que están familiarizados.
-Tarea 1:
-"Imagina que estás caminando por tu barrio y encuentras una bolsa de basura tirada en la acera. Usa la aplicación para tomar una fotografía de este residuo (simulado con objeto en la mesa)."
-Criterios de Evaluación:
-
-Tiempo de tarea: <30 segundos (exitoso), 30-60 segundos (aceptable), >60 segundos (fallido)
-Tasa de éxito: % usuarios que completan sin ayuda del moderador
-Errores críticos: Número de usuarios que no encuentran el botón de cámara o capturan foto con resolución insuficiente
-Satisfacción: Escala Likert 1-5 sobre facilidad percibida
-
-Preguntas:
-
-Pre-tarea: "¿Con qué frecuencia usas la cámara de tu smartphone para tomar fotos?"
-Post-tarea: "¿Fue fácil encontrar la opción para tomar la foto? ¿Qué esperabas que sucediera después de capturar la imagen?"
-
-
-Hipótesis 2: Comprensión de Geolocalización Automática
-Hipótesis: Los usuarios comprenderán que la ubicación GPS se obtiene automáticamente sin necesidad de ingresarla manualmente, aunque el 30% intentará buscar un campo de texto para escribir la dirección debido a patrones aprendidos de otras aplicaciones.
-Tarea 2:
-"Verifica que la ubicación donde se encuentra el residuo sea correcta. Si no lo es, corrígela."
-Criterios de Evaluación:
-
-Tasa de comprensión: % usuarios que identifican correctamente que la ubicación es automática
-Intentos de modificación manual: Número de usuarios que buscan campo de texto para escribir dirección
-Tiempo de verificación: <15 segundos para confirmar ubicación
-Precisión percibida: % usuarios que confían en la ubicación mostrada
-
-Preguntas:
-
-Durante tarea: (Observar sin preguntar) ¿El usuario intenta modificar la ubicación? ¿Busca un campo de texto?
-Post-tarea: "¿Cómo determinó la app dónde se encuentra el residuo? ¿Confías en que la ubicación es correcta?"
-
-
-Hipótesis 3: Fluidez en el Flujo Completo de Reporte
-Hipótesis: Los usuarios completarán el flujo completo de crear un reporte (foto + ubicación + envío) en menos de 2 minutos cumpliendo el requisito de diseño de ≤3 pasos, con una tasa de éxito del 80% sin asistencia.
-Tarea 3:
-"Completa el proceso de enviar el reporte del residuo que acabas de fotografiar. Asegúrate de que el reporte quede registrado en el sistema."
-Criterios de Evaluación:
-
-Tiempo total flujo: <120 segundos (exitoso), 120-180 segundos (aceptable), >180 segundos (fallido)
-Tasa de finalización: % usuarios que llegan hasta confirmación de envío exitoso
-Número de pasos ejecutados: Contar pasos reales vs los 3 pasos diseñados
-Abandonos: Puntos específicos donde usuarios se confunden o intentan retroceder
-
-Preguntas:
-
-Post-tarea: "¿Cuántos pasos crees que realizaste para enviar el reporte? ¿Hubo algún paso que te pareció innecesario o confuso?"
-Seguimiento: "En una escala de 1 a 5, ¿qué tan seguro estás de que tu reporte fue enviado exitosamente?"
-
-
-Hipótesis 4: Visibilidad del Estado del Reporte
-Hipótesis: Los usuarios podrán localizar y comprender el estado actual de su reporte (abierto, asignado, en curso, recogido) en menos de 20 segundos accediendo a la sección de "Mis Reportes", aunque el 40% buscará primero en notificaciones o pantalla principal.
-Tarea 4:
-"Han pasado unos días desde que enviaste el reporte. Verifica qué ha pasado con tu reporte del residuo."
-Criterios de Evaluación:
-
-Tiempo de localización: <20 segundos hasta visualizar estado
-Tasa de éxito primera búsqueda: % usuarios que encuentran información en primer intento
-Caminos explorados: Mapeo de rutas de navegación (¿buscan en perfil, notificaciones, menú?)
-Comprensión de estados: % usuarios que entienden correctamente qué significa cada estado
-
-Preguntas:
-
-Pre-tarea: "¿Dónde esperarías encontrar información sobre reportes que ya enviaste?"
-Post-tarea: "¿El estado mostrado es claro? ¿Qué significa para ti que el reporte esté en estado 'asignado'?"
-
-
-Hipótesis 5: Motivación por Sistema de Gamificación
-Hipótesis: El sistema de puntos y ranking será percibido como motivador por el 70% de usuarios del segmento Eco-Activistas Jóvenes (A1), mientras que solo el 40% del segmento Ciudadanos Ocasionales (A4) lo considerará relevante, debido a diferencias en sus perfiles psicográficos.
-Tarea 5:
-"Explora la aplicación para descubrir si hay alguna forma de ver cómo tu participación se compara con otros usuarios de EcoTrack."
-Criterios de Evaluación:
-
-Tiempo de descubrimiento: Segundos hasta encontrar sección de ranking
-Tasa de descubrimiento espontáneo: % usuarios que encuentran ranking sin ayuda
-Nivel de interés: Tiempo que dedican a explorar ranking (>30 seg = alto interés)
-Satisfacción por segmento: Comparar puntuación Likert entre segmentos A1 vs A4
-
-Preguntas:
-
-Pre-tarea: "¿Qué tipo de reconocimiento o recompensa te motivaría a usar más frecuentemente una app como esta?"
-Post-tarea: "¿El sistema de puntos y ranking te parece atractivo? ¿Competirías con amigos o familiares?"
-Seguimiento: "En una escala de 1 a 5, ¿qué tan probable es que uses la app más frecuentemente por el sistema de puntos?"
-
-
-Métricas y Herramientas de Medición
-Métricas Cuantitativas
-
-System Usability Scale (SUS): Cuestionario estándar de 10 preguntas (puntaje objetivo: >68)
-Tiempo en tarea: Cronómetro para cada tarea individual
-Tasa de éxito: Exitoso / Exitoso con ayuda / Fallido
-Número de errores: Conteo de clics incorrectos, retrocesos, confusiones
-
-Métricas Cualitativas
-
-Verbalizaciones negativas: Frecuencia de comentarios de frustración
-Expresiones faciales: Confusión, frustración, satisfacción (observación)
-Preguntas al moderador: Número y tipo de preguntas solicitando ayuda
-Sugerencias de mejora: Compilación de feedback abierto
-
-Criterios de Éxito General del Test
-
-SUS Score promedio >70
-Tasa de finalización exitosa >75% en Tareas 1, 2, 3
-Tiempo promedio reporte completo <150 segundos
-Menos de 3 errores críticos promedio por usuario
-Net Promoter Score >30
-
-Materiales y Consentimientos
-Consentimiento Informado
-Los participantes firmarán un documento que incluye:
-
-Propósito de la investigación
-Uso de datos y grabaciones
-Derecho a retirarse en cualquier momento
-Confidencialidad de información personal
-
-Compensación
-
-Bono de $20,000 COP en efectivo por participación completa
-Acceso anticipado a la versión completa de EcoTrack al lanzamiento oficial
+<html>
+<body>
+<!--StartFragment--><h2 data-start="232" data-end="256">Nombre del Proyecto</h2>
+<p data-start="257" data-end="324"><strong data-start="257" data-end="324">EcoTrack – Aplicación Móvil de Gestión Colaborativa de Residuos</strong></p>
+<hr data-start="326" data-end="329">
+<h2 data-start="331" data-end="354">Objetivo Principal</h2>
+<p data-start="355" data-end="606">Evaluar la <strong data-start="366" data-end="410">usabilidad de la aplicación web EcoTrack</strong> para garantizar una experiencia <strong data-start="443" data-end="480">eficaz, eficiente y satisfactoria</strong> que permita a los usuarios finales (ciudadanos y empresas gestoras) reportar y gestionar residuos sólidos de forma intuitiva.</p>
+<hr data-start="608" data-end="611">
+<h2 data-start="613" data-end="638">Logística de la Prueba</h2>
+<h3 data-start="640" data-end="657">Descripción</h3>
+<p data-start="658" data-end="894">Las pruebas de usabilidad serán <strong data-start="690" data-end="703">moderadas</strong> y se realizarán con usuarios finales del público objetivo.<br data-start="762" data-end="765">
+Cada participante deberá completar un conjunto de <strong data-start="815" data-end="832">tareas reales</strong> relacionadas con las funcionalidades principales del sistema.</p>
+<h3 data-start="896" data-end="907">Lugar</h3>
+<p data-start="908" data-end="1086"><strong data-start="908" data-end="969">Universidad EAFIT – Laboratorio de Ingeniería de Software</strong><br data-start="969" data-end="972">
+<em data-start="972" data-end="1086">(alternativamente: entornos reales de uso, como parques o zonas residenciales donde se utilice la app en campo).</em></p>
+<h3 data-start="1088" data-end="1099">Fecha</h3>
+<p data-start="1100" data-end="1154"><strong data-start="1100" data-end="1129">Planeada para el Sprint 3</strong> (semana 9 del proyecto).</p>
+<h3 data-start="1156" data-end="1170">Duración</h3>
+<p data-start="1171" data-end="1254">Cada sesión tendrá una duración aproximada de <strong data-start="1217" data-end="1236">30 a 40 minutos</strong> por participante.</p>
+<h3 data-start="1256" data-end="1270">Personas</h3>
+<ul data-start="1271" data-end="1519">
+<li data-start="1271" data-end="1350">
+<p data-start="1273" data-end="1350"><strong data-start="1273" data-end="1289">Facilitador:</strong> Responsable de guiar al usuario y registrar observaciones.</p>
+</li>
+<li data-start="1351" data-end="1416">
+<p data-start="1353" data-end="1416"><strong data-start="1353" data-end="1368">Observador:</strong> Documenta comportamientos, tiempos y errores.</p>
+</li>
+<li data-start="1417" data-end="1519">
+<p data-start="1419" data-end="1519"><strong data-start="1419" data-end="1447">Usuarios de prueba (x5):</strong> Participantes del grupo objetivo (ciudadanos o gestores de residuos).</p>
+</li>
+</ul>
+<h3 data-start="1521" data-end="1534">Equipos</h3>
+<ul data-start="1535" data-end="1720">
+<li data-start="1535" data-end="1583">
+<p data-start="1537" data-end="1583">Dispositivo Android (versión 12 o superior).</p>
+</li>
+<li data-start="1584" data-end="1616">
+<p data-start="1586" data-end="1616">Conexión a Internet estable.</p>
+</li>
+<li data-start="1617" data-end="1652">
+<p data-start="1619" data-end="1652">Cronómetro y hojas de registro.</p>
+</li>
+<li data-start="1653" data-end="1720">
+<p data-start="1655" data-end="1720">Prototipo funcional de EcoTrack conectado a Firebase Firestore.</p>
+</li>
+</ul>
+<hr data-start="1722" data-end="1725">
+<h2 data-start="1727" data-end="1764">Flujo de Actividades de una Sesión</h2>
+<ol data-start="1766" data-end="2128">
+<li data-start="1766" data-end="1830">
+<p data-start="1769" data-end="1830">Adecuación del equipo y verificación técnica del prototipo.</p>
+</li>
+<li data-start="1831" data-end="1907">
+<p data-start="1834" data-end="1907">Contextualización del usuario y presentación del propósito del estudio.</p>
+</li>
+<li data-start="1908" data-end="2019">
+<p data-start="1911" data-end="2019">Ejecución de la sesión: el usuario realiza las tareas mientras se observan tiempos, errores y expresiones.</p>
+</li>
+<li data-start="2020" data-end="2100">
+<p data-start="2023" data-end="2100">Cuestionario post-prueba: evaluación de satisfacción y facilidad percibida.</p>
+</li>
+<li data-start="2101" data-end="2128">
+<p data-start="2104" data-end="2128">Agradecimiento y cierre.</p>
+</li>
+</ol>
+<hr data-start="2130" data-end="2133">
+<h2 data-start="2135" data-end="2192">Hipótesis, Tareas, Preguntas y Criterios de Evaluación</h2>
+<table>
+  <thead>
+    <tr>
+      <th style="text-align:right;">Nº</th>
+      <th>Hipótesis de Usabilidad</th>
+      <th>Tarea a Realizar</th>
+      <th>Pregunta al Usuario</th>
+      <th>Criterios de Evaluación</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align:right;">1</td>
+      <td>Los usuarios pueden registrarse e iniciar sesión sin dificultad en menos de 2 minutos.</td>
+      <td>Regístrate con correo y contraseña e inicia sesión.</td>
+      <td>¿Tuviste inconvenientes en registro o acceso?</td>
+      <td>Tiempo ≤ 120 s; éxito sin errores; número de intentos fallidos.</td>
+    </tr>
+    <tr>
+      <td style="text-align:right;">2</td>
+      <td>Los usuarios comprenden cómo crear un reporte desde la pantalla principal.</td>
+      <td>Tomar foto de un residuo y completar el formulario de reporte.</td>
+      <td>¿Te resultó clara la forma de crear un reporte?</td>
+      <td>Tiempo ≤ 2 min; % de usuarios que completan el flujo correctamente.</td>
+    </tr>
+    <tr>
+      <td style="text-align:right;">3</td>
+      <td>Los usuarios localizan sin ayuda el estado de sus reportes.</td>
+      <td>Ir a “Mis reportes” y verificar el estado del último reporte.</td>
+      <td>¿Dónde esperabas encontrar el estado de tus reportes?</td>
+      <td>% que lo encuentran sin asistencia; tiempo de búsqueda.</td>
+    </tr>
+    <tr>
+      <td style="text-align:right;">4</td>
+      <td>Los usuarios entienden el significado de íconos y etiquetas.</td>
+      <td>Navegar por la app e indicar qué representa cada ícono/acción principal.</td>
+      <td>¿Algún ícono o botón no se entendió?</td>
+      <td>% de íconos correctamente identificados; comentarios de confusión.</td>
+    </tr>
+    <tr>
+      <td style="text-align:right;">5</td>
+      <td>La app se percibe como agradable y fácil de usar tras completar las tareas.</td>
+      <td>Completar cuestionario de satisfacción posterior a las tareas.</td>
+      <td>¿Qué tan satisfecho estás con la experiencia general?</td>
+      <td>Promedio de satisfacción ≥ 4/5; comentarios cualitativos.</td>
+    </tr>
+  </tbody>
+</table>
+<hr data-start="3907" data-end="3910">
+<h2 data-start="3912" data-end="3942">Criterios de Éxito Globales</h2>
+<ul data-start="3944" data-end="4104">
+<li data-start="3944" data-end="3977">
+<p data-start="3946" data-end="3977">Tasa de éxito en tareas ≥ 80%</p>
+</li>
+<li data-start="3978" data-end="4019">
+<p data-start="3980" data-end="4019">Tiempo promedio por tarea ≤ 2 minutos</p>
+</li>
+<li data-start="4020" data-end="4056">
+<p data-start="4022" data-end="4056">Errores críticos ≤ 10% del total</p>
+</li>
+<li data-start="4057" data-end="4104">
+<p data-start="4059" data-end="4104">Satisfacción promedio ≥ 4/5 (escala Likert)</p>
+</li>
+</ul>
+<hr data-start="4106" data-end="4109">
+<h2 data-start="4111" data-end="4156">Resultados Esperados (Previos a Ejecución)</h2>
+<p data-start="4157" data-end="4530">Se espera confirmar que los usuarios pueden realizar las funciones principales —registro, reporte y seguimiento de residuos— sin entrenamiento previo y con tiempos de interacción dentro de los límites definidos.<br data-start="4368" data-end="4371">
+Los hallazgos de esta etapa servirán para <strong data-start="4413" data-end="4472">ajustar la interfaz y mejorar la experiencia de usuario</strong> antes de la liberación de la versión final en producción.</p><!--EndFragment-->
+</body>
+</html>
 
 ---
 
