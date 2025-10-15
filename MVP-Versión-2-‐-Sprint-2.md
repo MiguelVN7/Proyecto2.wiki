@@ -500,6 +500,5 @@ La meta es que cada funcionalidad entregada tenga al menos una prueba automátic
 - Cobertura: `flutter test --coverage` (ver en coverage/html con genhtml)
 - Integración (local con dispositivo/emulador): `flutter test integration_test`
 
-## Emuladores Firebase (opcional)
-Para pruebas de integración con Auth/Firestore/Storage, usar la Local Emulator Suite. App Check se mantiene desactivado en desarrollo para evitar fricción.
+
 
