@@ -328,6 +328,58 @@ La siguiente gráfica muestra la evolución mes a mes de los **ingresos (verde)*
 
 ---
 
+# Análisis de Riesgos
+A continuación, se identifican los principales riesgos asociados al desarrollo, implementación y operación de la aplicación EcoTrack, considerando aspectos técnicos, operativos, financieros y humanos.
+Cada riesgo se evalúa con base en su probabilidad de ocurrencia y nivel de impacto (bajo, medio o alto).
+
+| ID | Riesgo Identificado | Descripción | Probabilidad | Impacto | Nivel de Riesgo |
+|----|---------------------|--------------|---------------|----------|-----------------|
+| R1 | Fallas en la integración con Firebase o servicios en la nube | Errores de conexión o configuración pueden afectar el registro, autenticación o almacenamiento de reportes. | Media | Alta | Alto |
+| R2 | Baja adopción por parte de los usuarios ciudadanos | Los usuarios podrían no descargar o utilizar la app de forma recurrente. | Alta | Alta | Alto |
+| R3 | Errores en la clasificación automática con IA | El modelo de IA podría clasificar incorrectamente los tipos de residuos, afectando la confianza del usuario. | Media | Media | Medio |
+| R4 | Pérdida de datos o brechas de seguridad | Riesgos de exposición de datos personales o pérdida de información en la nube. | Baja | Alta | Medio-Alto |
+| R5 | Retrasos en el desarrollo del producto | Problemas técnicos o de coordinación del equipo pueden generar demoras en la entrega de versiones. | Media | Media | Medio |
+| R6 | Falta de financiamiento o sostenibilidad económica | Insuficiencia de recursos para cubrir costos de operación o mantenimiento de servidores. | Media | Alta | Alto |
+| R7 | Problemas de compatibilidad entre versiones de Android | Nuevas actualizaciones del sistema operativo podrían afectar el funcionamiento de la app. | Baja | Media | Medio |
+
+---
+
+# Estrategias de Contingencia
+
+Para cada riesgo identificado se definen estrategias y planes de acción orientados a mitigar su impacto y reducir su probabilidad de ocurrencia.
+
+| ID | Estrategia de Mitigación | Plan de Acción Concreto |
+|----|---------------------------|--------------------------|
+| R1 | Implementar pruebas automáticas e integración continua con Firebase | Uso de pipelines CI/CD que validen despliegues; documentación técnica de la configuración en GitHub. |
+| R2 | Realizar campañas de sensibilización y gamificación | Incentivar el uso mediante recompensas y rankings; alianzas con alcaldías y empresas de aseo. |
+| R3 | Entrenamiento continuo del modelo de IA con nuevos datos | Recolectar feedback del usuario y usarlo para mejorar el dataset y precisión del modelo. |
+| R4 | Cumplimiento de políticas de seguridad y backups automáticos | Cifrado de datos, autenticación con Firebase, backups semanales y control de accesos. |
+| R5 | Gestión ágil de tareas mediante sprints semanales | Reuniones de seguimiento y revisión de hitos con métricas de productividad y control de versiones. |
+| R6 | Búsqueda de alianzas estratégicas y modelos de monetización | Establecer suscripciones B2B y patrocinios para cubrir costos operativos y mantener sostenibilidad. |
+| R7 | Pruebas periódicas en distintos dispositivos y versiones | Uso de emuladores y test A/B en dispositivos reales antes de actualizaciones oficiales. |
+
+---
+
+# Conclusión – Viabilidad del Proyecto
+
+Tras el análisis financiero, técnico y operativo del proyecto EcoTrack, se concluye que el proyecto es viable bajo las condiciones planteadas.
+
+El punto de equilibrio se alcanza dentro de los primeros años de operación, lo cual indica una relación equilibrada entre ingresos y egresos. Los valores de mercado estimados (costos de desarrollo, mantenimiento, adquisición de usuarios y precios de suscripción B2B) se mantienen dentro de rangos realistas frente a proyectos similares del sector tecnológico y ambiental en Latinoamérica.
+
+Además, el modelo de negocio basado en suscripciones empresariales, alianzas con entes gubernamentales y estrategias de gamificación para usuarios ciudadanos permite una proyección sostenible a mediano plazo. La infraestructura en la nube y el uso de herramientas escalables (Firebase, Google Cloud, IA) reducen los costos iniciales de hardware y mantenimiento, reforzando su factibilidad técnica.
+
+No obstante, la viabilidad depende de una correcta ejecución de las estrategias de marketing y captación de aliados durante las primeras fases. En caso de que los costos de adquisición de usuarios superen las proyecciones o el crecimiento sea más lento de lo esperado, el proyecto seguiría siendo plausible con ajustes, tales como:
+
+Reducción de costos operativos mediante automatización adicional.
+
+Diversificación de fuentes de ingreso (por ejemplo, publicidad verde o certificaciones de gestión de residuos).
+
+Expansión progresiva por regiones, iniciando con pilotos locales antes de una expansión nacional.
+
+En conclusión, EcoTrack es un proyecto viable y sostenible, con fundamentos financieros y técnicos sólidos, siempre que se mantenga una gestión estratégica del crecimiento y una evaluación continua de los indicadores de mercado.
+
+---
+
 
 # Protocolo de Pruebas de Usabilidad (Planeación)
 <html>
