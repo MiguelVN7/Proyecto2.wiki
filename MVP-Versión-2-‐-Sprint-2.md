@@ -369,12 +369,9 @@ El punto de equilibrio se alcanza dentro de los primeros años de operación, lo
 Además, el modelo de negocio basado en suscripciones empresariales, alianzas con entes gubernamentales y estrategias de gamificación para usuarios ciudadanos permite una proyección sostenible a mediano plazo. La infraestructura en la nube y el uso de herramientas escalables (Firebase, Google Cloud, IA) reducen los costos iniciales de hardware y mantenimiento, reforzando su factibilidad técnica.
 
 No obstante, la viabilidad depende de una correcta ejecución de las estrategias de marketing y captación de aliados durante las primeras fases. En caso de que los costos de adquisición de usuarios superen las proyecciones o el crecimiento sea más lento de lo esperado, el proyecto seguiría siendo plausible con ajustes, tales como:
-
-Reducción de costos operativos mediante automatización adicional.
-
-Diversificación de fuentes de ingreso (por ejemplo, publicidad verde o certificaciones de gestión de residuos).
-
-Expansión progresiva por regiones, iniciando con pilotos locales antes de una expansión nacional.
+* Reducción de costos operativos mediante automatización adicional.
+* Diversificación de fuentes de ingreso (por ejemplo, publicidad verde o certificaciones de gestión de residuos).
+* Expansión progresiva por regiones, iniciando con pilotos locales antes de una expansión nacional.
 
 En conclusión, EcoTrack es un proyecto viable y sostenible, con fundamentos financieros y técnicos sólidos, siempre que se mantenga una gestión estratégica del crecimiento y una evaluación continua de los indicadores de mercado.
 
