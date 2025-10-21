@@ -549,5 +549,15 @@ La meta es que cada funcionalidad entregada tenga al menos una prueba automátic
 - Cobertura: `flutter test --coverage` (ver en coverage/html con genhtml)
 - Integración (local con dispositivo/emulador): `flutter test integration_test`
 
+## Imagenes de Prueba
+<img width="918" height="66" alt="Captura de pantalla 2025-10-21 a la(s) 8 20 46" src="https://github.com/user-attachments/assets/f5151204-96d9-4629-a344-4a2197308f4d" />
+
+
+<img width="910" height="114" alt="Captura de pantalla 2025-10-21 a la(s) 8 24 06" src="https://github.com/user-attachments/assets/0d6d14a7-215d-40d2-ac4f-10466a846528" />
+
+
+<img width="927" height="74" alt="Captura de pantalla 2025-10-21 a la(s) 8 24 48" src="https://github.com/user-attachments/assets/fe1e4317-5b7c-4e3e-bfbb-4ee3f1562a73" />
+
+
 
 
