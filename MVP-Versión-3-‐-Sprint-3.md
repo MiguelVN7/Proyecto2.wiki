@@ -43,3 +43,7 @@ Aunque el primer año se proyectan pérdidas por la inversión inicial (-USD 82,
 ## Viabilidad operativa
 El modelo de negocio combina acceso gratuito para usuarios ciudadanos (modelo freemium) y planes de suscripción B2B (Básico, Pro y Enterprise), garantizando una base de usuarios masiva y una fuente de ingresos estable.  
 Además, las estrategias de marketing —campañas digitales, gamificación y alianzas institucionales— fomentan adopción sostenida.
+
+
+# Resultados Pruebas de Usabilidad
+
