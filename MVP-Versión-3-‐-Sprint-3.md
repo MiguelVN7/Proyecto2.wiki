@@ -47,3 +47,7 @@ Además, las estrategias de marketing —campañas digitales, gamificación y al
 
 # Resultados Pruebas de Usabilidad
 
+
+
+# Manual de usuario
+📖 https://github.com/MiguelVN7/Proyecto2/blob/main/MANUAL_USUARIO_ECOTRACK.md
