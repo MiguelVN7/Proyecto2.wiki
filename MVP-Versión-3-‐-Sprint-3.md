@@ -46,8 +46,6 @@ Además, las estrategias de marketing —campañas digitales, gamificación y al
 
 
 # Resultados Pruebas de Usabilidad
-# Resultados de Pruebas de Usabilidad - EcoTrack
-## Sprint 3 - Semana 9
 
 ---
 
