@@ -481,3 +481,9 @@ El protocolo de pruebas de usabilidad planificado en el Sprint 2 fue **exitosame
 
 # Manual de usuario
 📖 https://github.com/MiguelVN7/Proyecto2/blob/main/MANUAL_USUARIO_ECOTRACK.md
+
+
+# Link Página Web Desplegada:
+https://ecotrack-web-5phpscrala-uc.a.run.app/
+Usuario: admin
+Contraseña: ecotrack123
